@@ -1,61 +1,6 @@
 {
   "events": [
     {
-      "id": "7583a8eb6598",
-      "title": "1938 Club Lounge",
-      "date": "2026-12-02T18:00:00.517000",
-      "location": "Appalachian Theatre, 559 W King St, Boone, NC",
-      "description": "Pre-concert reception for Friends of the App 1938 Club Level & above",
-      "source": "Appalachian Theatre",
-      "url": "https://www.apptheatre.org/events-and-tickets/1938-club-lounge-gh4nw-le843-gfmye-grsft-2czmc",
-      "latitude": 36.2157,
-      "longitude": -81.6752
-    },
-    {
-      "id": "4a4258c001a4",
-      "title": "Ricky Skaggs & Kentucky Thunder Christmas",
-      "date": "2026-12-02T19:00:00",
-      "location": "Appalachian Theatre of the High Country, Boone, NC",
-      "description": "Wednesday, December 2, 2026 at 7 p.m. / Doors open at 6:30 p.m. ADULT RESERVED \u2013 $55 STUDENT RESERVED \u2013 $45 Taxes are calculated upon checkout. Ricky Skaggs & Kentucky Thunder Christmas \u2013 You know \u201cCh",
-      "source": "Blue Ridge Music NC",
-      "url": "https://www.blueridgemusicnc.com/event/ricky-skaggs-kentucky-thunder-christmas/",
-      "latitude": 36.2177825,
-      "longitude": -81.6827942
-    },
-    {
-      "id": "d86bb6d06ba2",
-      "title": "Weekly Jam Sessions at the Jones House",
-      "date": "2026-12-03T19:00:00",
-      "location": "Jones House Cultural Center, Boone, NC",
-      "description": "Every Thursday evening from 7-10 PM, join local and visiting musicians at the Jones House for an old-time jam session. Bring your banjo, fiddle, guitar, mandolin \u2013 or whatever old-time acoustic instru",
-      "source": "Blue Ridge Music NC",
-      "url": "https://www.blueridgemusicnc.com/event/weekly-jam-sessions-at-the-jones-house/2026-12-03/",
-      "latitude": 36.2186447,
-      "longitude": -81.6830501
-    },
-    {
-      "id": "e0e734aab054",
-      "title": "Old-Time Jam at the Jones House",
-      "date": "2026-12-03T19:00:00",
-      "location": "NC",
-      "description": "Every Thursday evening from 7-10 PM, join local and visiting musicians at the Jones House for an old-time jam session. Bring your banjo, fiddle, guitar, mandolin \u2013 or whatever old-time acoustic instru",
-      "source": "Downtown Boone",
-      "url": "https://downtownboonenc.com/eventinfo/old-time-jam-at-the-jones-house/2026-12-03/",
-      "latitude": 36.2168,
-      "longitude": -81.6746
-    },
-    {
-      "id": "10c94070b442",
-      "title": "Mountainfilm on Tour Returns to Lees-McRae for High Country Film and Speaker Series 2025\u201326 on Feb. 21 \u2013 Discounted Tickets Available Now",
-      "date": "2026-12-04T10:00:00",
-      "location": "Boone, NC",
-      "description": "",
-      "source": "High Country Press",
-      "url": "https://www.hcpress.com/announcements/mountainfilm-on-tour-returns-to-lees-mcrae-for-high-country-film-and-speaker-series-2025-26-on-feb-21-discounted-tickets-available-now.html",
-      "latitude": 36.2168,
-      "longitude": -81.6746
-    },
-    {
       "id": "3932749615a2",
       "title": "The Art of Walking",
       "date": "2026-12-04T15:00:00",
@@ -606,6 +551,17 @@
       "longitude": -81.6752
     },
     {
+      "id": "ccd02568e457",
+      "title": "Yule Traditions",
+      "date": "2026-12-18T14:00:00",
+      "location": "Stone Mountain State Park",
+      "description": "Join a Ranger at the Park Visitor Center to learn the history and traditions that bring us the holiday season that we celebrate today.",
+      "source": "NC State Parks",
+      "url": "https://events.dncr.nc.gov/event/yule-traditions",
+      "latitude": 36.382303,
+      "longitude": -81.021128
+    },
+    {
       "id": "fa811248c04c",
       "title": "Phipps General Store Jam",
       "date": "2026-12-18T19:00:00",
@@ -683,6 +639,17 @@
       "longitude": -81.293032
     },
     {
+      "id": "14277a225c94",
+      "title": "Winter Solstice Program",
+      "date": "2026-12-21T17:00:00",
+      "location": "Mt. Jefferson State Natural Area (Sunset Overlook)",
+      "description": "Take a nature break this holiday season and warm up by the fire. Join us for a Winter Solstice Sunset on Mt. Jefferson. December 21st is the longest night of the year, so bring a warm coat and your ce",
+      "source": "NC State Parks",
+      "url": "https://events.dncr.nc.gov/event/winter-solstice-program",
+      "latitude": 36.390724,
+      "longitude": -81.482121
+    },
+    {
       "id": "e802e38fa679",
       "title": "Alleghany Jubilee",
       "date": "2026-12-21T18:00:00",
@@ -692,6 +659,17 @@
       "url": "https://www.blueridgemusicnc.com/event/alleghany-jubilee/2026-12-21/",
       "latitude": 36.5057655,
       "longitude": -81.1211449
+    },
+    {
+      "id": "350b8aa7d3da",
+      "title": "Kids Scavenger Hunt",
+      "date": "2026-12-23T14:00:00",
+      "location": "Stone Mountain State Park",
+      "description": "If you like seeking out items in nature, this program is for you! Use your detective skills and join a Ranger at the Visitor Center to go on a nature scavenger hunt. Weather Permitting.",
+      "source": "NC State Parks",
+      "url": "https://events.dncr.nc.gov/event/kids-scavenger-hunt-2407",
+      "latitude": 36.382303,
+      "longitude": -81.021128
     },
     {
       "id": "1f848b5918cc",
@@ -846,6 +824,17 @@
       "url": "https://www.apptheatre.org/events-and-tickets/noon-years-eve-cinderella-7e8wb",
       "latitude": 36.2157,
       "longitude": -81.6752
+    },
+    {
+      "id": "27120994bebd",
+      "title": "Skins and Skulls",
+      "date": "2026-12-31T14:00:00",
+      "location": "Stone Mountain State Park",
+      "description": "Join a Ranger at the Visitor Center to learn about the variety of animals that call Stone Mountain State Park their home. You will be able to see a few animals\u2019 pelts and skulls.",
+      "source": "NC State Parks",
+      "url": "https://events.dncr.nc.gov/event/skins-and-skulls-1931",
+      "latitude": 36.382303,
+      "longitude": -81.021128
     },
     {
       "id": "8f92c178b5fe",
@@ -1119,6 +1108,17 @@
       "description": "If you love to flatfoot, clog, square dance, or just tap your foot to old-time mountain music, the Alleghany Jubilee is where you want to be! December 12/1 \u2013 Tuesday Potluck Supper (6 pm) 12/5 \u2013 Yates",
       "source": "Blue Ridge Music NC",
       "url": "https://www.blueridgemusicnc.com/event/alleghany-jubilee/2027-01-16/",
+      "latitude": 36.5057655,
+      "longitude": -81.1211449
+    },
+    {
+      "id": "d33d1f70d851",
+      "title": "Alleghany Jubilee",
+      "date": "2027-01-18T18:00:00",
+      "location": "Alleghany Jubilee, Sparta, NC",
+      "description": "If you love to flatfoot, clog, square dance, or just tap your foot to old-time mountain music, the Alleghany Jubilee is where you want to be! December 12/1 \u2013 Tuesday Potluck Supper (6 pm) 12/5 \u2013 Yates",
+      "source": "Blue Ridge Music NC",
+      "url": "https://www.blueridgemusicnc.com/event/alleghany-jubilee/2027-01-18/",
       "latitude": 36.5057655,
       "longitude": -81.1211449
     },
@@ -1442,6 +1442,17 @@
       "longitude": -81.6746
     },
     {
+      "id": "b7797edab7fb",
+      "title": "Old-Time Jam at the Jones House",
+      "date": "2027-04-01T19:00:00",
+      "location": "NC",
+      "description": "Every Thursday evening from 7-10 PM, join local and visiting musicians at the Jones House for an old-time jam session. Bring your banjo, fiddle, guitar, mandolin \u2013 or whatever old-time acoustic instru",
+      "source": "Downtown Boone",
+      "url": "https://downtownboonenc.com/eventinfo/old-time-jam-at-the-jones-house/2027-04-01/",
+      "latitude": 36.2168,
+      "longitude": -81.6746
+    },
+    {
       "id": "8d93c7d52c51",
       "title": "Ola Belle Reed Songwriters Retreat",
       "date": "2027-04-02T10:00:00",
@@ -1486,28 +1497,6 @@
       "longitude": -81.6746
     },
     {
-      "id": "2e8141ccff35",
-      "title": "\u2018Local Love\u2019 Lineup Revealed for FloydFest 26~Daydream (July 22-26, 2026)",
-      "date": "2027-07-22T10:00:00",
-      "location": "Boone, NC",
-      "description": "",
-      "source": "High Country Press",
-      "url": "https://www.hcpress.com/events/local-love-lineup-revealed-for-floydfest-26daydream-july-22-26-2026.html",
-      "latitude": 36.2168,
-      "longitude": -81.6746
-    },
-    {
-      "id": "dbfb3340021f",
-      "title": "Announcing FloydFest 26~Daydream, July 22-26, 2026; Tedeschi Trucks Band, My Morning Jacket, Stephen Wilson Jr., Lukas Nelson to Headline \u2013 Tickets on Sale Now with \u2018Early-Bird\u2019 Pricing",
-      "date": "2027-07-22T10:00:00",
-      "location": "Boone, NC",
-      "description": "",
-      "source": "High Country Press",
-      "url": "https://www.hcpress.com/entertainment/announcing-floydfest-26daydream-july-22-26-2026-tedeschi-trucks-band-my-morning-jacket-stephen-wilson-jr-lukas-nelson-to-headline-tickets-on-sale-now.html",
-      "latitude": 36.2168,
-      "longitude": -81.6746
-    },
-    {
       "id": "bb02f100d892",
       "title": "Sunrise at the Swinging Bridge",
       "date": "2027-08-07T05:50:00",
@@ -1519,13 +1508,13 @@
       "longitude": -81.8462718
     },
     {
-      "id": "b0a7543244c6",
-      "title": "St. Mary of the Hills welcomes SoLa Bazaar on Sunday, September 14",
-      "date": "2027-09-14T10:00:00",
+      "id": "edb8882acf69",
+      "title": "Tomato Trail Connects High Country Shoppers with Local Food",
+      "date": "2027-09-05T10:00:00",
       "location": "Boone, NC",
       "description": "",
       "source": "High Country Press",
-      "url": "https://www.hcpress.com/announcements/st-mary-of-the-hills-welcomes-sola-bazaar-on-sunday-september-14.html",
+      "url": "https://www.hcpress.com/front-page/tomato-trail-connects-high-country-shoppers-with-local-food.html",
       "latitude": 36.2168,
       "longitude": -81.6746
     },
@@ -1541,19 +1530,85 @@
       "longitude": -81.8462718
     },
     {
-      "id": "b6251ba5855b",
-      "title": "AppleFEST at the Watauga County Farmers\u2019 Market \u2013 Saturday, October 4th",
-      "date": "2027-10-04T10:00:00",
+      "id": "81a246521987",
+      "title": "Watauga, Avery Obituaries \u2013 October 6th, 2026",
+      "date": "2027-10-06T10:00:00",
       "location": "Boone, NC",
       "description": "",
       "source": "High Country Press",
-      "url": "https://www.hcpress.com/announcements/applefest-at-the-watauga-county-farmers-market-saturday-october-4th.html",
+      "url": "https://www.hcpress.com/front-page/watauga-avery-obituaries-october-6th-2026.html",
+      "latitude": 36.2168,
+      "longitude": -81.6746
+    },
+    {
+      "id": "6bd73d8435b0",
+      "title": "WATA 1450 & 96.5 Named NCAB\u2019s 2026 Non-Metro Station of the Year",
+      "date": "2027-10-08T10:00:00",
+      "location": "Boone, NC",
+      "description": "",
+      "source": "High Country Press",
+      "url": "https://www.hcpress.com/front-page/wata-1450-96-5-named-ncabs-2026-non-metro-station-of-the-year.html",
+      "latitude": 36.2168,
+      "longitude": -81.6746
+    },
+    {
+      "id": "e76093af89a9",
+      "title": "Downtown Boone Development Association Receives $25,000 from Appalachian Regional Commission",
+      "date": "2027-10-08T10:00:00",
+      "location": "Boone, NC",
+      "description": "",
+      "source": "High Country Press",
+      "url": "https://www.hcpress.com/boone/downtown-boone-development-association-receives-25000-from-appalachian-regional-commission.html",
+      "latitude": 36.2168,
+      "longitude": -81.6746
+    },
+    {
+      "id": "ac06fea53f85",
+      "title": "Watauga, Avery Obituaries \u2013 October 13th, 2026",
+      "date": "2027-10-13T10:00:00",
+      "location": "Boone, NC",
+      "description": "",
+      "source": "High Country Press",
+      "url": "https://www.hcpress.com/front-page/watauga-avery-obituaries-october-13th-2026.html",
+      "latitude": 36.2168,
+      "longitude": -81.6746
+    },
+    {
+      "id": "f87d415126a7",
+      "title": "Watauga, Avery Obituaries \u2013 October 20th, 2026",
+      "date": "2027-10-20T10:00:00",
+      "location": "Boone, NC",
+      "description": "",
+      "source": "High Country Press",
+      "url": "https://www.hcpress.com/front-page/watauga-avery-obituaries-october-20th-2026.html",
+      "latitude": 36.2168,
+      "longitude": -81.6746
+    },
+    {
+      "id": "7b25ef0b935f",
+      "title": "Watauga, Avery Obituaries \u2013 October 27th, 2026",
+      "date": "2027-10-27T10:00:00",
+      "location": "Boone, NC",
+      "description": "",
+      "source": "High Country Press",
+      "url": "https://www.hcpress.com/obits/watauga-avery-obituaries-october-27th-2026.html",
+      "latitude": 36.2168,
+      "longitude": -81.6746
+    },
+    {
+      "id": "db74129ce742",
+      "title": "Watauga, Avery Obituaries \u2013 November 3, 2026",
+      "date": "2027-11-03T10:00:00",
+      "location": "Boone, NC",
+      "description": "",
+      "source": "High Country Press",
+      "url": "https://www.hcpress.com/front-page/watauga-avery-obituaries-november-3-2026.html",
       "latitude": 36.2168,
       "longitude": -81.6746
     }
   ],
-  "last_updated": "2026-12-02T08:22:22.296236",
-  "total_events": 141,
+  "last_updated": "2026-12-04T07:19:21.079542",
+  "total_events": 146,
   "sources": [
     "Manual Events",
     "High Country Host",
