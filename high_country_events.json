@@ -1,193 +1,6 @@
 {
   "events": [
     {
-      "id": "3932749615a2",
-      "title": "The Art of Walking",
-      "date": "2026-12-04T15:00:00",
-      "location": "The Turchin Center for the Visual Arts, 423 W. King Street, Boone, N, 28608, United States",
-      "description": "The Art of Walking Boone Greenway and Kennedy Trail First Fridays, 3:00-4:30pm A 3-mile loop with an art theme to complement the First Friday Art Crawl in Boone on the first Friday of each month. No e",
-      "source": "Downtown Boone",
-      "url": "https://downtownboonenc.com/eventinfo/the-art-of-walking/2026-12-04/",
-      "latitude": 36.2168,
-      "longitude": -81.6746
-    },
-    {
-      "id": "62f60e1166b1",
-      "title": "First Friday Art Crawl at the Turchin",
-      "date": "2026-12-04T16:00:00",
-      "location": "The Turchin Center for the Visual Arts, 423 W. King Street, Boone, N, 28608, United States",
-      "description": "Join us at the Turchin Center for the Visual Arts every First Friday of the month (except January) as downtown Boone comes alive with creativity, community, and celebration! Explore our captivating ga",
-      "source": "Downtown Boone",
-      "url": "https://downtownboonenc.com/eventinfo/first-friday-art-crawl-at-the-turchin/2026-12-04/",
-      "latitude": 36.2168,
-      "longitude": -81.6746
-    },
-    {
-      "id": "ab5067a13c1b",
-      "title": "West Jefferson Christmas Crawl",
-      "date": "2026-12-04T17:00:00",
-      "location": "NC",
-      "description": "If you are looking for a festive way to spend time in downtown West Jefferson, a Christmas Gallery Crawl is definitely the way to go! There are so many wonderful shops and galleries featuring decorati",
-      "source": "Ashe County Arts",
-      "url": "https://ashecountyarts.org/event/west-jefferson-christmas-crawl/",
-      "latitude": 36.4013,
-      "longitude": -81.4874
-    },
-    {
-      "id": "414300a67356",
-      "title": "Festive First Friday: Solar Christmas Tree Lighting",
-      "date": "2026-12-04T17:00:00",
-      "location": "The Jones House Cultural Center, 604 W. King Street, Boone, NC, 28607, United States",
-      "description": "Festive First Friday & Solar Tree Lighting Friday, December 4th | 5-8 PM Kick off the holiday season with the Town of Boone and the Downtown Boone Development Association at the annual Festive First F",
-      "source": "Downtown Boone",
-      "url": "https://downtownboonenc.com/eventinfo/festive-first-friday-solar-christmas-tree-lighting/",
-      "latitude": 36.2168,
-      "longitude": -81.6746
-    },
-    {
-      "id": "4e814987b4d4",
-      "title": "Banner Elk Christmas Tree Lighting",
-      "date": "2026-12-04T18:00:00",
-      "location": "Corner of Main Park, NC",
-      "description": "",
-      "source": "High Country Host",
-      "url": "https://highcountryhost.com/High-Country-Events-Calendar",
-      "latitude": 36.2168,
-      "longitude": -81.6746
-    },
-    {
-      "id": "43dda486bca3",
-      "title": "Gallery Crawl",
-      "date": "2026-12-04T19:00:00",
-      "location": "Downtown West Jefferson",
-      "description": "",
-      "source": "High Country Host",
-      "url": "https://highcountryhost.com/High-Country-Events-Calendar",
-      "latitude": 36.2168,
-      "longitude": -81.6746
-    },
-    {
-      "id": "81730e97c3d3",
-      "title": "Phipps General Store Jam",
-      "date": "2026-12-04T19:00:00",
-      "location": "Phipps General Store, Lansing, NC",
-      "description": "On Fridays, the doors open to Phipps General Store for a jam session that can be one of the most lively in the region. Spectators sit and chat on benches by the old counter or in chairs surrounding th",
-      "source": "Blue Ridge Music NC",
-      "url": "https://www.blueridgemusicnc.com/event/phipps-general-store-jam/2026-12-04/",
-      "latitude": 36.504961,
-      "longitude": -81.448992
-    },
-    {
-      "id": "33cfd33b5c55",
-      "title": "Festive First Friday And Solar Tree Lighting",
-      "date": "2026-12-04T20:00:00",
-      "location": "King Street, NC",
-      "description": "",
-      "source": "High Country Host",
-      "url": "https://highcountryhost.com/High-Country-Events-Calendar",
-      "latitude": 36.2168,
-      "longitude": -81.6746
-    },
-    {
-      "id": "ee66905de65a",
-      "title": "A Carolina Snowbelle Christmas",
-      "date": "2026-12-04T20:00:00.562000",
-      "location": "Appalachian Theatre, 559 W King St, Boone, NC",
-      "description": "The High Country Holiday Spectacular is back!Presented by Project Dance Foundation",
-      "source": "Appalachian Theatre",
-      "url": "https://www.apptheatre.org/events-and-tickets/carolina-snowbelle-christmas-2026",
-      "latitude": 36.2157,
-      "longitude": -81.6752
-    },
-    {
-      "id": "0072fcf1594e",
-      "title": "Toy Sheep Microcinema: Cruel Yule",
-      "date": "2026-12-04T20:30:00.098000",
-      "location": "Appalachian Theatre, 559 W King St, Boone, NC",
-      "description": "offbeat Christmas movies that offer alternatives to saccharine Hallmark cheer. Presented by Toy Sheep Microcinema, Awesome Space, ASU\u2019s High Country Humanities, and the Appalachian Theatre",
-      "source": "Appalachian Theatre",
-      "url": "https://www.apptheatre.org/events-and-tickets/tsm-cruel-yule",
-      "latitude": 36.2157,
-      "longitude": -81.6752
-    },
-    {
-      "id": "18e87ecddf15",
-      "title": "Saturday with Santa",
-      "date": "2026-12-05T08:30:00",
-      "location": "Ashe Arts Center, 303 School Ave, West Jefferson, NC, 28694, United States",
-      "description": "Santa returns to the Ashe Arts Center in Downtown West Jefferson on Saturday, December 5th! This event is free but availability is limited so registration is required. Register using the link below. S",
-      "source": "Ashe County Arts",
-      "url": "https://ashecountyarts.org/event/saturday-with-santa/",
-      "latitude": 36.4013,
-      "longitude": -81.4874
-    },
-    {
-      "id": "ef793a6736a9",
-      "title": "History, Naturally: Ranger-Led Talks and Activities (Blue Ridge Parkway Visitor Center - Milepost 384)",
-      "date": "2026-12-05T09:00:00",
-      "location": "This program will be inside the visitor center. We are at Milepost 384, and our \"normal\" street address is 195 Hemphill Knob Road, Asheville NC 28803.",
-      "description": "The Blue Ridge mountains have a long history, both when it comes to nature, and when it comes to people. And park rangers get excited about all of it. There\u2019s so much to cover, we change the topics of",
-      "source": "NPS Blue Ridge Pkwy",
-      "url": "https://www.nps.gov/blri/planyourvisit/events.htm",
-      "latitude": 36.143,
-      "longitude": -81.8576
-    },
-    {
-      "id": "de020bf6e014",
-      "title": "Jam Sessions at the Barber Shop",
-      "date": "2026-12-05T11:00:00",
-      "location": "The Drexel Barber Shop, Drexel, NC",
-      "description": "One of the more quaint musical venues in the Blue Ridge region is the tiny Drexel Barber Shop in the little town of Drexel. The shop features a very informal jam session. Thursday, Friday, and Saturda",
-      "source": "Blue Ridge Music NC",
-      "url": "https://www.blueridgemusicnc.com/event/jam-sessions-at-the-barber-shop/2026-12-05/",
-      "latitude": 35.7569441,
-      "longitude": -81.6045213
-    },
-    {
-      "id": "6d8d654d3ea8",
-      "title": "Christmas Open House",
-      "date": "2026-12-05T11:00:00",
-      "location": "Mountain Gateway Museum and Heritage Center",
-      "description": "Mountain Gateway Museum will host its Christmas Open House on Saturday, Dec. 5, from 11 a.m. to 4 p.m. There will be festive activities, family-friendly crafts, seasonal refreshments, and the opening ",
-      "source": "NC State Parks",
-      "url": "https://events.dncr.nc.gov/event/christmas-open-house-7229",
-      "latitude": 35.627587,
-      "longitude": -82.180647
-    },
-    {
-      "id": "8280bd11db6e",
-      "title": "King Street Indoor Farmers Market",
-      "date": "2026-12-05T13:00:00",
-      "location": "\u200bWatauga County Agricultural Conference Center, NC",
-      "description": "",
-      "source": "High Country Host",
-      "url": "https://highcountryhost.com/High-Country-Events-Calendar",
-      "latitude": 36.2168,
-      "longitude": -81.6746
-    },
-    {
-      "id": "d6e5e0dd0eae",
-      "title": "Ashe County Holiday Farmers Market",
-      "date": "2026-12-05T14:00:00",
-      "location": "Backstreet Park, NC",
-      "description": "",
-      "source": "High Country Host",
-      "url": "https://highcountryhost.com/High-Country-Events-Calendar",
-      "latitude": 36.2168,
-      "longitude": -81.6746
-    },
-    {
-      "id": "0f0946c100b8",
-      "title": "Christmas Craft Fair",
-      "date": "2026-12-05T17:00:00",
-      "location": "\u200bEmerson Black Building, NC",
-      "description": "",
-      "source": "High Country Host",
-      "url": "https://highcountryhost.com/High-Country-Events-Calendar",
-      "latitude": 36.2168,
-      "longitude": -81.6746
-    },
-    {
       "id": "8b47bd6be5f9",
       "title": "Carolina Comedy Parlor",
       "date": "2026-12-05T19:00:00",
@@ -1464,6 +1277,28 @@
       "longitude": -81.4874
     },
     {
+      "id": "aa9a9cb50c2f",
+      "title": "First Friday Art Crawl at the Turchin",
+      "date": "2027-04-02T16:00:00",
+      "location": "The Turchin Center for the Visual Arts, 423 W. King Street, Boone, N, 28608, United States",
+      "description": "Join us at the Turchin Center for the Visual Arts every First Friday of the month (except January) as downtown Boone comes alive with creativity, community, and celebration! Explore our captivating ga",
+      "source": "Downtown Boone",
+      "url": "https://downtownboonenc.com/eventinfo/first-friday-art-crawl-at-the-turchin/2027-04-02/",
+      "latitude": 36.2168,
+      "longitude": -81.6746
+    },
+    {
+      "id": "39536a4611e7",
+      "title": "Old-Time Jam at the Jones House",
+      "date": "2027-04-08T19:00:00",
+      "location": "NC",
+      "description": "Every Thursday evening from 7-10 PM, join local and visiting musicians at the Jones House for an old-time jam session. Bring your banjo, fiddle, guitar, mandolin \u2013 or whatever old-time acoustic instru",
+      "source": "Downtown Boone",
+      "url": "https://downtownboonenc.com/eventinfo/old-time-jam-at-the-jones-house/2027-04-08/",
+      "latitude": 36.2168,
+      "longitude": -81.6746
+    },
+    {
       "id": "8953d791c353",
       "title": "Ed Perzel Chamber Music Series: Trio Confero",
       "date": "2027-04-11T14:30:00",
@@ -1473,6 +1308,17 @@
       "url": "https://ashecountyarts.org/event/galvin/",
       "latitude": 36.4013,
       "longitude": -81.4874
+    },
+    {
+      "id": "795216ec5a9e",
+      "title": "Old-Time Jam at the Jones House",
+      "date": "2027-04-15T19:00:00",
+      "location": "NC",
+      "description": "Every Thursday evening from 7-10 PM, join local and visiting musicians at the Jones House for an old-time jam session. Bring your banjo, fiddle, guitar, mandolin \u2013 or whatever old-time acoustic instru",
+      "source": "Downtown Boone",
+      "url": "https://downtownboonenc.com/eventinfo/old-time-jam-at-the-jones-house/2027-04-15/",
+      "latitude": 36.2168,
+      "longitude": -81.6746
     },
     {
       "id": "2d378235528b",
@@ -1605,10 +1451,21 @@
       "url": "https://www.hcpress.com/front-page/watauga-avery-obituaries-november-3-2026.html",
       "latitude": 36.2168,
       "longitude": -81.6746
+    },
+    {
+      "id": "d7e2bb1f477c",
+      "title": "Boone United Methodist Hosts 69th Annual Farm City Banquet on Nov 5",
+      "date": "2027-11-05T10:00:00",
+      "location": "Boone, NC",
+      "description": "",
+      "source": "High Country Press",
+      "url": "https://www.hcpress.com/front-page/boone-united-methodist-hosts-69th-annual-farm-city-banquet-on-nov-5.html",
+      "latitude": 36.2168,
+      "longitude": -81.6746
     }
   ],
-  "last_updated": "2026-12-04T07:19:21.079542",
-  "total_events": 146,
+  "last_updated": "2026-12-05T19:01:26.709735",
+  "total_events": 133,
   "sources": [
     "Manual Events",
     "High Country Host",
