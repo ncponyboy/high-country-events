@@ -1,94 +1,6 @@
 {
   "events": [
     {
-      "id": "8b47bd6be5f9",
-      "title": "Carolina Comedy Parlor",
-      "date": "2026-12-05T19:00:00",
-      "location": "Mysterium, NC",
-      "description": "",
-      "source": "High Country Host",
-      "url": "https://highcountryhost.com/High-Country-Events-Calendar",
-      "latitude": 36.2168,
-      "longitude": -81.6746
-    },
-    {
-      "id": "8d80d646592b",
-      "title": "Alleghany Jubilee",
-      "date": "2026-12-05T19:00:00",
-      "location": "Alleghany Jubilee, Sparta, NC",
-      "description": "If you love to flatfoot, clog, square dance, or just tap your foot to old-time mountain music, the Alleghany Jubilee is where you want to be! December 12/1 \u2013 Tuesday Potluck Supper (6 pm) 12/5 \u2013 Yates",
-      "source": "Blue Ridge Music NC",
-      "url": "https://www.blueridgemusicnc.com/event/alleghany-jubilee/2026-12-05/",
-      "latitude": 36.5057655,
-      "longitude": -81.1211449
-    },
-    {
-      "id": "84a28a8e3832",
-      "title": "The Carolina Comedy Magic Parlor",
-      "date": "2026-12-05T19:00:00",
-      "location": "Mysterium Escape Adventure, 737 W. King Street, Boone, NC, 28607, United States",
-      "description": "Looking for something unforgettable to do in Boone? Experience an intimate 20-seat comedy magic show filled with laughter, masterful sleight of hand, audience interaction and astonishing moments\u2014all j",
-      "source": "Downtown Boone",
-      "url": "https://downtownboonenc.com/eventinfo/the-carolina-comedy-magic-parlor/2026-12-05/",
-      "latitude": 36.2168,
-      "longitude": -81.6746
-    },
-    {
-      "id": "ee19692f0234",
-      "title": "A Small Town Christmas And Banner Elk Parade",
-      "date": "2026-12-05T20:00:00",
-      "location": "Various Locations, NC",
-      "description": "",
-      "source": "High Country Host",
-      "url": "https://highcountryhost.com/High-Country-Events-Calendar",
-      "latitude": 36.2168,
-      "longitude": -81.6746
-    },
-    {
-      "id": "982fef3d06f3",
-      "title": "Wilkesboro Parade And Christmas In The Commons",
-      "date": "2026-12-05T20:00:00",
-      "location": "Historic Downtown Wilkesboro and North Wilkesboro",
-      "description": "",
-      "source": "High Country Host",
-      "url": "https://highcountryhost.com/High-Country-Events-Calendar",
-      "latitude": 36.2168,
-      "longitude": -81.6746
-    },
-    {
-      "id": "640a7f9ef331",
-      "title": "History, Naturally: Ranger-Led Talks and Activities (Blue Ridge Parkway Visitor Center - Milepost 384)",
-      "date": "2026-12-06T09:00:00",
-      "location": "This program will be inside the visitor center. We are at Milepost 384, and our \"normal\" street address is 195 Hemphill Knob Road, Asheville NC 28803.",
-      "description": "The Blue Ridge mountains have a long history, both when it comes to nature, and when it comes to people. And park rangers get excited about all of it. There\u2019s so much to cover, we change the topics of",
-      "source": "NPS Blue Ridge Pkwy",
-      "url": "https://www.nps.gov/blri/planyourvisit/events.htm",
-      "latitude": 36.143,
-      "longitude": -81.8576
-    },
-    {
-      "id": "501c46ca5e3b",
-      "title": "Santa At Mast General Store",
-      "date": "2026-12-06T15:00:00",
-      "location": "Mast General Store or Mast Store Annex, NC",
-      "description": "",
-      "source": "High Country Host",
-      "url": "https://highcountryhost.com/High-Country-Events-Calendar",
-      "latitude": 36.2168,
-      "longitude": -81.6746
-    },
-    {
-      "id": "04eb9821ae7c",
-      "title": "Alleghany Jubilee",
-      "date": "2026-12-07T18:00:00",
-      "location": "Alleghany Jubilee, Sparta, NC",
-      "description": "If you love to flatfoot, clog, square dance, or just tap your foot to old-time mountain music, the Alleghany Jubilee is where you want to be! December 12/1 \u2013 Tuesday Potluck Supper (6 pm) 12/5 \u2013 Yates",
-      "source": "Blue Ridge Music NC",
-      "url": "https://www.blueridgemusicnc.com/event/alleghany-jubilee/2026-12-07/",
-      "latitude": 36.5057655,
-      "longitude": -81.1211449
-    },
-    {
       "id": "04e70c26b0e6",
       "title": "Boone Junior Appalachian Musicians \u2013 Fall 2026 Recital",
       "date": "2026-12-08T17:30:00",
@@ -133,6 +45,17 @@
       "longitude": -81.6746
     },
     {
+      "id": "50e25d39476c",
+      "title": "Wksk Live Radio Show",
+      "date": "2026-12-11T11:00:00",
+      "location": "Ashe Civic Center, NC",
+      "description": "",
+      "source": "High Country Host",
+      "url": "https://highcountryhost.com/High-Country-Events-Calendar",
+      "latitude": 36.2168,
+      "longitude": -81.6746
+    },
+    {
       "id": "186c3bc8912e",
       "title": "Homestead History",
       "date": "2026-12-11T14:00:00",
@@ -155,6 +78,28 @@
       "longitude": -81.5956692
     },
     {
+      "id": "7ac892f4e3fa",
+      "title": "Thomas Cassell and Tim Stafford at Jones House",
+      "date": "2026-12-11T19:00:00",
+      "location": "The Jones House, NC",
+      "description": "December 11 at 7:30pm Tickets $20 Thomas Cassell and Tim Stafford Originally from the sacred bluegrass mountains of southwestern Virginia, Thomas Cassell is in the highest rank of modern bluegrass mus",
+      "source": "High Country Host",
+      "url": "https://highcountryhost.com/High-Country-Events-Calendar",
+      "latitude": 36.2168,
+      "longitude": -81.6746
+    },
+    {
+      "id": "71425f4241e7",
+      "title": "Blue Ridge Opry with Kelley Breiding",
+      "date": "2026-12-11T19:00:00",
+      "location": "\u200bAshe Civic Center, NC",
+      "description": "Get ready to step back in time with a down-home dose of classic country charm! The Blue Ridge Opry comes to the Ashe Civic Center for a special edition of its nostalgic country music variety show \u2014 in",
+      "source": "High Country Host",
+      "url": "https://highcountryhost.com/High-Country-Events-Calendar",
+      "latitude": 36.2168,
+      "longitude": -81.6746
+    },
+    {
       "id": "9a386db3bd26",
       "title": "Phipps General Store Jam",
       "date": "2026-12-11T19:00:00",
@@ -164,39 +109,6 @@
       "url": "https://www.blueridgemusicnc.com/event/phipps-general-store-jam/2026-12-11/",
       "latitude": 36.504961,
       "longitude": -81.448992
-    },
-    {
-      "id": "771e4aaf3b55",
-      "title": "Thomas Cassell and Tim Stafford at Jones House",
-      "date": "2026-12-11T19:30:00",
-      "location": "Jones House Cultural Center, Boone, NC",
-      "description": "December 11 at 7:30pm Tickets $20 Thomas Cassell and Tim Stafford Originally from the sacred bluegrass mountains of southwestern Virginia, Thomas Cassell is in the highest rank of modern bluegrass mus",
-      "source": "Blue Ridge Music NC",
-      "url": "https://www.blueridgemusicnc.com/event/thomas-cassell-and-tim-stafford-at-jones-house/",
-      "latitude": 36.2186447,
-      "longitude": -81.6830501
-    },
-    {
-      "id": "0b9b84297cbb",
-      "title": "Blue Ridge Opry with Kelley Breiding",
-      "date": "2026-12-11T19:30:00",
-      "location": "Ashe Civic Center, West Jefferson, NC",
-      "description": "Get ready to step back in time with a down-home dose of classic country charm! The Blue Ridge Opry comes to the Ashe Civic Center for a special edition of its nostalgic country music variety show \u2014 in",
-      "source": "Blue Ridge Music NC",
-      "url": "https://www.blueridgemusicnc.com/event/blue-ridge-opry-with-kelley-breiding/",
-      "latitude": 36.398525,
-      "longitude": -81.4804607
-    },
-    {
-      "id": "e2c0fdc7b5e2",
-      "title": "The Blue Ridge Opry",
-      "date": "2026-12-11T19:30:00",
-      "location": "Ashe Civic Center, 962 Mt Jefferson Rd, West Jefferson, NC, 28694, United States",
-      "description": "The Blue Ridge Oprywith Your Host Kelley Breiding Friday, December 117:30 PMAshe Civic Center Tickets: $22.50 Adult, $7.50 Student Get Tickets Get ready to step back in time with a down-home dose of c",
-      "source": "Ashe County Arts",
-      "url": "https://ashecountyarts.org/event/opry/",
-      "latitude": 36.4013,
-      "longitude": -81.4874
     },
     {
       "id": "5004b52f707c",
@@ -233,14 +145,25 @@
     },
     {
       "id": "d4d385ab2f4b",
-      "title": "580 WKSK Live Old Time and Bluegrass Show: Gap Civil",
+      "title": "580 WKSK Live Old Time and Bluegrass Show",
       "date": "2026-12-12T11:00:00",
       "location": "Ashe Civic Center, West Jefferson, NC",
-      "description": "WKSK\u2019S Old Time and Bluegrass Show Returns LIVE to the Ashe Civic Center! Saturday, December 12 \u201cJust a little after eleven\u201d Featuring Gap Civil with Host Tom Hartman Free & Open to the Public, 11 AM.",
+      "description": "This long-time partnership with WKSK The Farm, our local radio station, is a wonderful way to experience local and regional live music. See AsheCountyArts.org for updates on these shows. Admission is ",
       "source": "Blue Ridge Music NC",
       "url": "https://www.blueridgemusicnc.com/event/580-wksk-live-old-time-and-bluegrass-show/2026-12-12/",
       "latitude": 36.398525,
       "longitude": -81.4804607
+    },
+    {
+      "id": "44b95a77d1c3",
+      "title": "King Street Indoor Farmers Market",
+      "date": "2026-12-12T13:00:00",
+      "location": "\u200bWatauga County Agricultural Conference Center, NC",
+      "description": "",
+      "source": "High Country Host",
+      "url": "https://highcountryhost.com/High-Country-Events-Calendar",
+      "latitude": 36.2168,
+      "longitude": -81.6746
     },
     {
       "id": "6e97cdd18718",
@@ -254,6 +177,17 @@
       "longitude": -81.293032
     },
     {
+      "id": "1651ad98d2dd",
+      "title": "Boone Holiday Parade",
+      "date": "2026-12-12T18:00:00",
+      "location": "King St., NC",
+      "description": "",
+      "source": "High Country Host",
+      "url": "https://highcountryhost.com/High-Country-Events-Calendar",
+      "latitude": 36.2168,
+      "longitude": -81.6746
+    },
+    {
       "id": "5e250989680d",
       "title": "Astronomy Observation with Forsyth County Astronomical Society",
       "date": "2026-12-12T18:15:00",
@@ -263,6 +197,17 @@
       "url": "https://events.dncr.nc.gov/event/astronomy-observation-with-forsyth-county-astronomical-society-2473",
       "latitude": 36.382303,
       "longitude": -81.021128
+    },
+    {
+      "id": "0a6781fdd80e",
+      "title": "Carolina Comedy Parlor",
+      "date": "2026-12-12T19:00:00",
+      "location": "Mysterium, NC",
+      "description": "",
+      "source": "High Country Host",
+      "url": "https://highcountryhost.com/High-Country-Events-Calendar",
+      "latitude": 36.2168,
+      "longitude": -81.6746
     },
     {
       "id": "57d6b0b7f0b1",
@@ -296,6 +241,28 @@
       "url": "https://www.nps.gov/blri/planyourvisit/events.htm",
       "latitude": 36.143,
       "longitude": -81.8576
+    },
+    {
+      "id": "3a6602c0c652",
+      "title": "Santa At Mast General Store",
+      "date": "2026-12-13T15:00:00",
+      "location": "Mast General Store, NC",
+      "description": "",
+      "source": "High Country Host",
+      "url": "https://highcountryhost.com/High-Country-Events-Calendar",
+      "latitude": 36.2168,
+      "longitude": -81.6746
+    },
+    {
+      "id": "a12748fd520f",
+      "title": "Knitflix: The Holiday (2006)",
+      "date": "2026-12-13T15:00:00.256000",
+      "location": "Appalachian Theatre, 559 W King St, Boone, NC",
+      "description": "Join us for an evening of cozy crafting and holiday cinema!",
+      "source": "Appalachian Theatre",
+      "url": "https://www.apptheatre.org/events-and-tickets/knitflix-theholiday",
+      "latitude": 36.2157,
+      "longitude": -81.6752
     },
     {
       "id": "b4f22c854182",
@@ -408,17 +375,6 @@
       "longitude": -81.167624
     },
     {
-      "id": "a0dbdf7e7189",
-      "title": "Wordkeepers",
-      "date": "2026-12-19T15:30:00",
-      "location": "Ashe Arts Center, 303 School Ave, West Jefferson, NC, 28694, United States",
-      "description": "Ashe Arts Invites Local Writers Wordkeepers Gathering The Ashe County Arts Council invites writers from across the High Country to join the next Wordkeepers event on Saturday, December 19, at 4 pm. Mu",
-      "source": "Ashe County Arts",
-      "url": "https://ashecountyarts.org/event/wordkeeper3/",
-      "latitude": 36.4013,
-      "longitude": -81.4874
-    },
-    {
       "id": "c28a84bbdaac",
       "title": "Alleghany Jubilee",
       "date": "2026-12-19T19:00:00",
@@ -450,6 +406,17 @@
       "url": "https://events.dncr.nc.gov/event/mammals-of-rendezvous-mountain-4599",
       "latitude": 36.225483,
       "longitude": -81.293032
+    },
+    {
+      "id": "a89c7e6ad4b2",
+      "title": "Miracle on 34th Street (1947)",
+      "date": "2026-12-20T16:30:00.256000",
+      "location": "Appalachian Theatre, 559 W King St, Boone, NC",
+      "description": "The classic 1947 holiday film. Sponsored by Allen Wealth Management",
+      "source": "Appalachian Theatre",
+      "url": "https://www.apptheatre.org/events-and-tickets/miracle-on34th-street",
+      "latitude": 36.2157,
+      "longitude": -81.6752
     },
     {
       "id": "14277a225c94",
@@ -936,6 +903,17 @@
       "longitude": -81.1211449
     },
     {
+      "id": "62aec1240f3e",
+      "title": "Weekly Jam Sessions at the Jones House",
+      "date": "2027-01-21T19:00:00",
+      "location": "Jones House Cultural Center, Boone, NC",
+      "description": "Every Thursday evening from 7-10 PM, join local and visiting musicians at the Jones House for an old-time jam session. Bring your banjo, fiddle, guitar, mandolin \u2013 or whatever old-time acoustic instru",
+      "source": "Blue Ridge Music NC",
+      "url": "https://www.blueridgemusicnc.com/event/weekly-jam-sessions-at-the-jones-house/2027-01-21/",
+      "latitude": 36.2186447,
+      "longitude": -81.6830501
+    },
+    {
       "id": "857ec34a1a34",
       "title": "Old-Time Jam at the Jones House",
       "date": "2027-01-21T19:00:00",
@@ -945,17 +923,6 @@
       "url": "https://downtownboonenc.com/eventinfo/old-time-jam-at-the-jones-house/2027-01-21/",
       "latitude": 36.2168,
       "longitude": -81.6746
-    },
-    {
-      "id": "abd4df4e2e9a",
-      "title": "Ed Perzel Chamber Music Series: Appalachian State Faculty Ensemble",
-      "date": "2027-01-24T14:30:00",
-      "location": "Ashe Arts Center, 303 School Ave, West Jefferson, NC, 28694, United States",
-      "description": "The Ed Perzel Chamber Music Series Presents: Appalachian State Faculty EnsembleSunday, January 24th2:30 PMAshe Arts Center Tickets: $18.50 Adult, $7.50 StudentSeating is General Admission Get Tickets ",
-      "source": "Ashe County Arts",
-      "url": "https://ashecountyarts.org/event/ed-perzel-chamber-music-series-appalachian-state-faculty-ensemble/",
-      "latitude": 36.4013,
-      "longitude": -81.4874
     },
     {
       "id": "0ad0b7cc1e24",
@@ -1011,28 +978,6 @@
       "url": "https://downtownboonenc.com/eventinfo/first-friday-art-crawl-at-the-turchin/2027-02-05/",
       "latitude": 36.2168,
       "longitude": -81.6746
-    },
-    {
-      "id": "faf99e1df6fa",
-      "title": "Kruger Brothers",
-      "date": "2027-02-06T19:30:00",
-      "location": "Ashe Civic Center, 962 Mt Jefferson Rd, West Jefferson, NC, 28694, United States",
-      "description": "The Kruger Brothers Saturday, February 6, 7:30 PM Ashe Civic Center Tickets are $27.50 adults, $7.50 students (includes taxes and fees) Get Tickets The Kruger Brothers return to the stage of the Ashe ",
-      "source": "Ashe County Arts",
-      "url": "https://ashecountyarts.org/event/kruger-brothers-3/",
-      "latitude": 36.4013,
-      "longitude": -81.4874
-    },
-    {
-      "id": "1c600e2ec606",
-      "title": "Kruger Brothers Sunday Matinee",
-      "date": "2027-02-07T14:00:00",
-      "location": "Ashe Civic Center, 962 Mt Jefferson Rd, West Jefferson, NC, 28694, United States",
-      "description": "The Kruger Brothers Sunday, February 7, 2:00 PM Ashe Civic Center Tickets are $27.50 adults, $7.50 students (includes taxes and fees) Get Tickets The Kruger Brothers return to the stage of the Ashe Ci",
-      "source": "Ashe County Arts",
-      "url": "https://ashecountyarts.org/event/kruger-brothers-sunday-matinee/",
-      "latitude": 36.4013,
-      "longitude": -81.4874
     },
     {
       "id": "826dafc5c28d",
@@ -1112,17 +1057,6 @@
       "longitude": -81.6752
     },
     {
-      "id": "56ebe9650476",
-      "title": "Ed Perzel Chamber Music Series: Callisto Quartet",
-      "date": "2027-02-21T14:30:00",
-      "location": "Ashe Arts Center, 303 School Ave, West Jefferson, NC, 28694, United States",
-      "description": "Callisto QuartetSunday, February 212:30 PMAshe Arts CenterTickets: $18.50 Adult, $7.50 Student Get Tickets About Callisto Quartet Praised for their \u201ctremendous variety of color\u201d (The Strad) and the \u201cc",
-      "source": "Ashe County Arts",
-      "url": "https://ashecountyarts.org/event/callisto/",
-      "latitude": 36.4013,
-      "longitude": -81.4874
-    },
-    {
       "id": "edeac892d226",
       "title": "Old-Time Jam at the Jones House",
       "date": "2027-02-25T19:00:00",
@@ -1176,17 +1110,6 @@
       "url": "https://www.apptheatre.org/events-and-tickets/man-from-snowy-river",
       "latitude": 36.2157,
       "longitude": -81.6752
-    },
-    {
-      "id": "04cfe66b6553",
-      "title": "Ed Perzel Chamber Music Series: Dal\u00ed Quartet",
-      "date": "2027-03-07T14:30:00",
-      "location": "Ashe Arts Center, 303 School Ave, West Jefferson, NC, 28694, United States",
-      "description": "Ed Perzel Chamber Music Series Presents: Dal\u00ed QuartetSunday, March 72:30 PMAshe Arts Center Tickets: $18.50 Adult, $7.50 StudentSeating is General Admission \u201c\u2026 beautifully prepared program \u2026 the Latin",
-      "source": "Ashe County Arts",
-      "url": "https://ashecountyarts.org/event/terra/",
-      "latitude": 36.4013,
-      "longitude": -81.4874
     },
     {
       "id": "2485ceadead5",
@@ -1266,17 +1189,6 @@
       "longitude": -81.6746
     },
     {
-      "id": "8d93c7d52c51",
-      "title": "Ola Belle Reed Songwriters Retreat",
-      "date": "2027-04-02T10:00:00",
-      "location": "Ashe Civic Center, 962 Mt Jefferson Rd, West Jefferson, NC, 28694, United States",
-      "description": "",
-      "source": "Ashe County Arts",
-      "url": "https://ashecountyarts.org/event/ola-belle-reed-songwriters-retreat-2/",
-      "latitude": 36.4013,
-      "longitude": -81.4874
-    },
-    {
       "id": "aa9a9cb50c2f",
       "title": "First Friday Art Crawl at the Turchin",
       "date": "2027-04-02T16:00:00",
@@ -1299,17 +1211,6 @@
       "longitude": -81.6746
     },
     {
-      "id": "8953d791c353",
-      "title": "Ed Perzel Chamber Music Series: Trio Confero",
-      "date": "2027-04-11T14:30:00",
-      "location": "Ashe Arts Center, 303 School Ave, West Jefferson, NC, 28694, United States",
-      "description": "Ed Perzel Chamber Music Series Presents: Trio ConferoSunday, April 112:30 PMAshe Arts Center Get Tickets TRIO CONFERO Maksim Shtrykov, clarinet \u00b7 Emil Olejnik, cello \u00b7 Misuzu Tanaka, piano Trio Confer",
-      "source": "Ashe County Arts",
-      "url": "https://ashecountyarts.org/event/galvin/",
-      "latitude": 36.4013,
-      "longitude": -81.4874
-    },
-    {
       "id": "795216ec5a9e",
       "title": "Old-Time Jam at the Jones House",
       "date": "2027-04-15T19:00:00",
@@ -1330,6 +1231,17 @@
       "url": "https://www.apptheatre.org/events-and-tickets/turtle-island-quartet",
       "latitude": 36.2157,
       "longitude": -81.6752
+    },
+    {
+      "id": "ded48eae5d4f",
+      "title": "Old-Time Jam at the Jones House",
+      "date": "2027-04-22T19:00:00",
+      "location": "NC",
+      "description": "Every Thursday evening from 7-10 PM, join local and visiting musicians at the Jones House for an old-time jam session. Bring your banjo, fiddle, guitar, mandolin \u2013 or whatever old-time acoustic instru",
+      "source": "Downtown Boone",
+      "url": "https://downtownboonenc.com/eventinfo/old-time-jam-at-the-jones-house/2027-04-22/",
+      "latitude": 36.2168,
+      "longitude": -81.6746
     },
     {
       "id": "8de6ad5ea9a3",
@@ -1462,10 +1374,21 @@
       "url": "https://www.hcpress.com/front-page/boone-united-methodist-hosts-69th-annual-farm-city-banquet-on-nov-5.html",
       "latitude": 36.2168,
       "longitude": -81.6746
+    },
+    {
+      "id": "9e9739e15546",
+      "title": "Thanksgiving Community Meal Boxes",
+      "date": "2027-11-06T10:00:00",
+      "location": "Boone, NC",
+      "description": "",
+      "source": "High Country Press",
+      "url": "https://www.hcpress.com/front-page/thanksgiving-community-meal-boxes.html",
+      "latitude": 36.2168,
+      "longitude": -81.6746
     }
   ],
-  "last_updated": "2026-12-05T19:01:26.709735",
-  "total_events": 133,
+  "last_updated": "2026-12-08T00:10:49.595313",
+  "total_events": 126,
   "sources": [
     "Manual Events",
     "High Country Host",

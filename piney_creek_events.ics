@@ -5,119 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Things to Do near Piney Creek
 BEGIN:VEVENT
-UID:8b47bd6be5f9@highcountryevents
-DTSTAMP:20261205T190126Z
-DTSTART:20261205T190000
-DTEND:20261205T210000
-SUMMARY:Carolina Comedy Parlor
-LOCATION:Mysterium\, NC
-DESCRIPTION:Source: High Country Host\nhttps://highcountryhost.com/High-Cou
- ntry-Events-Calendar
-URL:https://highcountryhost.com/High-Country-Events-Calendar
-END:VEVENT
-BEGIN:VEVENT
-UID:8d80d646592b@highcountryevents
-DTSTAMP:20261205T190126Z
-DTSTART:20261205T190000
-DTEND:20261205T210000
-SUMMARY:Alleghany Jubilee
-LOCATION:Alleghany Jubilee\, Sparta\, NC
-DESCRIPTION:If you love to flatfoot\, clog\, square dance\, or just tap you
- r foot to old-time mountain music\, the Alleghany Jubilee is where you wan
- t to be! December 12/1 – Tuesday Potluck Supper (6 pm) 12/5 – Yates\nSourc
- e: Blue Ridge Music NC\nhttps://www.blueridgemusicnc.com/event/alleghany-j
- ubilee/2026-12-05/
-URL:https://www.blueridgemusicnc.com/event/alleghany-jubilee/2026-12-05/
-END:VEVENT
-BEGIN:VEVENT
-UID:84a28a8e3832@highcountryevents
-DTSTAMP:20261205T190126Z
-DTSTART:20261205T190000
-DTEND:20261205T210000
-SUMMARY:The Carolina Comedy Magic Parlor
-LOCATION:Mysterium Escape Adventure\, 737 W. King Street\, Boone\, NC\, 286
- 07\, United States
-DESCRIPTION:Looking for something unforgettable to do in Boone? Experience 
- an intimate 20-seat comedy magic show filled with laughter\, masterful sle
- ight of hand\, audience interaction and astonishing moments—all j\nSource:
-  Downtown Boone\nhttps://downtownboonenc.com/eventinfo/the-carolina-comedy
- -magic-parlor/2026-12-05/
-URL:https://downtownboonenc.com/eventinfo/the-carolina-comedy-magic-parlor/
- 2026-12-05/
-END:VEVENT
-BEGIN:VEVENT
-UID:ee19692f0234@highcountryevents
-DTSTAMP:20261205T190126Z
-DTSTART:20261205T200000
-DTEND:20261205T220000
-SUMMARY:A Small Town Christmas And Banner Elk Parade
-LOCATION:Various Locations\, NC
-DESCRIPTION:Source: High Country Host\nhttps://highcountryhost.com/High-Cou
- ntry-Events-Calendar
-URL:https://highcountryhost.com/High-Country-Events-Calendar
-END:VEVENT
-BEGIN:VEVENT
-UID:982fef3d06f3@highcountryevents
-DTSTAMP:20261205T190126Z
-DTSTART:20261205T200000
-DTEND:20261205T220000
-SUMMARY:Wilkesboro Parade And Christmas In The Commons
-LOCATION:Historic Downtown Wilkesboro and North Wilkesboro
-DESCRIPTION:Source: High Country Host\nhttps://highcountryhost.com/High-Cou
- ntry-Events-Calendar
-URL:https://highcountryhost.com/High-Country-Events-Calendar
-END:VEVENT
-BEGIN:VEVENT
-UID:f6c89991f507@highcountryevents
-DTSTAMP:20261205T190126Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-SUMMARY:Anytime: Hike to the top of Stone Mountain
-LOCATION:Stone Mountain State Park\, Roaring Gap\, NC
-DESCRIPTION:Granite dome summit trail\, waterfalls and the historic Hutchin
- son Homestead. About 40 min away.\nhttps://www.ncparks.gov/state-parks/sto
- ne-mountain-state-park
-URL:https://www.ncparks.gov/state-parks/stone-mountain-state-park
-END:VEVENT
-BEGIN:VEVENT
-UID:501c46ca5e3b@highcountryevents
-DTSTAMP:20261205T190126Z
-DTSTART:20261206T150000
-DTEND:20261206T170000
-SUMMARY:Santa At Mast General Store
-LOCATION:Mast General Store or Mast Store Annex\, NC
-DESCRIPTION:Source: High Country Host\nhttps://highcountryhost.com/High-Cou
- ntry-Events-Calendar
-URL:https://highcountryhost.com/High-Country-Events-Calendar
-END:VEVENT
-BEGIN:VEVENT
-UID:cac1dd04507a@highcountryevents
-DTSTAMP:20261205T190126Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-SUMMARY:Anytime: Riverside trails at New River State Park
-LOCATION:New River State Park\, Laurel Springs / Jefferson\, NC
-DESCRIPTION:Easy walks along one of the oldest rivers in the world.\nhttps:
- //www.ncparks.gov/state-parks/new-river-state-park
-URL:https://www.ncparks.gov/state-parks/new-river-state-park
-END:VEVENT
-BEGIN:VEVENT
-UID:04eb9821ae7c@highcountryevents
-DTSTAMP:20261205T190126Z
-DTSTART:20261207T180000
-DTEND:20261207T200000
-SUMMARY:Alleghany Jubilee
-LOCATION:Alleghany Jubilee\, Sparta\, NC
-DESCRIPTION:If you love to flatfoot\, clog\, square dance\, or just tap you
- r foot to old-time mountain music\, the Alleghany Jubilee is where you wan
- t to be! December 12/1 – Tuesday Potluck Supper (6 pm) 12/5 – Yates\nSourc
- e: Blue Ridge Music NC\nhttps://www.blueridgemusicnc.com/event/alleghany-j
- ubilee/2026-12-07/
-URL:https://www.blueridgemusicnc.com/event/alleghany-jubilee/2026-12-07/
-END:VEVENT
-BEGIN:VEVENT
 UID:04e70c26b0e6@highcountryevents
-DTSTAMP:20261205T190126Z
+DTSTAMP:20261208T001049Z
 DTSTART:20261208T173000
 DTEND:20261208T193000
 SUMMARY:Boone Junior Appalachian Musicians – Fall 2026 Recital
@@ -132,7 +21,7 @@ URL:https://www.blueridgemusicnc.com/event/boone-junior-appalachian-musicia
 END:VEVENT
 BEGIN:VEVENT
 UID:04db642e9124@highcountryevents
-DTSTAMP:20261205T190126Z
+DTSTAMP:20261208T001049Z
 DTSTART:20261208T173000
 DTEND:20261208T193000
 SUMMARY:Boone Junior Appalachian Musicians - Fall 2026 Recital
@@ -145,7 +34,7 @@ URL:https://www.apptheatre.org/events-and-tickets/boone-jam-2025-fall-6mthl
 END:VEVENT
 BEGIN:VEVENT
 UID:7030de1478e5@highcountryevents
-DTSTAMP:20261205T190126Z
+DTSTAMP:20261208T001049Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:Anytime: Bluff Mountain views at Doughton Park
@@ -156,7 +45,7 @@ URL:https://www.nps.gov/blri/planyourvisit/roadclosures.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:29090e2e8660@highcountryevents
-DTSTAMP:20261205T190126Z
+DTSTAMP:20261208T001049Z
 DTSTART:20261210T190000
 DTEND:20261210T210000
 SUMMARY:Weekly Jam Sessions at the Jones House
@@ -171,7 +60,7 @@ URL:https://www.blueridgemusicnc.com/event/weekly-jam-sessions-at-the-jones
 END:VEVENT
 BEGIN:VEVENT
 UID:616505f7c6fb@highcountryevents
-DTSTAMP:20261205T190126Z
+DTSTAMP:20261208T001049Z
 DTSTART:20261210T190000
 DTEND:20261210T210000
 SUMMARY:Old-Time Jam at the Jones House
@@ -185,8 +74,19 @@ URL:https://downtownboonenc.com/eventinfo/old-time-jam-at-the-jones-house/2
  026-12-10/
 END:VEVENT
 BEGIN:VEVENT
+UID:50e25d39476c@highcountryevents
+DTSTAMP:20261208T001049Z
+DTSTART:20261211T110000
+DTEND:20261211T130000
+SUMMARY:Wksk Live Radio Show
+LOCATION:Ashe Civic Center\, NC
+DESCRIPTION:Source: High Country Host\nhttps://highcountryhost.com/High-Cou
+ ntry-Events-Calendar
+URL:https://highcountryhost.com/High-Country-Events-Calendar
+END:VEVENT
+BEGIN:VEVENT
 UID:186c3bc8912e@highcountryevents
-DTSTAMP:20261205T190126Z
+DTSTAMP:20261208T001049Z
 DTSTART:20261211T140000
 DTEND:20261211T160000
 SUMMARY:Homestead History
@@ -199,7 +99,7 @@ URL:https://events.dncr.nc.gov/event/homestead-history-5244
 END:VEVENT
 BEGIN:VEVENT
 UID:5ef5bf146ff8@highcountryevents
-DTSTAMP:20261205T190126Z
+DTSTAMP:20261208T001049Z
 DTSTART:20261211T180000
 DTEND:20261211T200000
 SUMMARY:Second Friday CommUnity Square Dance
@@ -213,8 +113,35 @@ URL:https://www.blueridgemusicnc.com/event/second-friday-community-square-d
  ance/2026-12-11/
 END:VEVENT
 BEGIN:VEVENT
+UID:7ac892f4e3fa@highcountryevents
+DTSTAMP:20261208T001049Z
+DTSTART:20261211T190000
+DTEND:20261211T210000
+SUMMARY:Thomas Cassell and Tim Stafford at Jones House
+LOCATION:The Jones House\, NC
+DESCRIPTION:December 11 at 7:30pm Tickets $20 Thomas Cassell and Tim Staffo
+ rd Originally from the sacred bluegrass mountains of southwestern Virginia
+ \, Thomas Cassell is in the highest rank of modern bluegrass mus\nSource: 
+ High Country Host\nhttps://highcountryhost.com/High-Country-Events-Calenda
+ r
+URL:https://highcountryhost.com/High-Country-Events-Calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:71425f4241e7@highcountryevents
+DTSTAMP:20261208T001049Z
+DTSTART:20261211T190000
+DTEND:20261211T210000
+SUMMARY:Blue Ridge Opry with Kelley Breiding
+LOCATION:​Ashe Civic Center\, NC
+DESCRIPTION:Get ready to step back in time with a down-home dose of classic
+  country charm! The Blue Ridge Opry comes to the Ashe Civic Center for a s
+ pecial edition of its nostalgic country music variety show — in\nSource: H
+ igh Country Host\nhttps://highcountryhost.com/High-Country-Events-Calendar
+URL:https://highcountryhost.com/High-Country-Events-Calendar
+END:VEVENT
+BEGIN:VEVENT
 UID:9a386db3bd26@highcountryevents
-DTSTAMP:20261205T190126Z
+DTSTAMP:20261208T001049Z
 DTSTART:20261211T190000
 DTEND:20261211T210000
 SUMMARY:Phipps General Store Jam
@@ -228,52 +155,8 @@ URL:https://www.blueridgemusicnc.com/event/phipps-general-store-jam/2026-12
  -11/
 END:VEVENT
 BEGIN:VEVENT
-UID:771e4aaf3b55@highcountryevents
-DTSTAMP:20261205T190126Z
-DTSTART:20261211T193000
-DTEND:20261211T213000
-SUMMARY:Thomas Cassell and Tim Stafford at Jones House
-LOCATION:Jones House Cultural Center\, Boone\, NC
-DESCRIPTION:December 11 at 7:30pm Tickets $20 Thomas Cassell and Tim Staffo
- rd Originally from the sacred bluegrass mountains of southwestern Virginia
- \, Thomas Cassell is in the highest rank of modern bluegrass mus\nSource: 
- Blue Ridge Music NC\nhttps://www.blueridgemusicnc.com/event/thomas-cassell
- -and-tim-stafford-at-jones-house/
-URL:https://www.blueridgemusicnc.com/event/thomas-cassell-and-tim-stafford-
- at-jones-house/
-END:VEVENT
-BEGIN:VEVENT
-UID:0b9b84297cbb@highcountryevents
-DTSTAMP:20261205T190126Z
-DTSTART:20261211T193000
-DTEND:20261211T213000
-SUMMARY:Blue Ridge Opry with Kelley Breiding
-LOCATION:Ashe Civic Center\, West Jefferson\, NC
-DESCRIPTION:Get ready to step back in time with a down-home dose of classic
-  country charm! The Blue Ridge Opry comes to the Ashe Civic Center for a s
- pecial edition of its nostalgic country music variety show — in\nSource: B
- lue Ridge Music NC\nhttps://www.blueridgemusicnc.com/event/blue-ridge-opry
- -with-kelley-breiding/
-URL:https://www.blueridgemusicnc.com/event/blue-ridge-opry-with-kelley-brei
- ding/
-END:VEVENT
-BEGIN:VEVENT
-UID:e2c0fdc7b5e2@highcountryevents
-DTSTAMP:20261205T190126Z
-DTSTART:20261211T193000
-DTEND:20261211T213000
-SUMMARY:The Blue Ridge Opry
-LOCATION:Ashe Civic Center\, 962 Mt Jefferson Rd\, West Jefferson\, NC\, 28
- 694\, United States
-DESCRIPTION:The Blue Ridge Oprywith Your Host Kelley Breiding Friday\, Dece
- mber 117:30 PMAshe Civic Center Tickets: $22.50 Adult\, $7.50 Student Get 
- Tickets Get ready to step back in time with a down-home dose of c\nSource:
-  Ashe County Arts\nhttps://ashecountyarts.org/event/opry/
-URL:https://ashecountyarts.org/event/opry/
-END:VEVENT
-BEGIN:VEVENT
 UID:5004b52f707c@highcountryevents
-DTSTAMP:20261205T190126Z
+DTSTAMP:20261208T001049Z
 DTSTART:20261211T193000
 DTEND:20261211T213000
 SUMMARY:It’s a Wonderful Life: A Radio Play
@@ -285,22 +168,33 @@ URL:https://www.apptheatre.org/events-and-tickets/brct-itsawonderfullife
 END:VEVENT
 BEGIN:VEVENT
 UID:d4d385ab2f4b@highcountryevents
-DTSTAMP:20261205T190126Z
+DTSTAMP:20261208T001049Z
 DTSTART:20261212T110000
 DTEND:20261212T130000
-SUMMARY:580 WKSK Live Old Time and Bluegrass Show: Gap Civil
+SUMMARY:580 WKSK Live Old Time and Bluegrass Show
 LOCATION:Ashe Civic Center\, West Jefferson\, NC
-DESCRIPTION:WKSK’S Old Time and Bluegrass Show Returns LIVE to the Ashe Civ
- ic Center! Saturday\, December 12 “Just a little after eleven” Featuring G
- ap Civil with Host Tom Hartman Free & Open to the Public\, 11 AM.\nSource:
+DESCRIPTION:This long-time partnership with WKSK The Farm\, our local radio
+  station\, is a wonderful way to experience local and regional live music.
+  See AsheCountyArts.org for updates on these shows. Admission is \nSource:
   Blue Ridge Music NC\nhttps://www.blueridgemusicnc.com/event/580-wksk-live
  -old-time-and-bluegrass-show/2026-12-12/
 URL:https://www.blueridgemusicnc.com/event/580-wksk-live-old-time-and-blueg
  rass-show/2026-12-12/
 END:VEVENT
 BEGIN:VEVENT
+UID:44b95a77d1c3@highcountryevents
+DTSTAMP:20261208T001049Z
+DTSTART:20261212T130000
+DTEND:20261212T150000
+SUMMARY:King Street Indoor Farmers Market
+LOCATION:​Watauga County Agricultural Conference Center\, NC
+DESCRIPTION:Source: High Country Host\nhttps://highcountryhost.com/High-Cou
+ ntry-Events-Calendar
+URL:https://highcountryhost.com/High-Country-Events-Calendar
+END:VEVENT
+BEGIN:VEVENT
 UID:6e97cdd18718@highcountryevents
-DTSTAMP:20261205T190126Z
+DTSTAMP:20261208T001049Z
 DTSTART:20261212T130000
 DTEND:20261212T150000
 SUMMARY:Forever Evergreen
@@ -312,8 +206,19 @@ DESCRIPTION:Join a Ranger for a short hike around the Talking Tree Trail an
 URL:https://events.dncr.nc.gov/event/forever-evergreen
 END:VEVENT
 BEGIN:VEVENT
+UID:1651ad98d2dd@highcountryevents
+DTSTAMP:20261208T001049Z
+DTSTART:20261212T180000
+DTEND:20261212T200000
+SUMMARY:Boone Holiday Parade
+LOCATION:King St.\, NC
+DESCRIPTION:Source: High Country Host\nhttps://highcountryhost.com/High-Cou
+ ntry-Events-Calendar
+URL:https://highcountryhost.com/High-Country-Events-Calendar
+END:VEVENT
+BEGIN:VEVENT
 UID:5e250989680d@highcountryevents
-DTSTAMP:20261205T190126Z
+DTSTAMP:20261208T001049Z
 DTSTART:20261212T181500
 DTEND:20261212T201500
 SUMMARY:Astronomy Observation with Forsyth County Astronomical Society
@@ -327,8 +232,19 @@ URL:https://events.dncr.nc.gov/event/astronomy-observation-with-forsyth-cou
  nty-astronomical-society-2473
 END:VEVENT
 BEGIN:VEVENT
+UID:0a6781fdd80e@highcountryevents
+DTSTAMP:20261208T001049Z
+DTSTART:20261212T190000
+DTEND:20261212T210000
+SUMMARY:Carolina Comedy Parlor
+LOCATION:Mysterium\, NC
+DESCRIPTION:Source: High Country Host\nhttps://highcountryhost.com/High-Cou
+ ntry-Events-Calendar
+URL:https://highcountryhost.com/High-Country-Events-Calendar
+END:VEVENT
+BEGIN:VEVENT
 UID:57d6b0b7f0b1@highcountryevents
-DTSTAMP:20261205T190126Z
+DTSTAMP:20261208T001049Z
 DTSTART:20261212T190000
 DTEND:20261212T210000
 SUMMARY:Alleghany Jubilee
@@ -342,7 +258,7 @@ URL:https://www.blueridgemusicnc.com/event/alleghany-jubilee/2026-12-12/
 END:VEVENT
 BEGIN:VEVENT
 UID:2d6db9ac1a55@highcountryevents
-DTSTAMP:20261205T190126Z
+DTSTAMP:20261208T001049Z
 DTSTART:20261212T190000
 DTEND:20261212T210000
 SUMMARY:The Carolina Comedy Magic Parlor
@@ -357,20 +273,31 @@ URL:https://downtownboonenc.com/eventinfo/the-carolina-comedy-magic-parlor/
  2026-12-12/
 END:VEVENT
 BEGIN:VEVENT
-UID:c84f0f9c90ac@highcountryevents
-DTSTAMP:20261205T190126Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-SUMMARY:Anytime: Hike to the top of Stone Mountain
-LOCATION:Stone Mountain State Park\, Roaring Gap\, NC
-DESCRIPTION:Granite dome summit trail\, waterfalls and the historic Hutchin
- son Homestead. About 40 min away.\nhttps://www.ncparks.gov/state-parks/sto
- ne-mountain-state-park
-URL:https://www.ncparks.gov/state-parks/stone-mountain-state-park
+UID:3a6602c0c652@highcountryevents
+DTSTAMP:20261208T001049Z
+DTSTART:20261213T150000
+DTEND:20261213T170000
+SUMMARY:Santa At Mast General Store
+LOCATION:Mast General Store\, NC
+DESCRIPTION:Source: High Country Host\nhttps://highcountryhost.com/High-Cou
+ ntry-Events-Calendar
+URL:https://highcountryhost.com/High-Country-Events-Calendar
+END:VEVENT
+BEGIN:VEVENT
+UID:a12748fd520f@highcountryevents
+DTSTAMP:20261208T001049Z
+DTSTART:20261213T150000
+DTEND:20261213T170000
+SUMMARY:Knitflix: The Holiday (2006)
+LOCATION:Appalachian Theatre\, 559 W King St\, Boone\, NC
+DESCRIPTION:Join us for an evening of cozy crafting and holiday cinema!\nSo
+ urce: Appalachian Theatre\nhttps://www.apptheatre.org/events-and-tickets/k
+ nitflix-theholiday
+URL:https://www.apptheatre.org/events-and-tickets/knitflix-theholiday
 END:VEVENT
 BEGIN:VEVENT
 UID:11e78d30947b@highcountryevents
-DTSTAMP:20261205T190126Z
+DTSTAMP:20261208T001049Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 SUMMARY:Anytime: Riverside trails at New River State Park
@@ -381,7 +308,7 @@ URL:https://www.ncparks.gov/state-parks/new-river-state-park
 END:VEVENT
 BEGIN:VEVENT
 UID:b4f22c854182@highcountryevents
-DTSTAMP:20261205T190126Z
+DTSTAMP:20261208T001049Z
 DTSTART:20261214T180000
 DTEND:20261214T200000
 SUMMARY:Alleghany Jubilee
@@ -395,7 +322,7 @@ URL:https://www.blueridgemusicnc.com/event/alleghany-jubilee/2026-12-14/
 END:VEVENT
 BEGIN:VEVENT
 UID:2b202a850b01@highcountryevents
-DTSTAMP:20261205T190126Z
+DTSTAMP:20261208T001049Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
 SUMMARY:Anytime: Drive up Mount Jefferson for the view
@@ -406,7 +333,7 @@ URL:https://www.ncparks.gov/state-parks/mount-jefferson-state-natural-area
 END:VEVENT
 BEGIN:VEVENT
 UID:3be04db9f3a5@highcountryevents
-DTSTAMP:20261205T190126Z
+DTSTAMP:20261208T001049Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 SUMMARY:Anytime: Bluff Mountain views at Doughton Park
@@ -417,7 +344,7 @@ URL:https://www.nps.gov/blri/planyourvisit/roadclosures.htm
 END:VEVENT
 BEGIN:VEVENT
 UID:573c9c6b4408@highcountryevents
-DTSTAMP:20261205T190126Z
+DTSTAMP:20261208T001049Z
 DTSTART:20261217T180000
 DTEND:20261217T200000
 SUMMARY:A Christmas Carol by Candlelight
@@ -430,7 +357,7 @@ URL:https://www.apptheatre.org/events-and-tickets/candlelight-christmas-car
 END:VEVENT
 BEGIN:VEVENT
 UID:40b2ef133c72@highcountryevents
-DTSTAMP:20261205T190126Z
+DTSTAMP:20261208T001049Z
 DTSTART:20261217T190000
 DTEND:20261217T210000
 SUMMARY:Weekly Jam Sessions at the Jones House
@@ -445,7 +372,7 @@ URL:https://www.blueridgemusicnc.com/event/weekly-jam-sessions-at-the-jones
 END:VEVENT
 BEGIN:VEVENT
 UID:ed64a2a68149@highcountryevents
-DTSTAMP:20261205T190126Z
+DTSTAMP:20261208T001049Z
 DTSTART:20261217T190000
 DTEND:20261217T210000
 SUMMARY:Old-Time Jam at the Jones House
@@ -460,7 +387,7 @@ URL:https://downtownboonenc.com/eventinfo/old-time-jam-at-the-jones-house/2
 END:VEVENT
 BEGIN:VEVENT
 UID:d8a7a0a77977@highcountryevents
-DTSTAMP:20261205T190126Z
+DTSTAMP:20261208T001049Z
 DTSTART:20261217T190000
 DTEND:20261217T210000
 SUMMARY:The Best Christmas Pageant Ever
@@ -473,7 +400,7 @@ URL:https://www.apptheatre.org/events-and-tickets/beanstalk-christmaspagean
 END:VEVENT
 BEGIN:VEVENT
 UID:ccd02568e457@highcountryevents
-DTSTAMP:20261205T190126Z
+DTSTAMP:20261208T001049Z
 DTSTART:20261218T140000
 DTEND:20261218T160000
 SUMMARY:Yule Traditions
@@ -485,7 +412,7 @@ URL:https://events.dncr.nc.gov/event/yule-traditions
 END:VEVENT
 BEGIN:VEVENT
 UID:fa811248c04c@highcountryevents
-DTSTAMP:20261205T190126Z
+DTSTAMP:20261208T001049Z
 DTSTART:20261218T190000
 DTEND:20261218T210000
 SUMMARY:Phipps General Store Jam
@@ -499,22 +426,8 @@ URL:https://www.blueridgemusicnc.com/event/phipps-general-store-jam/2026-12
  -18/
 END:VEVENT
 BEGIN:VEVENT
-UID:a0dbdf7e7189@highcountryevents
-DTSTAMP:20261205T190126Z
-DTSTART:20261219T153000
-DTEND:20261219T173000
-SUMMARY:Wordkeepers
-LOCATION:Ashe Arts Center\, 303 School Ave\, West Jefferson\, NC\, 28694\, 
- United States
-DESCRIPTION:Ashe Arts Invites Local Writers Wordkeepers Gathering The Ashe 
- County Arts Council invites writers from across the High Country to join t
- he next Wordkeepers event on Saturday\, December 19\, at 4 pm. Mu\nSource:
-  Ashe County Arts\nhttps://ashecountyarts.org/event/wordkeeper3/
-URL:https://ashecountyarts.org/event/wordkeeper3/
-END:VEVENT
-BEGIN:VEVENT
 UID:c28a84bbdaac@highcountryevents
-DTSTAMP:20261205T190126Z
+DTSTAMP:20261208T001049Z
 DTSTART:20261219T190000
 DTEND:20261219T210000
 SUMMARY:Alleghany Jubilee
@@ -528,7 +441,7 @@ URL:https://www.blueridgemusicnc.com/event/alleghany-jubilee/2026-12-19/
 END:VEVENT
 BEGIN:VEVENT
 UID:bc8b7eef207a@highcountryevents
-DTSTAMP:20261205T190126Z
+DTSTAMP:20261208T001049Z
 DTSTART:20261219T190000
 DTEND:20261219T210000
 SUMMARY:The Carolina Comedy Magic Parlor
@@ -544,7 +457,7 @@ URL:https://downtownboonenc.com/eventinfo/the-carolina-comedy-magic-parlor/
 END:VEVENT
 BEGIN:VEVENT
 UID:ef3eae4d1e66@highcountryevents
-DTSTAMP:20261205T190126Z
+DTSTAMP:20261208T001049Z
 DTSTART:20261220T130000
 DTEND:20261220T150000
 SUMMARY:Mammals of Rendezvous Mountain
@@ -557,8 +470,20 @@ DESCRIPTION:Join an interpretive Ranger to look at some examples of the dif
 URL:https://events.dncr.nc.gov/event/mammals-of-rendezvous-mountain-4599
 END:VEVENT
 BEGIN:VEVENT
+UID:a89c7e6ad4b2@highcountryevents
+DTSTAMP:20261208T001049Z
+DTSTART:20261220T163000
+DTEND:20261220T183000
+SUMMARY:Miracle on 34th Street (1947)
+LOCATION:Appalachian Theatre\, 559 W King St\, Boone\, NC
+DESCRIPTION:The classic 1947 holiday film. Sponsored by Allen Wealth Manage
+ ment\nSource: Appalachian Theatre\nhttps://www.apptheatre.org/events-and-t
+ ickets/miracle-on34th-street
+URL:https://www.apptheatre.org/events-and-tickets/miracle-on34th-street
+END:VEVENT
+BEGIN:VEVENT
 UID:14277a225c94@highcountryevents
-DTSTAMP:20261205T190126Z
+DTSTAMP:20261208T001049Z
 DTSTART:20261221T170000
 DTEND:20261221T190000
 SUMMARY:Winter Solstice Program
@@ -571,7 +496,7 @@ URL:https://events.dncr.nc.gov/event/winter-solstice-program
 END:VEVENT
 BEGIN:VEVENT
 UID:e802e38fa679@highcountryevents
-DTSTAMP:20261205T190126Z
+DTSTAMP:20261208T001049Z
 DTSTART:20261221T180000
 DTEND:20261221T200000
 SUMMARY:Alleghany Jubilee
@@ -585,7 +510,7 @@ URL:https://www.blueridgemusicnc.com/event/alleghany-jubilee/2026-12-21/
 END:VEVENT
 BEGIN:VEVENT
 UID:350b8aa7d3da@highcountryevents
-DTSTAMP:20261205T190126Z
+DTSTAMP:20261208T001049Z
 DTSTART:20261223T140000
 DTEND:20261223T160000
 SUMMARY:Kids Scavenger Hunt
@@ -598,7 +523,7 @@ URL:https://events.dncr.nc.gov/event/kids-scavenger-hunt-2407
 END:VEVENT
 BEGIN:VEVENT
 UID:1f848b5918cc@highcountryevents
-DTSTAMP:20261205T190126Z
+DTSTAMP:20261208T001049Z
 DTSTART:20261223T180000
 DTEND:20261223T200000
 SUMMARY:Home Alone (1990)
@@ -610,7 +535,7 @@ URL:https://www.apptheatre.org/events-and-tickets/home-alone-gfv
 END:VEVENT
 BEGIN:VEVENT
 UID:eee4d7ac9ac2@highcountryevents
-DTSTAMP:20261205T190126Z
+DTSTAMP:20261208T001049Z
 DTSTART:20261224T173000
 DTEND:20261224T193000
 SUMMARY:Old-Time Jam at the Reeves
@@ -625,7 +550,7 @@ URL:https://www.blueridgemusicnc.com/event/old-time-jam-at-the-reeves-2/202
 END:VEVENT
 BEGIN:VEVENT
 UID:1da918f5e41a@highcountryevents
-DTSTAMP:20261205T190126Z
+DTSTAMP:20261208T001049Z
 DTSTART:20261224T190000
 DTEND:20261224T210000
 SUMMARY:Weekly Jam Sessions at the Jones House
@@ -640,7 +565,7 @@ URL:https://www.blueridgemusicnc.com/event/weekly-jam-sessions-at-the-jones
 END:VEVENT
 BEGIN:VEVENT
 UID:696183474675@highcountryevents
-DTSTAMP:20261205T190126Z
+DTSTAMP:20261208T001049Z
 DTSTART:20261224T190000
 DTEND:20261224T210000
 SUMMARY:Old-Time Jam at the Jones House
@@ -655,7 +580,7 @@ URL:https://downtownboonenc.com/eventinfo/old-time-jam-at-the-jones-house/2
 END:VEVENT
 BEGIN:VEVENT
 UID:2482743c842b@highcountryevents
-DTSTAMP:20261205T190126Z
+DTSTAMP:20261208T001049Z
 DTSTART:20261225T190000
 DTEND:20261225T210000
 SUMMARY:Phipps General Store Jam
@@ -670,7 +595,7 @@ URL:https://www.blueridgemusicnc.com/event/phipps-general-store-jam/2026-12
 END:VEVENT
 BEGIN:VEVENT
 UID:35c2ffb0bd26@highcountryevents
-DTSTAMP:20261205T190126Z
+DTSTAMP:20261208T001049Z
 DTSTART:20261226T190000
 DTEND:20261226T210000
 SUMMARY:Alleghany Jubilee
@@ -684,7 +609,7 @@ URL:https://www.blueridgemusicnc.com/event/alleghany-jubilee/2026-12-26/
 END:VEVENT
 BEGIN:VEVENT
 UID:478ca6ffbfdc@highcountryevents
-DTSTAMP:20261205T190126Z
+DTSTAMP:20261208T001049Z
 DTSTART:20261226T190000
 DTEND:20261226T210000
 SUMMARY:The Carolina Comedy Magic Parlor
@@ -700,7 +625,7 @@ URL:https://downtownboonenc.com/eventinfo/the-carolina-comedy-magic-parlor/
 END:VEVENT
 BEGIN:VEVENT
 UID:8c9fbabf6237@highcountryevents
-DTSTAMP:20261205T190126Z
+DTSTAMP:20261208T001049Z
 DTSTART:20261227T120000
 DTEND:20261227T140000
 SUMMARY:Samson Et Dalila
@@ -712,7 +637,7 @@ URL:https://www.apptheatre.org/events-and-tickets/met-live-samson-delila
 END:VEVENT
 BEGIN:VEVENT
 UID:2b2a42f050db@highcountryevents
-DTSTAMP:20261205T190126Z
+DTSTAMP:20261208T001049Z
 DTSTART:20261228T180000
 DTEND:20261228T200000
 SUMMARY:Alleghany Jubilee
@@ -726,7 +651,7 @@ URL:https://www.blueridgemusicnc.com/event/alleghany-jubilee/2026-12-28/
 END:VEVENT
 BEGIN:VEVENT
 UID:39397105c15d@highcountryevents
-DTSTAMP:20261205T190126Z
+DTSTAMP:20261208T001049Z
 DTSTART:20261231T120000
 DTEND:20261231T140000
 SUMMARY:Noon Year’s Eve @ AppTheatre: 101 Dalmatians
@@ -739,7 +664,7 @@ URL:https://www.apptheatre.org/events-and-tickets/noon-years-eve-cinderella
 END:VEVENT
 BEGIN:VEVENT
 UID:27120994bebd@highcountryevents
-DTSTAMP:20261205T190126Z
+DTSTAMP:20261208T001049Z
 DTSTART:20261231T140000
 DTEND:20261231T160000
 SUMMARY:Skins and Skulls
@@ -752,7 +677,7 @@ URL:https://events.dncr.nc.gov/event/skins-and-skulls-1931
 END:VEVENT
 BEGIN:VEVENT
 UID:8f92c178b5fe@highcountryevents
-DTSTAMP:20261205T190126Z
+DTSTAMP:20261208T001049Z
 DTSTART:20261231T190000
 DTEND:20261231T210000
 SUMMARY:Weekly Jam Sessions at the Jones House
@@ -767,7 +692,7 @@ URL:https://www.blueridgemusicnc.com/event/weekly-jam-sessions-at-the-jones
 END:VEVENT
 BEGIN:VEVENT
 UID:f90d142a2f61@highcountryevents
-DTSTAMP:20261205T190126Z
+DTSTAMP:20261208T001049Z
 DTSTART:20261231T190000
 DTEND:20261231T210000
 SUMMARY:Old-Time Jam at the Jones House
@@ -782,7 +707,7 @@ URL:https://downtownboonenc.com/eventinfo/old-time-jam-at-the-jones-house/2
 END:VEVENT
 BEGIN:VEVENT
 UID:abc202956aa3@highcountryevents
-DTSTAMP:20261205T190126Z
+DTSTAMP:20261208T001049Z
 DTSTART:20261231T193000
 DTEND:20261231T213000
 SUMMARY:New Year’s Eve @ The AppTheatre: When Harry Met Sally (1989)
@@ -793,7 +718,7 @@ URL:https://www.apptheatre.org/events-and-tickets/nye-27-whms
 END:VEVENT
 BEGIN:VEVENT
 UID:05599b2b02e4@highcountryevents
-DTSTAMP:20261205T190126Z
+DTSTAMP:20261208T001049Z
 DTSTART:20270101T100000
 DTEND:20270101T120000
 SUMMARY:1st Day Hike
@@ -806,7 +731,7 @@ URL:https://events.dncr.nc.gov/event/1st-day-hike-2486
 END:VEVENT
 BEGIN:VEVENT
 UID:267973a89bdf@highcountryevents
-DTSTAMP:20261205T190126Z
+DTSTAMP:20261208T001049Z
 DTSTART:20270101T170000
 DTEND:20270101T190000
 SUMMARY:First Friday Art Crawl
@@ -819,7 +744,7 @@ URL:https://downtownboonenc.com/eventinfo/first-friday-art-crawl-2/2027-01-
 END:VEVENT
 BEGIN:VEVENT
 UID:c195b87781ee@highcountryevents
-DTSTAMP:20261205T190126Z
+DTSTAMP:20261208T001049Z
 DTSTART:20270101T190000
 DTEND:20270101T210000
 SUMMARY:Phipps General Store Jam
@@ -834,7 +759,7 @@ URL:https://www.blueridgemusicnc.com/event/phipps-general-store-jam/2027-01
 END:VEVENT
 BEGIN:VEVENT
 UID:0fad08a2427e@highcountryevents
-DTSTAMP:20261205T190126Z
+DTSTAMP:20261208T001049Z
 DTSTART:20270102T190000
 DTEND:20270102T210000
 SUMMARY:Alleghany Jubilee
@@ -848,7 +773,7 @@ URL:https://www.blueridgemusicnc.com/event/alleghany-jubilee/2027-01-02/
 END:VEVENT
 BEGIN:VEVENT
 UID:e244579b4717@highcountryevents
-DTSTAMP:20261205T190126Z
+DTSTAMP:20261208T001049Z
 DTSTART:20270104T180000
 DTEND:20270104T200000
 SUMMARY:Alleghany Jubilee
@@ -862,7 +787,7 @@ URL:https://www.blueridgemusicnc.com/event/alleghany-jubilee/2027-01-04/
 END:VEVENT
 BEGIN:VEVENT
 UID:bdc19c78b4ba@highcountryevents
-DTSTAMP:20261205T190126Z
+DTSTAMP:20261208T001049Z
 DTSTART:20270107T190000
 DTEND:20270107T210000
 SUMMARY:Weekly Jam Sessions at the Jones House
@@ -877,7 +802,7 @@ URL:https://www.blueridgemusicnc.com/event/weekly-jam-sessions-at-the-jones
 END:VEVENT
 BEGIN:VEVENT
 UID:665219326c16@highcountryevents
-DTSTAMP:20261205T190126Z
+DTSTAMP:20261208T001049Z
 DTSTART:20270107T190000
 DTEND:20270107T210000
 SUMMARY:Old-Time Jam at the Jones House
@@ -892,7 +817,7 @@ URL:https://downtownboonenc.com/eventinfo/old-time-jam-at-the-jones-house/2
 END:VEVENT
 BEGIN:VEVENT
 UID:d6739f9c8e8a@highcountryevents
-DTSTAMP:20261205T190126Z
+DTSTAMP:20261208T001049Z
 DTSTART:20270108T180000
 DTEND:20270108T200000
 SUMMARY:Second Friday CommUnity Square Dance
@@ -907,7 +832,7 @@ URL:https://www.blueridgemusicnc.com/event/second-friday-community-square-d
 END:VEVENT
 BEGIN:VEVENT
 UID:650372d2978e@highcountryevents
-DTSTAMP:20261205T190126Z
+DTSTAMP:20261208T001049Z
 DTSTART:20270108T190000
 DTEND:20270108T210000
 SUMMARY:Phipps General Store Jam
@@ -922,7 +847,7 @@ URL:https://www.blueridgemusicnc.com/event/phipps-general-store-jam/2027-01
 END:VEVENT
 BEGIN:VEVENT
 UID:7a38b0aaee87@highcountryevents
-DTSTAMP:20261205T190126Z
+DTSTAMP:20261208T001049Z
 DTSTART:20270109T190000
 DTEND:20270109T210000
 SUMMARY:Alleghany Jubilee
@@ -936,7 +861,7 @@ URL:https://www.blueridgemusicnc.com/event/alleghany-jubilee/2027-01-09/
 END:VEVENT
 BEGIN:VEVENT
 UID:6a586f0d7ec7@highcountryevents
-DTSTAMP:20261205T190126Z
+DTSTAMP:20261208T001049Z
 DTSTART:20270111T180000
 DTEND:20270111T200000
 SUMMARY:Alleghany Jubilee
@@ -950,7 +875,7 @@ URL:https://www.blueridgemusicnc.com/event/alleghany-jubilee/2027-01-11/
 END:VEVENT
 BEGIN:VEVENT
 UID:4553ce5d0be0@highcountryevents
-DTSTAMP:20261205T190126Z
+DTSTAMP:20261208T001049Z
 DTSTART:20270114T190000
 DTEND:20270114T210000
 SUMMARY:Weekly Jam Sessions at the Jones House
@@ -965,7 +890,7 @@ URL:https://www.blueridgemusicnc.com/event/weekly-jam-sessions-at-the-jones
 END:VEVENT
 BEGIN:VEVENT
 UID:2304b5f1437d@highcountryevents
-DTSTAMP:20261205T190126Z
+DTSTAMP:20261208T001049Z
 DTSTART:20270114T190000
 DTEND:20270114T210000
 SUMMARY:Old-Time Jam at the Jones House
@@ -980,7 +905,7 @@ URL:https://downtownboonenc.com/eventinfo/old-time-jam-at-the-jones-house/2
 END:VEVENT
 BEGIN:VEVENT
 UID:7ecf20629e2d@highcountryevents
-DTSTAMP:20261205T190126Z
+DTSTAMP:20261208T001049Z
 DTSTART:20270114T190000
 DTEND:20270114T210000
 SUMMARY:The Brit Pack - British Invasion and More
@@ -992,7 +917,7 @@ URL:https://www.apptheatre.org/events-and-tickets/brit-pack
 END:VEVENT
 BEGIN:VEVENT
 UID:cdec5e12c562@highcountryevents
-DTSTAMP:20261205T190126Z
+DTSTAMP:20261208T001049Z
 DTSTART:20270115T190000
 DTEND:20270115T210000
 SUMMARY:Phipps General Store Jam
@@ -1007,7 +932,7 @@ URL:https://www.blueridgemusicnc.com/event/phipps-general-store-jam/2027-01
 END:VEVENT
 BEGIN:VEVENT
 UID:36a2b0e43d23@highcountryevents
-DTSTAMP:20261205T190126Z
+DTSTAMP:20261208T001049Z
 DTSTART:20270116T130000
 DTEND:20270116T150000
 SUMMARY:Forever Evergreen
@@ -1020,7 +945,7 @@ URL:https://events.dncr.nc.gov/event/forever-evergreen-3032
 END:VEVENT
 BEGIN:VEVENT
 UID:18ed55fed400@highcountryevents
-DTSTAMP:20261205T190126Z
+DTSTAMP:20261208T001049Z
 DTSTART:20270116T190000
 DTEND:20270116T210000
 SUMMARY:Alleghany Jubilee
@@ -1034,7 +959,7 @@ URL:https://www.blueridgemusicnc.com/event/alleghany-jubilee/2027-01-16/
 END:VEVENT
 BEGIN:VEVENT
 UID:d33d1f70d851@highcountryevents
-DTSTAMP:20261205T190126Z
+DTSTAMP:20261208T001049Z
 DTSTART:20270118T180000
 DTEND:20270118T200000
 SUMMARY:Alleghany Jubilee
@@ -1047,8 +972,23 @@ DESCRIPTION:If you love to flatfoot\, clog\, square dance\, or just tap you
 URL:https://www.blueridgemusicnc.com/event/alleghany-jubilee/2027-01-18/
 END:VEVENT
 BEGIN:VEVENT
+UID:62aec1240f3e@highcountryevents
+DTSTAMP:20261208T001049Z
+DTSTART:20270121T190000
+DTEND:20270121T210000
+SUMMARY:Weekly Jam Sessions at the Jones House
+LOCATION:Jones House Cultural Center\, Boone\, NC
+DESCRIPTION:Every Thursday evening from 7-10 PM\, join local and visiting m
+ usicians at the Jones House for an old-time jam session. Bring your banjo\
+ , fiddle\, guitar\, mandolin – or whatever old-time acoustic instru\nSourc
+ e: Blue Ridge Music NC\nhttps://www.blueridgemusicnc.com/event/weekly-jam-
+ sessions-at-the-jones-house/2027-01-21/
+URL:https://www.blueridgemusicnc.com/event/weekly-jam-sessions-at-the-jones
+ -house/2027-01-21/
+END:VEVENT
+BEGIN:VEVENT
 UID:857ec34a1a34@highcountryevents
-DTSTAMP:20261205T190126Z
+DTSTAMP:20261208T001049Z
 DTSTART:20270121T190000
 DTEND:20270121T210000
 SUMMARY:Old-Time Jam at the Jones House
@@ -1062,24 +1002,8 @@ URL:https://downtownboonenc.com/eventinfo/old-time-jam-at-the-jones-house/2
  027-01-21/
 END:VEVENT
 BEGIN:VEVENT
-UID:abd4df4e2e9a@highcountryevents
-DTSTAMP:20261205T190126Z
-DTSTART:20270124T143000
-DTEND:20270124T163000
-SUMMARY:Ed Perzel Chamber Music Series: Appalachian State Faculty Ensemble
-LOCATION:Ashe Arts Center\, 303 School Ave\, West Jefferson\, NC\, 28694\, 
- United States
-DESCRIPTION:The Ed Perzel Chamber Music Series Presents: Appalachian State 
- Faculty EnsembleSunday\, January 24th2:30 PMAshe Arts Center Tickets: $18.
- 50 Adult\, $7.50 StudentSeating is General Admission Get Tickets \nSource:
-  Ashe County Arts\nhttps://ashecountyarts.org/event/ed-perzel-chamber-musi
- c-series-appalachian-state-faculty-ensemble/
-URL:https://ashecountyarts.org/event/ed-perzel-chamber-music-series-appalac
- hian-state-faculty-ensemble/
-END:VEVENT
-BEGIN:VEVENT
 UID:0ad0b7cc1e24@highcountryevents
-DTSTAMP:20261205T190126Z
+DTSTAMP:20261208T001049Z
 DTSTART:20270128T190000
 DTEND:20270128T210000
 SUMMARY:Old-Time Jam at the Jones House
@@ -1094,7 +1018,7 @@ URL:https://downtownboonenc.com/eventinfo/old-time-jam-at-the-jones-house/2
 END:VEVENT
 BEGIN:VEVENT
 UID:509fa8d58f6c@highcountryevents
-DTSTAMP:20261205T190126Z
+DTSTAMP:20261208T001049Z
 DTSTART:20270129T190000
 DTEND:20270129T210000
 SUMMARY:Trey Hensley
@@ -1103,5 +1027,49 @@ DESCRIPTION:GRAMMY® winner and reigning two-time IBMA Guitar Player of the
  Year.Sponsored by Mast General Store\nSource: Appalachian Theatre\nhttps:/
  /www.apptheatre.org/events-and-tickets/trey-hensley
 URL:https://www.apptheatre.org/events-and-tickets/trey-hensley
+END:VEVENT
+BEGIN:VEVENT
+UID:cbe86c849f85@highcountryevents
+DTSTAMP:20261208T001049Z
+DTSTART:20270204T190000
+DTEND:20270204T210000
+SUMMARY:Old-Time Jam at the Jones House
+LOCATION:NC
+DESCRIPTION:Every Thursday evening from 7-10 PM\, join local and visiting m
+ usicians at the Jones House for an old-time jam session. Bring your banjo\
+ , fiddle\, guitar\, mandolin – or whatever old-time acoustic instru\nSourc
+ e: Downtown Boone\nhttps://downtownboonenc.com/eventinfo/old-time-jam-at-t
+ he-jones-house/2027-02-04/
+URL:https://downtownboonenc.com/eventinfo/old-time-jam-at-the-jones-house/2
+ 027-02-04/
+END:VEVENT
+BEGIN:VEVENT
+UID:c11b06307342@highcountryevents
+DTSTAMP:20261208T001049Z
+DTSTART:20270204T190000
+DTEND:20270204T210000
+SUMMARY:Smokey & Me: A Celebration of Smokey Robinson
+LOCATION:Appalachian Theatre\, 559 W King St\, Boone\, NC
+DESCRIPTION:A Celebration of Smokey Robinson. Starring Tony nominee\, Charl
+  Brown From Motown: The Musical on Broadway and London’s West End.\nSource
+ : Appalachian Theatre\nhttps://www.apptheatre.org/events-and-tickets/smoke
+ y-me
+URL:https://www.apptheatre.org/events-and-tickets/smokey-me
+END:VEVENT
+BEGIN:VEVENT
+UID:c43bde2b54cc@highcountryevents
+DTSTAMP:20261208T001049Z
+DTSTART:20270205T160000
+DTEND:20270205T180000
+SUMMARY:First Friday Art Crawl at the Turchin
+LOCATION:The Turchin Center for the Visual Arts\, 423 W. King Street\, Boon
+ e\, N\, 28608\, United States
+DESCRIPTION:Join us at the Turchin Center for the Visual Arts every First F
+ riday of the month (except January) as downtown Boone comes alive with cre
+ ativity\, community\, and celebration! Explore our captivating ga\nSource:
+  Downtown Boone\nhttps://downtownboonenc.com/eventinfo/first-friday-art-cr
+ awl-at-the-turchin/2027-02-05/
+URL:https://downtownboonenc.com/eventinfo/first-friday-art-crawl-at-the-tur
+ chin/2027-02-05/
 END:VEVENT
 END:VCALENDAR
