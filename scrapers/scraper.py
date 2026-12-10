@@ -125,24 +125,82 @@ def parse_date_time(month: str, day: str, year: int = None, time_str: str = "7pm
         return None
 
 
+# Words that say nothing about which event it is, so two listings of the same
+# show ("The Blue Ridge Opry" / "Blue Ridge Opry with Kelley Breiding") compare
+# on the words that matter.
+TITLE_STOPWORDS = {
+    "a", "an", "the", "and", "&", "at", "with", "of", "in", "on", "for", "to",
+    "featuring", "feat", "ft", "presents", "present", "live", "show", "night",
+    "weekly", "event", "events", "nc", "va", "music",
+}
+
+# Aggregator sites re-list other organizers' events, often with rounded times
+# or vague places. When two listings are the same event, the organizer's own
+# listing keeps the time, place and link; these lose the tie.
+AGGREGATOR_SOURCES = {
+    "High Country Host", "High Country Press", "AmericanTowns Alleghany",
+    "AmericanTowns Ashe", "Eventbrite", "High Country Events NC", "HappeningNext",
+}
+
+DUPLICATE_MAX_MINUTES_APART = 60
+
+
+def _title_words(title: str) -> set:
+    words = re.findall(r"[a-z0-9]+", html_lib.unescape(title).lower())
+    return {w for w in words if w not in TITLE_STOPWORDS and len(w) > 1}
+
+
+def _same_event(a: Dict, b: Dict) -> bool:
+    """Two listings of one event: same day, starts within an hour, and the
+    shorter title's meaningful words mostly appear in the longer one."""
+    if a['date'][:10] != b['date'][:10]:
+        return False
+    try:
+        gap = abs(datetime.fromisoformat(a['date']) - datetime.fromisoformat(b['date']))
+    except ValueError:
+        return False
+    if gap > timedelta(minutes=DUPLICATE_MAX_MINUTES_APART):
+        return False
+    ta, tb = a['title'].lower().strip(), b['title'].lower().strip()
+    if ta == tb or ta in tb or tb in ta:
+        return True
+    # Loose word matching only across sources: one source listing two events with
+    # similar names ("First Day Hike" / "1st Day Hike" at two State Parks) means
+    # two events, not one.
+    if a.get('source') == b.get('source'):
+        return False
+    wa, wb = _title_words(a['title']), _title_words(b['title'])
+    if not wa or not wb:
+        return False
+    shared = wa & wb
+    return len(shared) >= 2 and len(shared) / min(len(wa), len(wb)) >= 0.6
+
+
+def _merge_duplicate(keep: Dict, other: Dict) -> None:
+    """Fold `other` into `keep`. The organizer's listing (not an aggregator)
+    supplies date, place and link; the fuller title and description win."""
+    keep_is_agg = keep.get('source') in AGGREGATOR_SOURCES
+    other_is_agg = other.get('source') in AGGREGATOR_SOURCES
+    if keep_is_agg and not other_is_agg:
+        for k in ('date', 'location', 'url', 'latitude', 'longitude', 'source', 'id'):
+            if other.get(k) not in (None, ''):
+                keep[k] = other[k]
+    if len(other.get('title', '')) > len(keep.get('title', '')):
+        keep['title'] = other['title']
+    if len(other.get('description') or '') > len(keep.get('description') or ''):
+        keep['description'] = other['description']
+
+
 def deduplicate_events(events: List[Dict]) -> List[Dict]:
     if not events:
         return []
     unique_events = []
     for event in events:
-        is_duplicate = False
         for existing in unique_events:
-            if event['date'][:10] != existing['date'][:10]:
-                continue
-            et = event['title'].lower().strip()
-            ext = existing['title'].lower().strip()
-            if et == ext or et in ext or ext in et:
-                is_duplicate = True
-                if len(event['title']) > len(existing['title']):
-                    existing['title'] = event['title']
-                    existing['description'] = event.get('description', '')
+            if _same_event(event, existing):
+                _merge_duplicate(existing, event)
                 break
-        if not is_duplicate:
+        else:
             unique_events.append(event)
     return unique_events
 
@@ -508,112 +566,232 @@ async def scrape_alleghany_chamber(session: aiohttp.ClientSession) -> List[Dict]
 
 
 async def scrape_alleghany_arts(session: aiohttp.ClientSession) -> List[Dict]:
-    log_info("Scraping Alleghany Arts Council (via Geekflare)...")
-    events = []
-    url = "https://www.alleghanyartscouncil.org/calendar/"
-    html = await fetch_with_geekflare(url, session)
-    if not html:
+    """Alleghany Arts Council (Sparta). The site runs Modern Events Calendar on
+    WordPress: its REST API lists the event posts (no dates), and each event
+    page carries a schema.org Event with the real start time and venue. No
+    Geekflare needed (switched 2026-12-10; the Geekflare scrape had stopped
+    returning events)."""
+    log_info("Scraping Alleghany Arts Council...")
+    source = "Alleghany Arts Council"
+    base = "https://www.alleghanyartscouncil.org"
+    events: List[Dict] = []
+    listing = await fetch_url(
+        f"{base}/wp-json/wp/v2/mec-events?per_page=100&orderby=modified&order=desc"
+        "&_fields=link,title,excerpt",
+        session, extra_headers={"Accept": "application/json"},
+    )
+    if not listing:
         return events
     try:
-        soup = BeautifulSoup(html, "html.parser")
-        if 'BEGIN:VCALENDAR' in html:
-            events = parse_ical_feed(html, "Alleghany Arts Council", "Sparta, NC", 36.4905, -81.1701, url)
-            if events:
-                log_info(f"  ✓ Found {len(events)} events via iCal")
-                return events
-        event_items = (
-            soup.find_all("article", class_=lambda c: c and "tribe_events" in c.lower())
-            or soup.find_all("article", class_=lambda c: c and "event" in c.lower())
-            or soup.find_all("div", class_=lambda c: c and "tribe-event" in c.lower())
-            or soup.find_all("li", class_=lambda c: c and "tribe-event" in c.lower())
-            or soup.find_all("div", class_=lambda c: c and "event" in c.lower())
-        )
-        if event_items:
-            for item in event_items:
+        posts = json.loads(listing)
+    except ValueError as e:
+        log_error(f"  ✗ Alleghany Arts listing parse error: {e}")
+        return events
+
+    now = datetime.now()
+    sem = asyncio.Semaphore(6)
+
+    async def one(post: Dict) -> Optional[Dict]:
+        link = post.get("link") or ""
+        if not link:
+            return None
+        async with sem:
+            page = await fetch_url(link, session)
+        if not page:
+            return None
+        for block in re.findall(r'<script type="application/ld\+json">(.*?)</script>', page, re.S):
+            try:
+                data = json.loads(block)
+            except ValueError:
+                continue
+            for item in (data if isinstance(data, list) else [data]):
+                if not isinstance(item, dict) or item.get("@type") != "Event" or not item.get("startDate"):
+                    continue
                 try:
-                    title_el = (
-                        item.find(class_=lambda c: c and "tribe-event-url" in c.lower())
-                        or item.find("h2") or item.find("h3") or item.find("h4")
-                        or item.find(class_=lambda c: c and "title" in c.lower())
-                    )
-                    if not title_el:
-                        continue
-                    title = title_el.get_text(strip=True)
-                    if not title:
-                        continue
-                    date_el = (
-                        item.find("abbr", class_=lambda c: c and "tribe" in c.lower())
-                        or item.find("time")
-                        or item.find(class_=lambda c: c and "date" in c.lower())
-                    )
-                    date_str = ""
-                    if date_el:
-                        date_str = (date_el.get("title", "") or date_el.get("datetime", "") or date_el.get_text(strip=True))
-                    event_date = None
-                    for fmt in ["%Y-%m-%dT%H:%M:%S", "%Y-%m-%d", "%B %d, %Y %I:%M %p", "%B %d, %Y", "%A, %B %d, %Y"]:
-                        try:
-                            event_date = datetime.strptime(date_str.strip(), fmt)
-                            break
-                        except ValueError:
-                            continue
-                    if not event_date:
-                        dm = re.search(
-                            r'(January|February|March|April|May|June|July|August|September|October|November|December)\s+(\d{1,2})',
-                            item.get_text(), re.IGNORECASE
-                        )
-                        if dm:
-                            event_date = parse_date_time(dm.group(1), dm.group(2))
-                    if not event_date or event_date < datetime.now() - timedelta(hours=2):
-                        continue
-                    link_el = item.find("a", href=True)
-                    link = link_el["href"] if link_el else url
-                    if link and not link.startswith("http"):
-                        link = f"https://www.alleghanyartscouncil.org{link}"
-                    loc_el = item.find(class_=lambda c: c and ("venue" in c.lower() or "location" in c.lower()))
-                    location = loc_el.get_text(strip=True) if loc_el else "Sparta, NC"
-                    desc_el = item.find(class_=lambda c: c and "description" in c.lower()) or item.find("p")
-                    description = desc_el.get_text(strip=True) if desc_el else ""
-                    events.append({
-                        "id": create_event_id(title, event_date.isoformat(), "Alleghany Arts Council"),
-                        "title": title,
-                        "date": event_date.isoformat(),
-                        "location": location or "Sparta, NC",
-                        "description": description,
-                        "source": "Alleghany Arts Council",
-                        "url": link,
-                        "latitude": 36.4905,
-                        "longitude": -81.1701
-                    })
-                except Exception as e:
-                    log_error(f"  ✗ Alleghany Arts item parse error: {e}")
+                    start = datetime.fromisoformat(item["startDate"])
+                except ValueError:
                     continue
-        else:
-            seen = set()
-            for month, day in re.findall(
-                r'(January|February|March|April|May|June|July|August|September|October|November|December)\s+(\d{1,2})',
-                html, re.IGNORECASE
-            )[:15]:
-                key = f"{month}{day}"
-                if key in seen:
-                    continue
-                seen.add(key)
-                event_date = parse_date_time(month, day)
-                if event_date and event_date >= datetime.now() - timedelta(hours=2):
-                    title = extract_title_from_html(html, html.find(f"{month} {day}"), "Arts & Culture Event")
-                    events.append({
-                        "id": create_event_id(title, event_date.isoformat(), "Alleghany Arts Council"),
-                        "title": title,
-                        "date": event_date.isoformat(),
-                        "location": "Sparta, NC",
-                        "description": "",
-                        "source": "Alleghany Arts Council",
-                        "url": url,
-                        "latitude": 36.4905,
-                        "longitude": -81.1701
-                    })
-        log_info(f"  ✓ Found {len(events)} events")
-    except Exception as e:
-        log_error(f"  ✗ Alleghany Arts parse error: {e}")
+                start = to_eastern_naive(start) if start.tzinfo else start
+                if start < now - timedelta(hours=2) or start > now + timedelta(days=365):
+                    return None
+                title = clean_text(html_lib.unescape((post.get("title") or {}).get("rendered", "") or item.get("name", "")))
+                if not title:
+                    return None
+                loc = item.get("location") or {}
+                if isinstance(loc, list):
+                    loc = loc[0] if loc else {}
+                address = loc.get("address") if isinstance(loc, dict) else ""
+                if isinstance(address, dict):
+                    address = ", ".join(v for v in (address.get("streetAddress"), address.get("addressLocality"), address.get("addressRegion")) if v)
+                place = ", ".join(v for v in ((loc.get("name") if isinstance(loc, dict) else ""), address) if v)
+                description = clean_text(html_lib.unescape(
+                    item.get("description") or (post.get("excerpt") or {}).get("rendered", "")))
+                return {
+                    "id": create_event_id(title, start.isoformat(), source),
+                    "title": title,
+                    "date": start.isoformat(),
+                    "location": place or "Sparta, NC",
+                    "description": description[:500],
+                    "source": source,
+                    "url": link,
+                    "latitude": 36.4905,
+                    "longitude": -81.1701,
+                }
+        return None
+
+    results = await asyncio.gather(*(one(p) for p in posts if isinstance(p, dict)), return_exceptions=True)
+    seen = set()
+    for r in results:
+        if isinstance(r, dict) and (r["title"], r["date"]) not in seen:
+            seen.add((r["title"], r["date"]))
+            events.append(r)
+    log_info(f"  ✓ Found {len(events)} upcoming events")
+    return events
+
+
+def _jsonld_events(page: str) -> List[Dict]:
+    """Every schema.org Event in a page's JSON-LD blocks (plain, list, @graph or
+    ItemList forms)."""
+    found = []
+    for block in re.findall(r'<script[^>]*ld\+json[^>]*>(.*?)</script>', page, re.S):
+        try:
+            data = json.loads(block)
+        except ValueError:
+            continue
+        items = data if isinstance(data, list) else (data.get("@graph") or data.get("itemListElement") or [data])
+        for item in items:
+            if isinstance(item, dict) and isinstance(item.get("item"), dict):
+                item = item["item"]
+            if isinstance(item, dict) and "Event" in str(item.get("@type")) and item.get("startDate"):
+                found.append(item)
+    return found
+
+
+def _event_from_jsonld(item: Dict, source: str, default_coords, default_place: str) -> Optional[Dict]:
+    """One feed event from a schema.org Event, or None if it is past, too far
+    out or unnamed."""
+    title = clean_text(html_lib.unescape(item.get("name", "") or ""))
+    if not title:
+        return None
+    try:
+        start = datetime.fromisoformat(str(item["startDate"]).replace("Z", "+00:00"))
+    except ValueError:
+        return None
+    start = to_eastern_naive(start) if start.tzinfo else start
+    now = datetime.now()
+    if start < now - timedelta(hours=2) or start > now + timedelta(days=365):
+        return None
+    loc = item.get("location") or {}
+    if isinstance(loc, list):
+        loc = loc[0] if loc else {}
+    place, lat, lon = default_place, default_coords[0], default_coords[1]
+    if isinstance(loc, dict):
+        addr = loc.get("address") or {}
+        if isinstance(addr, dict):
+            addr = ", ".join(v for v in (addr.get("streetAddress"), addr.get("addressLocality"), addr.get("addressRegion")) if v)
+        name = html_lib.unescape(loc.get("name") or "").rstrip(". ")
+        parts = [name] if name else []
+        if addr and addr not in name:
+            parts.append(addr)
+        place = ", ".join(parts) or default_place
+        geo = loc.get("geo") or {}
+        if isinstance(geo, dict) and geo.get("latitude") and geo.get("longitude"):
+            try:
+                lat, lon = float(geo["latitude"]), float(geo["longitude"])
+            except (TypeError, ValueError):
+                pass
+    return {
+        "id": create_event_id(title, start.isoformat(), source),
+        "title": title,
+        "date": start.isoformat(),
+        "location": place,
+        "description": clean_text(html_lib.unescape(item.get("description", "") or ""))[:500],
+        "source": source,
+        "url": item.get("url") or "",
+        "latitude": lat,
+        "longitude": lon,
+    }
+
+
+# highcountryeventsnc.com town pages near Piney Creek, with each town's center
+# for events whose listing has no map point.
+HCE_NC_TOWNS = {
+    "jefferson": ((36.4204, -81.4734), "Jefferson, NC"),
+    "west-jefferson": ((36.4034, -81.4929), "West Jefferson, NC"),
+    "lansing": ((36.4976, -81.5079), "Lansing, NC"),
+    "todd": ((36.3043, -81.5976), "Todd, NC"),
+}
+
+
+async def scrape_high_country_events_nc(session: aiohttp.ClientSession) -> List[Dict]:
+    """highcountryeventsnc.com: community events by town (churches, library,
+    clubs, music). Each town/month page carries schema.org Events for roughly
+    the next week; the scraper runs every two days, so the window keeps up.
+    Added 2026-12-10 (found via Nextdoor)."""
+    log_info("Scraping highcountryeventsnc.com town pages...")
+    source = "High Country Events NC"
+    now = datetime.now()
+    months = [now.strftime("%B").lower(), (now.replace(day=1) + timedelta(days=32)).strftime("%B").lower()]
+    events: List[Dict] = []
+    seen = set()
+    for town, (coords, place) in HCE_NC_TOWNS.items():
+        for month in months:
+            page = await fetch_url(f"https://highcountryeventsnc.com/towns/{town}/{month}", session)
+            if not page:
+                continue
+            for item in _jsonld_events(page):
+                ev = _event_from_jsonld(item, source, coords, place)
+                if ev and (ev["title"], ev["date"]) not in seen:
+                    seen.add((ev["title"], ev["date"]))
+                    events.append(ev)
+            await asyncio.sleep(1)
+    log_info(f"  ✓ Found {len(events)} events")
+    return events
+
+
+# happeningnext.com city pages near Piney Creek. Its Sparta page is the best
+# source found for Alleghany County community events.
+HAPPENINGNEXT_CITIES = {
+    "sparta-nc": ((36.5054, -81.1209), "Sparta, NC"),
+    "jefferson-nc": ((36.4204, -81.4734), "Jefferson, NC"),
+}
+
+
+async def scrape_happeningnext(session: aiohttp.ClientSession) -> List[Dict]:
+    """happeningnext.com city pages (schema.org Events). Added 2026-12-10
+    (found via Nextdoor)."""
+    log_info("Scraping happeningnext.com city pages...")
+    source = "HappeningNext"
+    events: List[Dict] = []
+    seen = set()
+    sem = asyncio.Semaphore(2)
+
+    async def with_time(item: Dict) -> Dict:
+        # City pages give the date only ("2026-12-11"); the event's own page
+        # has the start time. Keep the city-page item if that fetch fails.
+        if len(str(item.get("startDate", ""))) > 10 or not item.get("url"):
+            return item
+        async with sem:
+            page = await fetch_url(item["url"], session)
+            await asyncio.sleep(0.5)
+        for full in _jsonld_events(page or ""):
+            if len(str(full.get("startDate", ""))) > 10:
+                return {**item, **full}
+        return item
+
+    for city, (coords, place) in HAPPENINGNEXT_CITIES.items():
+        page = await fetch_url(f"https://happeningnext.com/{city}", session)
+        if not page:
+            continue
+        today = datetime.now().date().isoformat()
+        listed = [i for i in _jsonld_events(page) if str(i.get("startDate", ""))[:10] >= today]
+        for item in await asyncio.gather(*(with_time(i) for i in listed)):
+            ev = _event_from_jsonld(item, source, coords, place)
+            if ev and (ev["title"], ev["date"]) not in seen:
+                seen.add((ev["title"], ev["date"]))
+                events.append(ev)
+        await asyncio.sleep(1)
+    log_info(f"  ✓ Found {len(events)} events")
     return events
 
 
@@ -1816,7 +1994,8 @@ async def scrape_rex_theater(session: aiohttp.ClientSession) -> List[Dict]:
     log_info("Scraping The Rex Theater (Galax, VA)...")
     events = []
     source_name = "Rex Theater"
-    base_url = "https://www.rex.theater"
+    # The site moved off www (2026-12): www now answers with a bare "Redirecting..." page.
+    base_url = "https://rex.theater"
     try:
         page = await fetch_url(f"{base_url}/", session)
         if not page:
@@ -1831,11 +2010,18 @@ async def scrape_rex_theater(session: aiohttp.ClientSession) -> List[Dict]:
                 if not isinstance(item, dict) or "Event" not in str(item.get("@type")):
                     continue
                 title_text = clean_text(html_lib.unescape(item.get("name", "")))
+                raw_start = item.get("startDate", "") or ""
+                has_time = True
                 try:
-                    # The site lists dates only; shows are usually in the evening
-                    event_date = datetime.strptime(item.get("startDate", ""), "%b %d, %Y").replace(hour=19)
+                    # Current site: ISO 8601 in UTC with the real showtime
+                    event_date = to_eastern_naive(datetime.fromisoformat(raw_start.replace("Z", "+00:00")))
                 except ValueError:
-                    continue
+                    try:
+                        # Older site listed dates only; shows are usually in the evening
+                        event_date = datetime.strptime(raw_start, "%b %d, %Y").replace(hour=19)
+                        has_time = False
+                    except ValueError:
+                        continue
                 if not title_text or event_date < datetime.now() - timedelta(hours=2):
                     continue
                 offers = item.get("offers") or {}
@@ -1846,7 +2032,7 @@ async def scrape_rex_theater(session: aiohttp.ClientSession) -> List[Dict]:
                     "title": title_text,
                     "date": event_date.isoformat(),
                     "location": "The Rex Theater, 113 E Grayson St, Galax, VA",
-                    "description": "Showtime isn't listed online - check the ticket page.",
+                    "description": "" if has_time else "Showtime isn't listed online - check the ticket page.",
                     "source": source_name,
                     "url": offers.get("url") or base_url,
                     "latitude": 36.6612,
@@ -2060,6 +2246,8 @@ async def main():
         ("AmericanTowns Ashe",      scrape_americantowns_ashe),
         # Dropped 2026-11-07 (broken): Ashe Chamber (parser fails, redundant with Ashe
         # County Arts), Stay Blue Ridge (?ical=1 now returns HTML), Old Barn Winery (404).
+        ("High Country Events NC",  scrape_high_country_events_nc),
+        ("HappeningNext",           scrape_happeningnext),
         ("Blue Ridge Music NC",     scrape_blue_ridge_music),
         ("Beech Mountain",          scrape_beech_mountain),
         ("High Country Press",      scrape_explore_boone),
@@ -2069,7 +2257,7 @@ async def main():
         ("Grandfather Mountain",    scrape_grandfather_mountain),
         ("Boonerang Festival",      scrape_boonerang),
         ("NPS Blue Ridge Pkwy",     scrape_nps_blueridge),
-        ("Rex Theater",             scrape_rex_theater),
+        # Dropped 2026-12-10: Rex Theater (Galax, VA) - too far from Piney Creek.
         ("NC State Parks",          scrape_nc_state_parks),
         ("Eventbrite",              scrape_eventbrite),
     ]
