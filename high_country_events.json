@@ -1,28 +1,6 @@
 {
   "events": [
     {
-      "id": "04e70c26b0e6",
-      "title": "Boone Junior Appalachian Musicians \u2013 Fall 2026 Recital",
-      "date": "2026-12-08T17:30:00",
-      "location": "Appalachian Theatre of the High Country, Boone, NC",
-      "description": "Tuesday, December 8, 2026 at 5:30 p.m. FREE General Admission Doors open at 4:45 p.m. Boone JAM is a group music lesson program held at the Jones House Cultural Center in downtown Boone for local chil",
-      "source": "Blue Ridge Music NC",
-      "url": "https://www.blueridgemusicnc.com/event/boone-junior-appalachian-musicians-fall-2026-recital/",
-      "latitude": 36.2177825,
-      "longitude": -81.6827942
-    },
-    {
-      "id": "04db642e9124",
-      "title": "Boone Junior Appalachian Musicians - Fall 2026 Recital",
-      "date": "2026-12-08T17:30:00.894000",
-      "location": "Appalachian Theatre, 559 W King St, Boone, NC",
-      "description": "Fall 2026 Boone J.A.M. RecitalPresented by The Jones House & Town of Boone",
-      "source": "Appalachian Theatre",
-      "url": "https://www.apptheatre.org/events-and-tickets/boone-jam-2025-fall-6mthl-pgae5",
-      "latitude": 36.2157,
-      "longitude": -81.6752
-    },
-    {
       "id": "29090e2e8660",
       "title": "Weekly Jam Sessions at the Jones House",
       "date": "2026-12-10T19:00:00",
@@ -111,6 +89,17 @@
       "longitude": -81.448992
     },
     {
+      "id": "e2c0fdc7b5e2",
+      "title": "The Blue Ridge Opry",
+      "date": "2026-12-11T19:30:00",
+      "location": "Ashe Civic Center, 962 Mt Jefferson Rd, West Jefferson, NC, 28694, United States",
+      "description": "The Blue Ridge Oprywith Your Host Kelley Breiding Friday, December 117:30 PMAshe Civic Center Tickets: $22.50 Adult, $7.50 Student Get Tickets Get ready to step back in time with a down-home dose of c",
+      "source": "Ashe County Arts",
+      "url": "https://ashecountyarts.org/event/opry/",
+      "latitude": 36.4013,
+      "longitude": -81.4874
+    },
+    {
       "id": "5004b52f707c",
       "title": "It\u2019s a Wonderful Life: A Radio Play",
       "date": "2026-12-11T19:30:00.598000",
@@ -145,10 +134,10 @@
     },
     {
       "id": "d4d385ab2f4b",
-      "title": "580 WKSK Live Old Time and Bluegrass Show",
+      "title": "580 WKSK Live Old Time and Bluegrass Show: Gap Civil",
       "date": "2026-12-12T11:00:00",
       "location": "Ashe Civic Center, West Jefferson, NC",
-      "description": "This long-time partnership with WKSK The Farm, our local radio station, is a wonderful way to experience local and regional live music. See AsheCountyArts.org for updates on these shows. Admission is ",
+      "description": "WKSK\u2019S Old Time and Bluegrass Show Returns LIVE to the Ashe Civic Center! Saturday, December 12 \u201cJust a little after eleven\u201d Featuring Gap Civil with Host Tom Hartman Free & Open to the Public, 11 AM.",
       "source": "Blue Ridge Music NC",
       "url": "https://www.blueridgemusicnc.com/event/580-wksk-live-old-time-and-bluegrass-show/2026-12-12/",
       "latitude": 36.398525,
@@ -373,6 +362,17 @@
       "url": "https://events.dncr.nc.gov/event/national-wreaths-across-america-day",
       "latitude": 35.919768,
       "longitude": -81.167624
+    },
+    {
+      "id": "a0dbdf7e7189",
+      "title": "Wordkeepers",
+      "date": "2026-12-19T15:30:00",
+      "location": "Ashe Arts Center, 303 School Ave, West Jefferson, NC, 28694, United States",
+      "description": "Ashe Arts Invites Local Writers Wordkeepers Gathering The Ashe County Arts Council invites writers from across the High Country to join the next Wordkeepers event on Saturday, December 19, at 4 pm. Mu",
+      "source": "Ashe County Arts",
+      "url": "https://ashecountyarts.org/event/wordkeeper3/",
+      "latitude": 36.4013,
+      "longitude": -81.4874
     },
     {
       "id": "c28a84bbdaac",
@@ -925,6 +925,61 @@
       "longitude": -81.6746
     },
     {
+      "id": "fbeebbafd559",
+      "title": "Phipps General Store Jam",
+      "date": "2027-01-22T19:00:00",
+      "location": "Phipps General Store, Lansing, NC",
+      "description": "On Fridays, the doors open to Phipps General Store for a jam session that can be one of the most lively in the region. Spectators sit and chat on benches by the old counter or in chairs surrounding th",
+      "source": "Blue Ridge Music NC",
+      "url": "https://www.blueridgemusicnc.com/event/phipps-general-store-jam/2027-01-22/",
+      "latitude": 36.504961,
+      "longitude": -81.448992
+    },
+    {
+      "id": "8221f2e926ef",
+      "title": "Jam Sessions at the Barber Shop",
+      "date": "2027-01-23T11:00:00",
+      "location": "The Drexel Barber Shop, Drexel, NC",
+      "description": "One of the more quaint musical venues in the Blue Ridge region is the tiny Drexel Barber Shop in the little town of Drexel. The shop features a very informal jam session. Thursday, Friday, and Saturda",
+      "source": "Blue Ridge Music NC",
+      "url": "https://www.blueridgemusicnc.com/event/jam-sessions-at-the-barber-shop/2027-01-23/",
+      "latitude": 35.7569441,
+      "longitude": -81.6045213
+    },
+    {
+      "id": "14fa7c5decb4",
+      "title": "Alleghany Jubilee",
+      "date": "2027-01-23T19:00:00",
+      "location": "Alleghany Jubilee, Sparta, NC",
+      "description": "If you love to flatfoot, clog, square dance, or just tap your foot to old-time mountain music, the Alleghany Jubilee is where you want to be! December 12/1 \u2013 Tuesday Potluck Supper (6 pm) 12/5 \u2013 Yates",
+      "source": "Blue Ridge Music NC",
+      "url": "https://www.blueridgemusicnc.com/event/alleghany-jubilee/2027-01-23/",
+      "latitude": 36.5057655,
+      "longitude": -81.1211449
+    },
+    {
+      "id": "0ba2d01450ab",
+      "title": "The Met LIVE in HD: La Fanciulla Del West",
+      "date": "2027-01-24T13:00:00.283000",
+      "location": "Appalachian Theatre, 559 W King St, Boone, NC",
+      "description": "Music by Giacomo Puccini | Libretto by Guelfo Civinini and Carlo ZangariniA Met Opera Live in HD Presentation",
+      "source": "Appalachian Theatre",
+      "url": "https://www.apptheatre.org/events-and-tickets/met-live-lafanciulla",
+      "latitude": 36.2157,
+      "longitude": -81.6752
+    },
+    {
+      "id": "abd4df4e2e9a",
+      "title": "Ed Perzel Chamber Music Series: Appalachian State Faculty Ensemble",
+      "date": "2027-01-24T14:30:00",
+      "location": "Ashe Arts Center, 303 School Ave, West Jefferson, NC, 28694, United States",
+      "description": "The Ed Perzel Chamber Music Series Presents: Appalachian State Faculty EnsembleSunday, January 24th2:30 PMAshe Arts Center Tickets: $18.50 Adult, $7.50 StudentSeating is General Admission Get Tickets ",
+      "source": "Ashe County Arts",
+      "url": "https://ashecountyarts.org/event/ed-perzel-chamber-music-series-appalachian-state-faculty-ensemble/",
+      "latitude": 36.4013,
+      "longitude": -81.4874
+    },
+    {
       "id": "0ad0b7cc1e24",
       "title": "Old-Time Jam at the Jones House",
       "date": "2027-01-28T19:00:00",
@@ -978,6 +1033,28 @@
       "url": "https://downtownboonenc.com/eventinfo/first-friday-art-crawl-at-the-turchin/2027-02-05/",
       "latitude": 36.2168,
       "longitude": -81.6746
+    },
+    {
+      "id": "faf99e1df6fa",
+      "title": "Kruger Brothers",
+      "date": "2027-02-06T19:30:00",
+      "location": "Ashe Civic Center, 962 Mt Jefferson Rd, West Jefferson, NC, 28694, United States",
+      "description": "The Kruger Brothers Saturday, February 6, 7:30 PM Ashe Civic Center Tickets are $27.50 adults, $7.50 students (includes taxes and fees) Get Tickets The Kruger Brothers return to the stage of the Ashe ",
+      "source": "Ashe County Arts",
+      "url": "https://ashecountyarts.org/event/kruger-brothers-3/",
+      "latitude": 36.4013,
+      "longitude": -81.4874
+    },
+    {
+      "id": "1c600e2ec606",
+      "title": "Kruger Brothers Sunday Matinee",
+      "date": "2027-02-07T14:00:00",
+      "location": "Ashe Civic Center, 962 Mt Jefferson Rd, West Jefferson, NC, 28694, United States",
+      "description": "The Kruger Brothers Sunday, February 7, 2:00 PM Ashe Civic Center Tickets are $27.50 adults, $7.50 students (includes taxes and fees) Get Tickets The Kruger Brothers return to the stage of the Ashe Ci",
+      "source": "Ashe County Arts",
+      "url": "https://ashecountyarts.org/event/kruger-brothers-sunday-matinee/",
+      "latitude": 36.4013,
+      "longitude": -81.4874
     },
     {
       "id": "826dafc5c28d",
@@ -1057,6 +1134,17 @@
       "longitude": -81.6752
     },
     {
+      "id": "56ebe9650476",
+      "title": "Ed Perzel Chamber Music Series: Callisto Quartet",
+      "date": "2027-02-21T14:30:00",
+      "location": "Ashe Arts Center, 303 School Ave, West Jefferson, NC, 28694, United States",
+      "description": "Callisto QuartetSunday, February 212:30 PMAshe Arts CenterTickets: $18.50 Adult, $7.50 Student Get Tickets About Callisto Quartet Praised for their \u201ctremendous variety of color\u201d (The Strad) and the \u201cc",
+      "source": "Ashe County Arts",
+      "url": "https://ashecountyarts.org/event/callisto/",
+      "latitude": 36.4013,
+      "longitude": -81.4874
+    },
+    {
       "id": "edeac892d226",
       "title": "Old-Time Jam at the Jones House",
       "date": "2027-02-25T19:00:00",
@@ -1110,6 +1198,17 @@
       "url": "https://www.apptheatre.org/events-and-tickets/man-from-snowy-river",
       "latitude": 36.2157,
       "longitude": -81.6752
+    },
+    {
+      "id": "04cfe66b6553",
+      "title": "Ed Perzel Chamber Music Series: Dal\u00ed Quartet",
+      "date": "2027-03-07T14:30:00",
+      "location": "Ashe Arts Center, 303 School Ave, West Jefferson, NC, 28694, United States",
+      "description": "Ed Perzel Chamber Music Series Presents: Dal\u00ed QuartetSunday, March 72:30 PMAshe Arts Center Tickets: $18.50 Adult, $7.50 StudentSeating is General Admission \u201c\u2026 beautifully prepared program \u2026 the Latin",
+      "source": "Ashe County Arts",
+      "url": "https://ashecountyarts.org/event/terra/",
+      "latitude": 36.4013,
+      "longitude": -81.4874
     },
     {
       "id": "2485ceadead5",
@@ -1189,6 +1288,17 @@
       "longitude": -81.6746
     },
     {
+      "id": "8d93c7d52c51",
+      "title": "Ola Belle Reed Songwriters Retreat",
+      "date": "2027-04-02T10:00:00",
+      "location": "Ashe Civic Center, 962 Mt Jefferson Rd, West Jefferson, NC, 28694, United States",
+      "description": "",
+      "source": "Ashe County Arts",
+      "url": "https://ashecountyarts.org/event/ola-belle-reed-songwriters-retreat-2/",
+      "latitude": 36.4013,
+      "longitude": -81.4874
+    },
+    {
       "id": "aa9a9cb50c2f",
       "title": "First Friday Art Crawl at the Turchin",
       "date": "2027-04-02T16:00:00",
@@ -1209,6 +1319,17 @@
       "url": "https://downtownboonenc.com/eventinfo/old-time-jam-at-the-jones-house/2027-04-08/",
       "latitude": 36.2168,
       "longitude": -81.6746
+    },
+    {
+      "id": "8953d791c353",
+      "title": "Ed Perzel Chamber Music Series: Trio Confero",
+      "date": "2027-04-11T14:30:00",
+      "location": "Ashe Arts Center, 303 School Ave, West Jefferson, NC, 28694, United States",
+      "description": "Ed Perzel Chamber Music Series Presents: Trio ConferoSunday, April 112:30 PMAshe Arts Center Get Tickets TRIO CONFERO Maksim Shtrykov, clarinet \u00b7 Emil Olejnik, cello \u00b7 Misuzu Tanaka, piano Trio Confer",
+      "source": "Ashe County Arts",
+      "url": "https://ashecountyarts.org/event/galvin/",
+      "latitude": 36.4013,
+      "longitude": -81.4874
     },
     {
       "id": "795216ec5a9e",
@@ -1255,6 +1376,28 @@
       "longitude": -81.6746
     },
     {
+      "id": "2e8141ccff35",
+      "title": "\u2018Local Love\u2019 Lineup Revealed for FloydFest 26~Daydream (July 22-26, 2026)",
+      "date": "2027-07-22T10:00:00",
+      "location": "Boone, NC",
+      "description": "",
+      "source": "High Country Press",
+      "url": "https://www.hcpress.com/events/local-love-lineup-revealed-for-floydfest-26daydream-july-22-26-2026.html",
+      "latitude": 36.2168,
+      "longitude": -81.6746
+    },
+    {
+      "id": "dbfb3340021f",
+      "title": "Announcing FloydFest 26~Daydream, July 22-26, 2026; Tedeschi Trucks Band, My Morning Jacket, Stephen Wilson Jr., Lukas Nelson to Headline \u2013 Tickets on Sale Now with \u2018Early-Bird\u2019 Pricing",
+      "date": "2027-07-22T10:00:00",
+      "location": "Boone, NC",
+      "description": "",
+      "source": "High Country Press",
+      "url": "https://www.hcpress.com/entertainment/announcing-floydfest-26daydream-july-22-26-2026-tedeschi-trucks-band-my-morning-jacket-stephen-wilson-jr-lukas-nelson-to-headline-tickets-on-sale-now.html",
+      "latitude": 36.2168,
+      "longitude": -81.6746
+    },
+    {
       "id": "bb02f100d892",
       "title": "Sunrise at the Swinging Bridge",
       "date": "2027-08-07T05:50:00",
@@ -1266,13 +1409,13 @@
       "longitude": -81.8462718
     },
     {
-      "id": "edb8882acf69",
-      "title": "Tomato Trail Connects High Country Shoppers with Local Food",
-      "date": "2027-09-05T10:00:00",
+      "id": "b0a7543244c6",
+      "title": "St. Mary of the Hills welcomes SoLa Bazaar on Sunday, September 14",
+      "date": "2027-09-14T10:00:00",
       "location": "Boone, NC",
       "description": "",
       "source": "High Country Press",
-      "url": "https://www.hcpress.com/front-page/tomato-trail-connects-high-country-shoppers-with-local-food.html",
+      "url": "https://www.hcpress.com/announcements/st-mary-of-the-hills-welcomes-sola-bazaar-on-sunday-september-14.html",
       "latitude": 36.2168,
       "longitude": -81.6746
     },
@@ -1288,79 +1431,13 @@
       "longitude": -81.8462718
     },
     {
-      "id": "81a246521987",
-      "title": "Watauga, Avery Obituaries \u2013 October 6th, 2026",
-      "date": "2027-10-06T10:00:00",
+      "id": "b6251ba5855b",
+      "title": "AppleFEST at the Watauga County Farmers\u2019 Market \u2013 Saturday, October 4th",
+      "date": "2027-10-04T10:00:00",
       "location": "Boone, NC",
       "description": "",
       "source": "High Country Press",
-      "url": "https://www.hcpress.com/front-page/watauga-avery-obituaries-october-6th-2026.html",
-      "latitude": 36.2168,
-      "longitude": -81.6746
-    },
-    {
-      "id": "6bd73d8435b0",
-      "title": "WATA 1450 & 96.5 Named NCAB\u2019s 2026 Non-Metro Station of the Year",
-      "date": "2027-10-08T10:00:00",
-      "location": "Boone, NC",
-      "description": "",
-      "source": "High Country Press",
-      "url": "https://www.hcpress.com/front-page/wata-1450-96-5-named-ncabs-2026-non-metro-station-of-the-year.html",
-      "latitude": 36.2168,
-      "longitude": -81.6746
-    },
-    {
-      "id": "e76093af89a9",
-      "title": "Downtown Boone Development Association Receives $25,000 from Appalachian Regional Commission",
-      "date": "2027-10-08T10:00:00",
-      "location": "Boone, NC",
-      "description": "",
-      "source": "High Country Press",
-      "url": "https://www.hcpress.com/boone/downtown-boone-development-association-receives-25000-from-appalachian-regional-commission.html",
-      "latitude": 36.2168,
-      "longitude": -81.6746
-    },
-    {
-      "id": "ac06fea53f85",
-      "title": "Watauga, Avery Obituaries \u2013 October 13th, 2026",
-      "date": "2027-10-13T10:00:00",
-      "location": "Boone, NC",
-      "description": "",
-      "source": "High Country Press",
-      "url": "https://www.hcpress.com/front-page/watauga-avery-obituaries-october-13th-2026.html",
-      "latitude": 36.2168,
-      "longitude": -81.6746
-    },
-    {
-      "id": "f87d415126a7",
-      "title": "Watauga, Avery Obituaries \u2013 October 20th, 2026",
-      "date": "2027-10-20T10:00:00",
-      "location": "Boone, NC",
-      "description": "",
-      "source": "High Country Press",
-      "url": "https://www.hcpress.com/front-page/watauga-avery-obituaries-october-20th-2026.html",
-      "latitude": 36.2168,
-      "longitude": -81.6746
-    },
-    {
-      "id": "7b25ef0b935f",
-      "title": "Watauga, Avery Obituaries \u2013 October 27th, 2026",
-      "date": "2027-10-27T10:00:00",
-      "location": "Boone, NC",
-      "description": "",
-      "source": "High Country Press",
-      "url": "https://www.hcpress.com/obits/watauga-avery-obituaries-october-27th-2026.html",
-      "latitude": 36.2168,
-      "longitude": -81.6746
-    },
-    {
-      "id": "db74129ce742",
-      "title": "Watauga, Avery Obituaries \u2013 November 3, 2026",
-      "date": "2027-11-03T10:00:00",
-      "location": "Boone, NC",
-      "description": "",
-      "source": "High Country Press",
-      "url": "https://www.hcpress.com/front-page/watauga-avery-obituaries-november-3-2026.html",
+      "url": "https://www.hcpress.com/announcements/applefest-at-the-watauga-county-farmers-market-saturday-october-4th.html",
       "latitude": 36.2168,
       "longitude": -81.6746
     },
@@ -1374,21 +1451,10 @@
       "url": "https://www.hcpress.com/front-page/boone-united-methodist-hosts-69th-annual-farm-city-banquet-on-nov-5.html",
       "latitude": 36.2168,
       "longitude": -81.6746
-    },
-    {
-      "id": "9e9739e15546",
-      "title": "Thanksgiving Community Meal Boxes",
-      "date": "2027-11-06T10:00:00",
-      "location": "Boone, NC",
-      "description": "",
-      "source": "High Country Press",
-      "url": "https://www.hcpress.com/front-page/thanksgiving-community-meal-boxes.html",
-      "latitude": 36.2168,
-      "longitude": -81.6746
     }
   ],
-  "last_updated": "2026-12-08T00:10:49.595313",
-  "total_events": 126,
+  "last_updated": "2026-12-10T01:12:57.002868",
+  "total_events": 132,
   "sources": [
     "Manual Events",
     "High Country Host",
