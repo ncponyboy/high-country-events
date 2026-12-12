@@ -1,116 +1,6 @@
 {
   "events": [
     {
-      "id": "29090e2e8660",
-      "title": "Weekly Jam Sessions at the Jones House",
-      "date": "2026-12-10T19:00:00",
-      "location": "Jones House Cultural Center, Boone, NC",
-      "description": "Every Thursday evening from 7-10 PM, join local and visiting musicians at the Jones House for an old-time jam session. Bring your banjo, fiddle, guitar, mandolin \u2013 or whatever old-time acoustic instru",
-      "source": "Blue Ridge Music NC",
-      "url": "https://www.blueridgemusicnc.com/event/weekly-jam-sessions-at-the-jones-house/2026-12-10/",
-      "latitude": 36.2186447,
-      "longitude": -81.6830501
-    },
-    {
-      "id": "616505f7c6fb",
-      "title": "Old-Time Jam at the Jones House",
-      "date": "2026-12-10T19:00:00",
-      "location": "NC",
-      "description": "Every Thursday evening from 7-10 PM, join local and visiting musicians at the Jones House for an old-time jam session. Bring your banjo, fiddle, guitar, mandolin \u2013 or whatever old-time acoustic instru",
-      "source": "Downtown Boone",
-      "url": "https://downtownboonenc.com/eventinfo/old-time-jam-at-the-jones-house/2026-12-10/",
-      "latitude": 36.2168,
-      "longitude": -81.6746
-    },
-    {
-      "id": "50e25d39476c",
-      "title": "Wksk Live Radio Show",
-      "date": "2026-12-11T11:00:00",
-      "location": "Ashe Civic Center, NC",
-      "description": "",
-      "source": "High Country Host",
-      "url": "https://highcountryhost.com/High-Country-Events-Calendar",
-      "latitude": 36.2168,
-      "longitude": -81.6746
-    },
-    {
-      "id": "186c3bc8912e",
-      "title": "Homestead History",
-      "date": "2026-12-11T14:00:00",
-      "location": "Stone Mountain State Park Hutchinson Homestead",
-      "description": "Interested in walking through the Hutchinson Homestead? Join a park staff member at Hutchinson Homestead to be able to view the cabin and learn a little more about the history of the park.",
-      "source": "NC State Parks",
-      "url": "https://events.dncr.nc.gov/event/homestead-history-5244",
-      "latitude": 36.382303,
-      "longitude": -81.021128
-    },
-    {
-      "id": "5ef5bf146ff8",
-      "title": "Second Friday CommUnity Square Dance",
-      "date": "2026-12-11T18:00:00",
-      "location": "Todd Mercantile, Todd, NC",
-      "description": "Come early for the potluck (starting at 6 pm) and please bring a dish to share. Get ready to get down to some old-time tunes with your friends and neighbors (starting at 7:30). It\u2019s time to start prac",
-      "source": "Blue Ridge Music NC",
-      "url": "https://www.blueridgemusicnc.com/event/second-friday-community-square-dance/2026-12-11/",
-      "latitude": 36.308386,
-      "longitude": -81.5956692
-    },
-    {
-      "id": "7ac892f4e3fa",
-      "title": "Thomas Cassell and Tim Stafford at Jones House",
-      "date": "2026-12-11T19:00:00",
-      "location": "The Jones House, NC",
-      "description": "December 11 at 7:30pm Tickets $20 Thomas Cassell and Tim Stafford Originally from the sacred bluegrass mountains of southwestern Virginia, Thomas Cassell is in the highest rank of modern bluegrass mus",
-      "source": "High Country Host",
-      "url": "https://highcountryhost.com/High-Country-Events-Calendar",
-      "latitude": 36.2168,
-      "longitude": -81.6746
-    },
-    {
-      "id": "71425f4241e7",
-      "title": "Blue Ridge Opry with Kelley Breiding",
-      "date": "2026-12-11T19:00:00",
-      "location": "\u200bAshe Civic Center, NC",
-      "description": "Get ready to step back in time with a down-home dose of classic country charm! The Blue Ridge Opry comes to the Ashe Civic Center for a special edition of its nostalgic country music variety show \u2014 in",
-      "source": "High Country Host",
-      "url": "https://highcountryhost.com/High-Country-Events-Calendar",
-      "latitude": 36.2168,
-      "longitude": -81.6746
-    },
-    {
-      "id": "9a386db3bd26",
-      "title": "Phipps General Store Jam",
-      "date": "2026-12-11T19:00:00",
-      "location": "Phipps General Store, Lansing, NC",
-      "description": "On Fridays, the doors open to Phipps General Store for a jam session that can be one of the most lively in the region. Spectators sit and chat on benches by the old counter or in chairs surrounding th",
-      "source": "Blue Ridge Music NC",
-      "url": "https://www.blueridgemusicnc.com/event/phipps-general-store-jam/2026-12-11/",
-      "latitude": 36.504961,
-      "longitude": -81.448992
-    },
-    {
-      "id": "e2c0fdc7b5e2",
-      "title": "The Blue Ridge Opry",
-      "date": "2026-12-11T19:30:00",
-      "location": "Ashe Civic Center, 962 Mt Jefferson Rd, West Jefferson, NC, 28694, United States",
-      "description": "The Blue Ridge Oprywith Your Host Kelley Breiding Friday, December 117:30 PMAshe Civic Center Tickets: $22.50 Adult, $7.50 Student Get Tickets Get ready to step back in time with a down-home dose of c",
-      "source": "Ashe County Arts",
-      "url": "https://ashecountyarts.org/event/opry/",
-      "latitude": 36.4013,
-      "longitude": -81.4874
-    },
-    {
-      "id": "5004b52f707c",
-      "title": "It\u2019s a Wonderful Life: A Radio Play",
-      "date": "2026-12-11T19:30:00.598000",
-      "location": "Appalachian Theatre, 559 W King St, Boone, NC",
-      "description": "It\u2019s a Wonderful Life: A Radio Play Presented by BRCT",
-      "source": "Appalachian Theatre",
-      "url": "https://www.apptheatre.org/events-and-tickets/brct-itsawonderfullife",
-      "latitude": 36.2157,
-      "longitude": -81.6752
-    },
-    {
       "id": "c2af10f44668",
       "title": "History, Naturally: Ranger-Led Talks and Activities (Blue Ridge Parkway Visitor Center - Milepost 384)",
       "date": "2026-12-12T09:00:00",
@@ -120,6 +10,50 @@
       "url": "https://www.nps.gov/blri/planyourvisit/events.htm",
       "latitude": 36.143,
       "longitude": -81.8576
+    },
+    {
+      "id": "6f184187be7a",
+      "title": "Taste of the Arts presents Holiday Stollen Baking Class",
+      "date": "2026-12-12T10:00:00",
+      "location": "The Farm at Glady Fork, 128 Redwing Dr, Ennice, NC",
+      "description": "Celebrate the holiday season with the delicious tradition of German Stollen! Join instructor Trish Gardner for a festive, hands-on baking class where you\u2019ll learn to make this traditional German holiday fruit bread, a cherished Christmas treat filled with rich flavors and seasonal spices.Whether you\u2019re an experienced baker or just beginning, this class is a wonderful opportunity to learn a new holiday tradition, enjoy time with fellow baking enthusiasts, and create something special to share wit",
+      "source": "Alleghany Arts Council",
+      "url": "https://www.alleghanyartscouncil.org/events/holiday-stollen/",
+      "latitude": 36.4905,
+      "longitude": -81.1701
+    },
+    {
+      "id": "d6f86853492b",
+      "title": "Pet Photos with Santa",
+      "date": "2026-12-12T10:00:00",
+      "location": "Tractor Supply Co. (630 South Main Street, Jefferson, NC), 630 South Main St,Jefferson, North Carolina, Jefferson, NC",
+      "description": "Bring your furry family members to Tractor Supply in Jefferson for a special photo with Santa! Photos are just $5 each, with proceeds supporting Ashe Humane Society and animals in our community. Photos will be delivered via email or text. Cash, PayPal and Venmo accepted. All leashed, well-behaved pe",
+      "source": "HappeningNext",
+      "url": "https://happeningnext.com/event/pet-photos-with-santa-eid3a0eeoemix",
+      "latitude": 36.4116232,
+      "longitude": -81.4803708
+    },
+    {
+      "id": "d4d385ab2f4b",
+      "title": "580 WKSK Live Old Time and Bluegrass Show: Gap Civil",
+      "date": "2026-12-12T11:00:00",
+      "location": "Ashe Civic Center, West Jefferson, NC",
+      "description": "WKSK\u2019S Old Time and Bluegrass Show Returns LIVE to the Ashe Civic Center! Saturday, December 12 \u201cJust a little after eleven\u201d Featuring Gap Civil with Host Tom Hartman Free & Open to the Public, 11 AM. We\u2019re excited to host the Old Time and Bluegrass Radio Show at the Ashe Civic Center once a month on Saturday morning at 11 AM. This event is free and open to the public, with donations gratefully accepted. The Ashe Civic Center has accessible parking and seating. Gap Civil is an Appalachian Mounta",
+      "source": "Blue Ridge Music NC",
+      "url": "https://www.blueridgemusicnc.com/event/580-wksk-live-old-time-and-bluegrass-show/2026-12-12/",
+      "latitude": 36.398525,
+      "longitude": -81.4804607
+    },
+    {
+      "id": "c9f9c1eb4cd9",
+      "title": "Alchemy Of Scent: Craft Your Own Era",
+      "date": "2026-12-12T11:00:00",
+      "location": "Purple Door Apothecary, 7 North Main Street ,Sparta, North Carolina, Sparta, NC",
+      "description": "Callen Dark Arts is hosting a perfume bar inside Purple Door Apothecary with a swiftie twist! Walk in or reserve your spot in advance to build your own custom scent inspired by Taylor Swift\u2019s eras!",
+      "source": "HappeningNext",
+      "url": "https://happeningnext.com/event/alchemy-of-scent-craft-your-own-era-eid3a0ea7dvw7",
+      "latitude": 36.505438997876,
+      "longitude": -81.120971679688
     },
     {
       "id": "45bfa1ccb8e2",
@@ -133,15 +67,15 @@
       "longitude": -81.6045213
     },
     {
-      "id": "d4d385ab2f4b",
-      "title": "580 WKSK Live Old Time and Bluegrass Show: Gap Civil",
-      "date": "2026-12-12T11:00:00",
-      "location": "Ashe Civic Center, West Jefferson, NC",
-      "description": "WKSK\u2019S Old Time and Bluegrass Show Returns LIVE to the Ashe Civic Center! Saturday, December 12 \u201cJust a little after eleven\u201d Featuring Gap Civil with Host Tom Hartman Free & Open to the Public, 11 AM.",
-      "source": "Blue Ridge Music NC",
-      "url": "https://www.blueridgemusicnc.com/event/580-wksk-live-old-time-and-bluegrass-show/2026-12-12/",
-      "latitude": 36.398525,
-      "longitude": -81.4804607
+      "id": "bf8cc26d5397",
+      "title": "Holiday Tea",
+      "date": "2026-12-12T12:00:00",
+      "location": "Ashe County Public Library, 148 Library Rd, West Jefferson, NC",
+      "description": "Join us for our annual Holiday Tea event, where we'll celebrate this holiday season with delicious tea, treats, and each other's company. All ages are welcome. Visit anytime between 12 and 2 PM.",
+      "source": "High Country Events NC",
+      "url": "https://highcountryeventsnc.com/events/holiday-tea-2026-12-12",
+      "latitude": 36.4204,
+      "longitude": -81.4734
     },
     {
       "id": "44b95a77d1c3",
@@ -166,6 +100,39 @@
       "longitude": -81.293032
     },
     {
+      "id": "09f96802ff59",
+      "title": "Scott Carter",
+      "date": "2026-12-12T14:00:00",
+      "location": "Old Barn Winery, 2152 Beaver Creek School Rd, West Jefferson, NC",
+      "description": "Originally from Wilmington, NC and now based in Boone, Scott brings a wide range of musical influences to the stage. Blending artists like Sturgill Simpson, Tyler Childers, and Turnpike Troubadours with \u201990s country and classic rock, his sets offer something for everyone with a laid-back, crowd-plea",
+      "source": "High Country Events NC",
+      "url": "https://highcountryeventsnc.com/events/scott-carter-2026-12-12",
+      "latitude": 36.4204,
+      "longitude": -81.4734
+    },
+    {
+      "id": "f3725121868c",
+      "title": "Bluegrass Jam Sessions Series",
+      "date": "2026-12-12T16:00:00",
+      "location": "Watson General Store, 1907 Park Vista Rd, West Jefferson, NC",
+      "description": "Ongoing - Thu Nov 19, 2026 04:00 pm - 06:00 pm Watson General Store 1907 Park Vista Rd, West Jeffer...",
+      "source": "High Country Events NC",
+      "url": "https://highcountryeventsnc.com/events/bluegrass-jam-sessions-series-2026-12-12",
+      "latitude": 36.4204,
+      "longitude": -81.4734
+    },
+    {
+      "id": "0f888592adff",
+      "title": "Swiftie Social at The Cellar",
+      "date": "2026-12-12T16:00:00",
+      "location": "The Cellar on Evergreen, 40 Evergreen Dr,Sparta,NC,United States, Sparta, NC",
+      "description": "Mix and mingle with fellow swifties, trade bracelets and get to know each other over a bottle of wine and some delicious food!",
+      "source": "HappeningNext",
+      "url": "https://happeningnext.com/event/swiftie-social-at-the-cellar-eid3a0ef9ji8m",
+      "latitude": 36.50548,
+      "longitude": -81.12165
+    },
+    {
       "id": "1651ad98d2dd",
       "title": "Boone Holiday Parade",
       "date": "2026-12-12T18:00:00",
@@ -175,39 +142,6 @@
       "url": "https://highcountryhost.com/High-Country-Events-Calendar",
       "latitude": 36.2168,
       "longitude": -81.6746
-    },
-    {
-      "id": "5e250989680d",
-      "title": "Astronomy Observation with Forsyth County Astronomical Society",
-      "date": "2026-12-12T18:15:00",
-      "location": "Stone Mountain State Park Campground A Loop",
-      "description": "Come view the night sky with the Forsyth County Astronomical Society. Campers AND public are both welcome. Specific location will be in the A loop of the campground, in the field behind campsites 33, ",
-      "source": "NC State Parks",
-      "url": "https://events.dncr.nc.gov/event/astronomy-observation-with-forsyth-county-astronomical-society-2473",
-      "latitude": 36.382303,
-      "longitude": -81.021128
-    },
-    {
-      "id": "0a6781fdd80e",
-      "title": "Carolina Comedy Parlor",
-      "date": "2026-12-12T19:00:00",
-      "location": "Mysterium, NC",
-      "description": "",
-      "source": "High Country Host",
-      "url": "https://highcountryhost.com/High-Country-Events-Calendar",
-      "latitude": 36.2168,
-      "longitude": -81.6746
-    },
-    {
-      "id": "57d6b0b7f0b1",
-      "title": "Alleghany Jubilee",
-      "date": "2026-12-12T19:00:00",
-      "location": "Alleghany Jubilee, Sparta, NC",
-      "description": "If you love to flatfoot, clog, square dance, or just tap your foot to old-time mountain music, the Alleghany Jubilee is where you want to be! December 12/1 \u2013 Tuesday Potluck Supper (6 pm) 12/5 \u2013 Yates",
-      "source": "Blue Ridge Music NC",
-      "url": "https://www.blueridgemusicnc.com/event/alleghany-jubilee/2026-12-12/",
-      "latitude": 36.5057655,
-      "longitude": -81.1211449
     },
     {
       "id": "2d6db9ac1a55",
@@ -221,6 +155,50 @@
       "longitude": -81.6746
     },
     {
+      "id": "a6da2ea7735d",
+      "title": "Grassy Creek @ The Jubilee",
+      "date": "2026-12-12T19:00:00",
+      "location": "562 N Sparta Parkway , 28675, 544 N Sparta Pkwy, Sparta, NC 28675-8378, United States, Sparta, NC",
+      "description": "Come check out this wonderful band from Gatlinburg!",
+      "source": "HappeningNext",
+      "url": "https://happeningnext.com/event/grassy-creek-the-jubilee-eid3a0ef9jja6",
+      "latitude": 36.50384,
+      "longitude": -81.1273
+    },
+    {
+      "id": "57d6b0b7f0b1",
+      "title": "Alleghany Jubilee",
+      "date": "2026-12-12T19:00:00",
+      "location": "Alleghany Jubilee, Sparta, NC",
+      "description": "If you love to flatfoot, clog, square dance, or just tap your foot to old-time mountain music, the Alleghany Jubilee is where you want to be! December 12/1 \u2013 Tuesday Potluck Supper (6 pm) 12/5 \u2013 Yates",
+      "source": "Blue Ridge Music NC",
+      "url": "https://www.blueridgemusicnc.com/event/alleghany-jubilee/2026-12-12/",
+      "latitude": 36.5057655,
+      "longitude": -81.1211449
+    },
+    {
+      "id": "682b1f3a7625",
+      "title": "Leather & Lace Saloon Annual Christmas Party",
+      "date": "2026-12-12T20:00:00",
+      "location": "566 Tayson Road, Sparta, NC, 566 Tayson Rd, Sparta, NC 28675-8313, United States, Sparta, NC",
+      "description": "Don\u2019t miss our Annual Christmas Party at Leather & Lace Saloon!! Formal wear & Ugly Christmas Sweater Contests with cash prizes! CJ BALLARD BAND 9:00-12:00 $5 cover Open 8:00pm-2:00am",
+      "source": "HappeningNext",
+      "url": "https://happeningnext.com/event/leather-andamp-lace-saloon-annual-christmas-party-eid3a0efvtxlb",
+      "latitude": 36.48251,
+      "longitude": -81.13552
+    },
+    {
+      "id": "7a2ea1003609",
+      "title": "Meet & Greet with Duane!",
+      "date": "2026-12-13T09:00:00",
+      "location": "Sparta Candle Co, 16 S Main St.,Sparta, North Carolina, Sparta, NC",
+      "description": "Swing into Sparta Candle Co. anytime on Sunday December 13th as we wrap up our Sparta Swiftmas 2026 weekend with a Meet & Greet with Duane! Do some last minute holiday shopping, trade a bracelet with Duane, and get a photo before heading back home after a weekend full of swiftie fun! We might even",
+      "source": "HappeningNext",
+      "url": "https://happeningnext.com/event/meet-andamp-greet-with-duane-eid3a0eaxw02g",
+      "latitude": 36.50465,
+      "longitude": -81.1215
+    },
+    {
       "id": "934cbffbbc80",
       "title": "History, Naturally: Ranger-Led Talks and Activities (Blue Ridge Parkway Visitor Center - Milepost 384)",
       "date": "2026-12-13T09:00:00",
@@ -230,6 +208,50 @@
       "url": "https://www.nps.gov/blri/planyourvisit/events.htm",
       "latitude": 36.143,
       "longitude": -81.8576
+    },
+    {
+      "id": "f8b91c863996",
+      "title": "Come Let Us Adore Him",
+      "date": "2026-12-13T12:00:00",
+      "location": "Phoenix Baptist Church, 7910 NC-194, Lansing, NC",
+      "description": "Come Let Us Adore Him is at Phoenix Baptist Church in Lansing on Sunday, Dec 13, 12\u20131 PM.",
+      "source": "High Country Events NC",
+      "url": "https://highcountryeventsnc.com/events/come-let-us-adore-him-2026-12-13",
+      "latitude": 36.4976,
+      "longitude": -81.5079
+    },
+    {
+      "id": "c1e6b18b4d55",
+      "title": "Birth-TAY Dance Party at Muddy Creek Music Hall",
+      "date": "2026-12-13T13:00:00",
+      "location": "Muddy Creek Cafe and Music Hall Sparta, 60 South Main,Sparta, North Carolina, Sparta, NC",
+      "description": "While this is our first event announced- it will be the event to close down Sparta Swiftmas 2026!!! Bring a friend, put on your best swiftie attire, and bring all the friendship bracelets you can trade! Come shake it off with fellow swifties in Sparta, NC! Can\u2019t wait to see you under the mirrorb",
+      "source": "HappeningNext",
+      "url": "https://happeningnext.com/event/birth-tay-dance-party-at-muddy-creek-music-hall-eid3a0e90f86x",
+      "latitude": 36.50465,
+      "longitude": -81.12036
+    },
+    {
+      "id": "e11d21f58386",
+      "title": "The Blue Ridge Girls - Benefit show for the Solid Rock Food Closet",
+      "date": "2026-12-13T13:00:00",
+      "location": "60 South Main, Sparta, NC, United States, North Carolina 28675, 60 S Main St, Sparta, NC 28675-9643, United States, Sparta, NC",
+      "description": "\"The Blue Ridge Girls, like their name, invoke a picturesque simplicity with their take on traditional mountain music. They feature a variety of old time, bluegrass and country songs, flat-footing to fiddle and banjo tunes, with original songwriting and a unique take on other familiar crowd-pleasers",
+      "source": "HappeningNext",
+      "url": "https://happeningnext.com/event/the-blue-ridge-girls-benefit-show-for-the-solid-rock-food-closet-eid3a0ebcws46",
+      "latitude": 36.50465,
+      "longitude": -81.12036
+    },
+    {
+      "id": "b592de081531",
+      "title": "Jerry G.",
+      "date": "2026-12-13T14:00:00",
+      "location": "Old Barn Winery, 2152 Beaver Creek School Rd, West Jefferson, NC",
+      "description": "Jerry Graybeal, a native of Ashe County, NC, discovered his passion for guitar at age 12. A skilled guitarist and vocalist, he performs favorite hits from classic and southern rock, country, and pop. After decades performing with bands up and down the East Coast\u2014and 30 years in Florida\u2014Jerry is happ",
+      "source": "High Country Events NC",
+      "url": "https://highcountryeventsnc.com/events/jerry-g-2026-12-13",
+      "latitude": 36.4204,
+      "longitude": -81.4734
     },
     {
       "id": "3a6602c0c652",
@@ -254,6 +276,61 @@
       "longitude": -81.6752
     },
     {
+      "id": "f9fba7d21711",
+      "title": "Decorate a Fraser Fir Wreath with Denise",
+      "date": "2026-12-13T16:00:00",
+      "location": "Florence Thomas Art School, 10 S Jefferson Ave, West Jefferson, NC",
+      "description": "Decorate a Fraser Fir Wreath with Denise is at Florence Thomas Art School in West Jefferson on Sunday, Dec 13, 4\u20135 PM.",
+      "source": "High Country Events NC",
+      "url": "https://highcountryeventsnc.com/events/decorate-a-fraser-fir-wreath-with-denise-2026-12-13",
+      "latitude": 36.4204,
+      "longitude": -81.4734
+    },
+    {
+      "id": "d3dea7943255",
+      "title": "Sound Bath with Christian Lannie",
+      "date": "2026-12-13T16:00:00",
+      "location": "Feather Mountain, 750 Beaver Creek School Rd, West Jefferson, NC",
+      "description": "Sound Bath with Christian Lannie is at Feather Mountain in West Jefferson on Sunday, Dec 13, 4\u20135 PM.",
+      "source": "High Country Events NC",
+      "url": "https://highcountryeventsnc.com/events/sound-bath-with-christian-lannie-2026-12-13",
+      "latitude": 36.4204,
+      "longitude": -81.4734
+    },
+    {
+      "id": "faace1ea038e",
+      "title": "Code Red - A Christmas Drama put on by Midway Youth",
+      "date": "2026-12-13T18:00:00",
+      "location": "Midway Baptist Church, 1670 Mt Jefferson rd, West Jefferson, NC",
+      "description": "Join us at Midway Baptist Church for \"Code Red\" a special Christmas play presented by our youth. Come enjoy an evening of fellowship and a meaningful Christmas message as we celebrate our Savior, Jesus Christ. Everyone is welcome!",
+      "source": "High Country Events NC",
+      "url": "https://highcountryeventsnc.com/events/code-red-a-christmas-drama-put-on-by-midway-youth-2026-12-13",
+      "latitude": 36.4204,
+      "longitude": -81.4734
+    },
+    {
+      "id": "192353857771",
+      "title": "Make Your Own Sugar Pine Swag with Denise",
+      "date": "2026-12-14T10:00:00",
+      "location": "Florence Thomas Art School, 10 S Jefferson Ave, West Jefferson, NC",
+      "description": "Make Your Own Sugar Pine Swag with Denise is at Florence Thomas Art School in West Jefferson on Monday, Dec 14, 10 AM\u201312 PM.",
+      "source": "High Country Events NC",
+      "url": "https://highcountryeventsnc.com/events/make-your-own-sugar-pine-swag-with-denise-2026-12-14",
+      "latitude": 36.4204,
+      "longitude": -81.4734
+    },
+    {
+      "id": "edf67cb6f2cf",
+      "title": "Felted Flowers with Jane Campbell",
+      "date": "2026-12-14T13:00:00",
+      "location": "Florence Thomas Art School, 10 S Jefferson Ave, West Jefferson, NC",
+      "description": "Felted Flowers with Jane Campbell is at Florence Thomas Art School in West Jefferson on Monday, Dec 14, 1\u20133 PM.",
+      "source": "High Country Events NC",
+      "url": "https://highcountryeventsnc.com/events/felted-flowers-with-jane-campbell-2026-12-14",
+      "latitude": 36.4204,
+      "longitude": -81.4734
+    },
+    {
       "id": "b4f22c854182",
       "title": "Alleghany Jubilee",
       "date": "2026-12-14T18:00:00",
@@ -263,6 +340,17 @@
       "url": "https://www.blueridgemusicnc.com/event/alleghany-jubilee/2026-12-14/",
       "latitude": 36.5057655,
       "longitude": -81.1211449
+    },
+    {
+      "id": "d288e7fc8346",
+      "title": "DIY Christmas Ornaments",
+      "date": "2026-12-15T15:30:00",
+      "location": "Elk Knob State Park",
+      "description": "Get crafty this holiday season by making ornaments to hang on your Christmas tree! All materials will be provided. This program is open to all ages and will be held in the Park Office. Space and materials are limited, so registration is required! Register for this program by emailing marissa.cavanaugh@ncparks.gov.",
+      "source": "NC State Parks",
+      "url": "https://events.dncr.nc.gov/event/diy-christmas-ornaments",
+      "latitude": 36.333462,
+      "longitude": -81.696432
     },
     {
       "id": "d43cd00a88a9",
@@ -276,15 +364,37 @@
       "longitude": -81.799301
     },
     {
-      "id": "573c9c6b4408",
-      "title": "A Christmas Carol by Candlelight",
-      "date": "2026-12-17T18:00:00.871000",
-      "location": "Appalachian Theatre, 559 W King St, Boone, NC",
-      "description": "An Appalachian Holiday TraditionMast Store Community Room performance",
-      "source": "Appalachian Theatre",
-      "url": "https://www.apptheatre.org/events-and-tickets/candlelight-christmas-carol-m5r7a",
-      "latitude": 36.2157,
-      "longitude": -81.6752
+      "id": "a2f1dfc0ff17",
+      "title": "Super Tots: Grinchmas Games",
+      "date": "2026-12-17T10:30:00",
+      "location": "Ashe County Public Library, 148 Library Dr, West Jefferson, NC 28694, USA",
+      "description": "Oh no! The Grinch is up to his old tricks, and we need little Whos to help bring back the Christmas cheer! Join us for Grinch-themed games and playful activities full of silly fun, holiday magic, and plenty of Who-ville merriment! Early Childhood Program: Birth to 5",
+      "source": "High Country Events NC",
+      "url": "https://highcountryeventsnc.com/events/super-tots-grinchmas-games-2026-12-17",
+      "latitude": 36.4204,
+      "longitude": -81.4734
+    },
+    {
+      "id": "8eca9e8f3105",
+      "title": "Your Move: Chess Hangout",
+      "date": "2026-12-17T17:00:00",
+      "location": "Ashe County Public Library, 148 Library Rd, West Jefferson, NC",
+      "description": "For adults and teens: Whether you're a seasoned player or just learning the game, come join us for a relaxed afternoon of chess at the library. Challenge a friend, meet new opponents, and sharpen your skills in a welcoming environment. Boards, pieces, and snacks provided\u2014 you just bring your love for the game!",
+      "source": "High Country Events NC",
+      "url": "https://highcountryeventsnc.com/events/your-move-chess-hangout-2026-12-17",
+      "latitude": 36.4204,
+      "longitude": -81.4734
+    },
+    {
+      "id": "29d8ea6f3578",
+      "title": "Ridgeline Cookie Co. Class",
+      "date": "2026-12-17T17:30:00",
+      "location": "Old Barn Winery, 2152 Beaver Creek School Rd, West Jefferson, NC",
+      "description": "Learn how to decorate 6 fun Christmas inspired cookies at the beautiful Old Barn Winery! Class participants receive 6 cookies, 4 icings, sprinkles, and scribes needed to decorate cookies in class, including a take-home box for your newly decorated cookies! You get 2 hours of in class instruction wit",
+      "source": "High Country Events NC",
+      "url": "https://highcountryeventsnc.com/events/ridgeline-cookie-co-class-2026-12-17",
+      "latitude": 36.4204,
+      "longitude": -81.4734
     },
     {
       "id": "40b2ef133c72",
@@ -298,17 +408,6 @@
       "longitude": -81.6830501
     },
     {
-      "id": "ed64a2a68149",
-      "title": "Old-Time Jam at the Jones House",
-      "date": "2026-12-17T19:00:00",
-      "location": "NC",
-      "description": "Every Thursday evening from 7-10 PM, join local and visiting musicians at the Jones House for an old-time jam session. Bring your banjo, fiddle, guitar, mandolin \u2013 or whatever old-time acoustic instru",
-      "source": "Downtown Boone",
-      "url": "https://downtownboonenc.com/eventinfo/old-time-jam-at-the-jones-house/2026-12-17/",
-      "latitude": 36.2168,
-      "longitude": -81.6746
-    },
-    {
       "id": "d8a7a0a77977",
       "title": "The Best Christmas Pageant Ever",
       "date": "2026-12-17T19:00:00.055000",
@@ -318,6 +417,50 @@
       "url": "https://www.apptheatre.org/events-and-tickets/beanstalk-christmaspageant",
       "latitude": 36.2157,
       "longitude": -81.6752
+    },
+    {
+      "id": "f33a1fb18fe3",
+      "title": "Paint Like Bob Ross: Winter Landscape",
+      "date": "2026-12-18T10:00:00",
+      "location": "Florence Thomas Art School, 10 S Jefferson Ave, West Jefferson, NC",
+      "description": "Paint Like Bob Ross: Winter Landscape is at Florence Thomas Art School in West Jefferson on Friday, Dec 18, 10 AM\u20131 PM.",
+      "source": "High Country Events NC",
+      "url": "https://highcountryeventsnc.com/events/paint-like-bob-ross-winter-landscape-2026-12-18",
+      "latitude": 36.4204,
+      "longitude": -81.4734
+    },
+    {
+      "id": "09320d87a6f3",
+      "title": "Cookies with Santa | Mountain City",
+      "date": "2026-12-18T11:00:00",
+      "location": "Skyline National Bank, 98 S Grayson St, Sparta, NC 28675-9427, United States, Sparta, NC",
+      "description": "Santa is making a special stop at our Mountain City branch! Bring the kids and join us on Friday, December 18, from 11:00 AM to 2:00 PM for cookies, a visit with Santa, and a little holiday cheer. We look forward to celebrating the season with you!",
+      "source": "HappeningNext",
+      "url": "https://happeningnext.com/event/cookies-with-santa-mountain-city-eid3a0efiem9p",
+      "latitude": 36.50529,
+      "longitude": -81.11848
+    },
+    {
+      "id": "462a03be74f7",
+      "title": "Joseph Hasty & Centerpiece",
+      "date": "2026-12-18T14:00:00",
+      "location": "Old Barn Winery, 2152 Beaver Creek School Rd, West Jefferson, NC",
+      "description": "Joseph Hasty and Centerpiece Jazz perform classic jazz, swing, and timeless standards from legends like Miles Davis, Duke Ellington, Ella Fitzgerald, and more. With smooth grooves and danceable rhythms, their sophisticated sound keeps audiences swaying, dancing, and enjoying a cool, classic jazz exp",
+      "source": "High Country Events NC",
+      "url": "https://highcountryeventsnc.com/events/joseph-hasty-centerpiece-2026-12-18",
+      "latitude": 36.4204,
+      "longitude": -81.4734
+    },
+    {
+      "id": "e6f49f17cfd8",
+      "title": "Cookies with Santa | Sparta",
+      "date": "2026-12-18T14:00:00",
+      "location": "Skyline National Bank, 98 S Grayson St, Sparta, NC 28675-9427, United States, Sparta, NC",
+      "description": "Santa is making a special stop at our Sparta branch! Bring the kids and join us on Friday, December 18, from 2:00 to 4:00 PM for cookies, a visit with Santa, and a little holiday cheer. We look forward to celebrating the season with you!",
+      "source": "HappeningNext",
+      "url": "https://happeningnext.com/event/cookies-with-santa-sparta-eid3a0efh13t4",
+      "latitude": 36.50529,
+      "longitude": -81.11848
     },
     {
       "id": "ccd02568e457",
@@ -331,6 +474,28 @@
       "longitude": -81.021128
     },
     {
+      "id": "33df6af21afb",
+      "title": "Sparta: Laconia Ale Works",
+      "date": "2026-12-18T17:00:00",
+      "location": "433 N Main St, Suite B, Sparta, NC, 433 N Main St, Sparta, NC 28675-8608, United States, Sparta, NC",
+      "description": "\ud83e\udd29 SPARTA \ud83e\udd29 \ud83d\udd25 FRIDAY, 12/18 \ud83c\udf7a LACONIA ALE WORKS \u23f0 5:00 PM\u20138:30 PM \ud83d\udccd 433 N Main St, Suite B, Sparta \ud83e\udd9e SPARTA, YOUR FRIDAY NIGHT IS ABOUT TO GET A LOBSTER UPGRADE! \ud83e\udd9e\ud83d\udd25 We're bringing Cousins Maine Lobster to Laconia Ale Works! Get your weekend started with delicious lobster favorites, great company, a",
+      "source": "HappeningNext",
+      "url": "https://happeningnext.com/event/sparta-laconia-ale-works-eid3a0ecku1p7",
+      "latitude": 36.50876,
+      "longitude": -81.12709
+    },
+    {
+      "id": "e329bae77ac0",
+      "title": "FRIDAY NIGHT LIVE - CHRISTY SNOW",
+      "date": "2026-12-18T19:00:00",
+      "location": "60 South Main, Sparta, NC, United States, North Carolina 28675, 60 S Main St, Sparta, NC 28675-9643, United States, Sparta, NC",
+      "description": "Christy Snow is a singer/songwriter, minister, retreat facilitator and speaker. Learn more at:http://www.christysnow.com",
+      "source": "HappeningNext",
+      "url": "https://happeningnext.com/event/friday-night-live-christy-snow-eid3a0e9ov3mq",
+      "latitude": 36.50465,
+      "longitude": -81.12036
+    },
+    {
       "id": "fa811248c04c",
       "title": "Phipps General Store Jam",
       "date": "2026-12-18T19:00:00",
@@ -340,6 +505,28 @@
       "url": "https://www.blueridgemusicnc.com/event/phipps-general-store-jam/2026-12-18/",
       "latitude": 36.504961,
       "longitude": -81.448992
+    },
+    {
+      "id": "246b934b39d4",
+      "title": "The Best Christmas Pageant Ever",
+      "date": "2026-12-18T19:00:00.055000",
+      "location": "Appalachian Theatre, 559 W King St, Boone, NC",
+      "description": "The Herdmans collide head-on with the story of Christmas.Produced & Presented by BeanStalk Community Theatre",
+      "source": "Appalachian Theatre",
+      "url": "https://www.apptheatre.org/events-and-tickets/beanstalk-christmaspageant-w572w",
+      "latitude": 36.2157,
+      "longitude": -81.6752
+    },
+    {
+      "id": "df54a49fafa8",
+      "title": "Friends of the Library Blood Drive",
+      "date": "2026-12-19T10:00:00",
+      "location": "Ashe County Public Library, 148 Library Rd, West Jefferson, NC",
+      "description": "To schedule an appointment to donate blood, please visit: https://www.redcrossblood.org/give.html/find-drive",
+      "source": "High Country Events NC",
+      "url": "https://highcountryeventsnc.com/events/friends-of-the-library-blood-drive-2026-12-19",
+      "latitude": 36.4204,
+      "longitude": -81.4734
     },
     {
       "id": "f9c511b29d25",
@@ -364,6 +551,28 @@
       "longitude": -81.167624
     },
     {
+      "id": "b775bf129a7a",
+      "title": "Clara Vee",
+      "date": "2026-12-19T14:00:00",
+      "location": "Old Barn Winery, 2152 Beaver Creek School Rd, West Jefferson, NC",
+      "description": "Meet Clara Vee - always ready to light up the stage! With a degree in musical theater and a heart set on performance, she kicked off her career entertaining in the sunny Florida Keys. From making waves as cruise entertainment to entertaining crowds in the mountains of North Carolina, she connects wi",
+      "source": "High Country Events NC",
+      "url": "https://highcountryeventsnc.com/events/clara-vee-2026-12-19",
+      "latitude": 36.4204,
+      "longitude": -81.4734
+    },
+    {
+      "id": "975fe79e37ea",
+      "title": "The Best Christmas Pageant Ever",
+      "date": "2026-12-19T14:00:00.055000",
+      "location": "Appalachian Theatre, 559 W King St, Boone, NC",
+      "description": "The Herdmans collide head-on with the story of Christmas.Produced & Presented by BeanStalk Community Theatre",
+      "source": "Appalachian Theatre",
+      "url": "https://www.apptheatre.org/events-and-tickets/beanstalk-christmaspageant-w572w-l9dft",
+      "latitude": 36.2157,
+      "longitude": -81.6752
+    },
+    {
       "id": "a0dbdf7e7189",
       "title": "Wordkeepers",
       "date": "2026-12-19T15:30:00",
@@ -373,6 +582,28 @@
       "url": "https://ashecountyarts.org/event/wordkeeper3/",
       "latitude": 36.4013,
       "longitude": -81.4874
+    },
+    {
+      "id": "815341bc0de6",
+      "title": "Christmas Eve Service",
+      "date": "2026-12-19T16:00:00",
+      "location": "Phoenix Baptist Church, 7910 NC-194, Lansing, NC",
+      "description": "Christmas Eve Service is at Phoenix Baptist Church in Lansing on Saturday, Dec 19, 4\u20135:15 PM.",
+      "source": "High Country Events NC",
+      "url": "https://highcountryeventsnc.com/events/christmas-eve-service-2026-12-19",
+      "latitude": 36.4976,
+      "longitude": -81.5079
+    },
+    {
+      "id": "504ee0051c70",
+      "title": "Christmas at the Courthouse: Holiday Open House",
+      "date": "2026-12-19T18:00:00",
+      "location": "301 E Main St, Jefferson, NC, United States, North Carolina 28640, 301 E Main St, Jefferson, NC 28640-8978, United States, Jefferson, NC",
+      "description": "The Museum of Ashe County History invites you to join us on Saturday, Dec. 19th, from 6 p.m. to 8 p.m. for Christmas in the Courthouse! Visitors to this special holiday event can partake in hot cider, cookies, and treats while they listen to members of the Mount Jefferson Presbyterian Church Choir",
+      "source": "HappeningNext",
+      "url": "https://happeningnext.com/event/christmas-at-the-courthouse-holiday-open-house-eid3a0ed8o37s",
+      "latitude": 36.42125,
+      "longitude": -81.47059
     },
     {
       "id": "c28a84bbdaac",
@@ -397,6 +628,28 @@
       "longitude": -81.6746
     },
     {
+      "id": "bcc01af4a6f9",
+      "title": "Muddy Creek - Sparta, NC",
+      "date": "2026-12-19T20:00:00",
+      "location": "Muddy Creek Cafe and Music Hall Sparta, 60 South Main,Sparta, North Carolina, Sparta, NC",
+      "description": "Songs From The Road Band is a dynamic bluegrass ensemble celebrated for its compelling blend of Americana, roots, and folk music. Comprised of accomplished musicians who have each made their mark in the acoustic music world, the band has united to create a powerful and distinctive sound rooted in tr",
+      "source": "HappeningNext",
+      "url": "https://happeningnext.com/event/muddy-creek-sparta-nc-eid3a0e90v096",
+      "latitude": 36.50465,
+      "longitude": -81.12036
+    },
+    {
+      "id": "88c0ff0ee69d",
+      "title": "Songs From The Road Band",
+      "date": "2026-12-19T20:00:00",
+      "location": "60 South Main, Sparta, NC, United States, North Carolina 28675, 60 S Main St, Sparta, NC 28675-9643, United States, Sparta, NC",
+      "description": "Songs From The Road Band is an Asheville, North Carolina based bluegrass supergroup featuring Mark Schimick (mandolin), Charles Humphrey III (bass), Sam Wharton (guitar), James Schlender (fiddle), and Gabe Epstein (banjo). The band takes flight with virtuosic picking, singing, and grammy award winni",
+      "source": "HappeningNext",
+      "url": "https://happeningnext.com/event/songs-from-the-road-band-eid3a0e6n5rxj",
+      "latitude": 36.50465,
+      "longitude": -81.12036
+    },
+    {
       "id": "ef3eae4d1e66",
       "title": "Mammals of Rendezvous Mountain",
       "date": "2026-12-20T13:00:00",
@@ -408,6 +661,17 @@
       "longitude": -81.293032
     },
     {
+      "id": "1f1375cab677",
+      "title": "Wayne Henderson & Presley Barker",
+      "date": "2026-12-20T15:00:00",
+      "location": "Muddy Creek Cafe and Music Hall Sparta, 60 S Main St, Sparta, NC 28675-9643, United States, Sparta, NC",
+      "description": "All Ages Show - All ages - Seats are allocated on a first-come-first-served basis - $40 Advance / $45 Door Wayne Henderson was born in Grayson County, Virginia, where he lives today. He is a full-time instrument builder and musician, specializing in building guitars, and playing in a unique finger",
+      "source": "HappeningNext",
+      "url": "https://happeningnext.com/event/wayne-henderson-andamp-presley-barker-eid3a0e9u2nm1",
+      "latitude": 36.50465,
+      "longitude": -81.12036
+    },
+    {
       "id": "a89c7e6ad4b2",
       "title": "Miracle on 34th Street (1947)",
       "date": "2026-12-20T16:30:00.256000",
@@ -417,6 +681,17 @@
       "url": "https://www.apptheatre.org/events-and-tickets/miracle-on34th-street",
       "latitude": 36.2157,
       "longitude": -81.6752
+    },
+    {
+      "id": "1be42e74c3ab",
+      "title": "Bird BINGO!",
+      "date": "2026-12-21T10:00:00",
+      "location": "Elk Knob State Park",
+      "description": "Join Ranger Marissa to play a game of Bird BINGO on the Maple Run and Beech Tree Trails! We may spot different birds, find shed feathers on the ground, bird tracks in the soil, or woodpecker holes in the bark of trees! There are a few loaner pairs of binoculars available for participants, but feel free to bring your own if you have a pair. This program is geared toward elementary-aged children, but all ages are welcome. Meet at the park office to begin.",
+      "source": "NC State Parks",
+      "url": "https://events.dncr.nc.gov/event/bird-bingo-3563",
+      "latitude": 36.333462,
+      "longitude": -81.696432
     },
     {
       "id": "14277a225c94",
@@ -452,6 +727,17 @@
       "longitude": -81.021128
     },
     {
+      "id": "bfc5a41fde6a",
+      "title": "Christmas Story and Hot Cocoa",
+      "date": "2026-12-23T15:30:00",
+      "location": "Elk Knob State Park",
+      "description": "Bring the kids to the Park Office to hear a classic Christmas story and enjoy some hot cocoa! This program is for pre-k to elementary-aged children. Space and materials are limited, so registration is required! Register for this program by emailing marissa.cavanaugh@ncparks.gov.",
+      "source": "NC State Parks",
+      "url": "https://events.dncr.nc.gov/event/christmas-story-and-hot-cocoa",
+      "latitude": 36.333462,
+      "longitude": -81.696432
+    },
+    {
       "id": "1f848b5918cc",
       "title": "Home Alone (1990)",
       "date": "2026-12-23T18:00:00.256000",
@@ -474,6 +760,17 @@
       "longitude": -80.8520065
     },
     {
+      "id": "8aefcdc9b6aa",
+      "title": "Christmas Eve Divine Service",
+      "date": "2026-12-24T18:00:00",
+      "location": "513 East Main Street, Jefferson, NC, United States, North Carolina 28640, 513 E Main St, Jefferson, NC 28640-8991, United States, Jefferson, NC",
+      "description": "Celebrate the birth of Jesus with us! Christmas Eve Divine Worship with Holy Communion.",
+      "source": "HappeningNext",
+      "url": "https://happeningnext.com/event/christmas-eve-divine-service-eid3a0efeks3f",
+      "latitude": 36.42101,
+      "longitude": -81.4668
+    },
+    {
       "id": "1da918f5e41a",
       "title": "Weekly Jam Sessions at the Jones House",
       "date": "2026-12-24T19:00:00",
@@ -483,17 +780,6 @@
       "url": "https://www.blueridgemusicnc.com/event/weekly-jam-sessions-at-the-jones-house/2026-12-24/",
       "latitude": 36.2186447,
       "longitude": -81.6830501
-    },
-    {
-      "id": "696183474675",
-      "title": "Old-Time Jam at the Jones House",
-      "date": "2026-12-24T19:00:00",
-      "location": "NC",
-      "description": "Every Thursday evening from 7-10 PM, join local and visiting musicians at the Jones House for an old-time jam session. Bring your banjo, fiddle, guitar, mandolin \u2013 or whatever old-time acoustic instru",
-      "source": "Downtown Boone",
-      "url": "https://downtownboonenc.com/eventinfo/old-time-jam-at-the-jones-house/2026-12-24/",
-      "latitude": 36.2168,
-      "longitude": -81.6746
     },
     {
       "id": "2482743c842b",
@@ -562,8 +848,8 @@
       "longitude": -81.8576
     },
     {
-      "id": "8c9fbabf6237",
-      "title": "Samson Et Dalila",
+      "id": "f983dd3f90dc",
+      "title": "The Met Live in HD: Samson Et Dalila",
       "date": "2026-12-27T12:00:00.283000",
       "location": "Appalachian Theatre, 559 W King St, Boone, NC",
       "description": "Composer Camille Saint-Sa\u00ebns / Libretto Ferdinand LemaireA Met Opera Live in HD: Encore presentation",
@@ -628,37 +914,37 @@
       "longitude": -81.6830501
     },
     {
-      "id": "f90d142a2f61",
-      "title": "Old-Time Jam at the Jones House",
-      "date": "2026-12-31T19:00:00",
-      "location": "NC",
-      "description": "Every Thursday evening from 7-10 PM, join local and visiting musicians at the Jones House for an old-time jam session. Bring your banjo, fiddle, guitar, mandolin \u2013 or whatever old-time acoustic instru",
-      "source": "Downtown Boone",
-      "url": "https://downtownboonenc.com/eventinfo/old-time-jam-at-the-jones-house/2026-12-31/",
-      "latitude": 36.2168,
-      "longitude": -81.6746
-    },
-    {
       "id": "abc202956aa3",
       "title": "New Year\u2019s Eve @ The AppTheatre: When Harry Met Sally (1989)",
       "date": "2026-12-31T19:30:00.626000",
       "location": "Appalachian Theatre, 559 W King St, Boone, NC",
-      "description": "Ring in 2026 (early) at the AppTheatre!",
+      "description": "Dress to impress-Old Hollywood Style! Think glamorous dresses, sharp suits & red carpet flair. Dressing up is encouraged but not required, we just want you to come celebrate with us!!",
       "source": "Appalachian Theatre",
       "url": "https://www.apptheatre.org/events-and-tickets/nye-27-whms",
       "latitude": 36.2157,
       "longitude": -81.6752
     },
     {
-      "id": "3d737608d05e",
-      "title": "First Day Hike",
+      "id": "7b1ec57812fb",
+      "title": "Buddy\u2019s Spaghetti Dinner",
+      "date": "2027-01-01T00:00:00",
+      "location": "Ashe County Little Theatre, 962 Mt Jefferson Rd, West Jefferson, NC",
+      "description": "Join us for an Elf-inspired charity dinner featuring a festive three-course meal, Christmas activities, raffles, and fun for the whole family, benefiting Ashe County Little Theatre.",
+      "source": "High Country Events NC",
+      "url": "https://highcountryeventsnc.com/events/buddy-s-spaghetti-dinner-2027-01-01",
+      "latitude": 36.4204,
+      "longitude": -81.4734
+    },
+    {
+      "id": "e3a595557f07",
+      "title": "Bobs Creek First Day Hike",
       "date": "2027-01-01T09:00:00",
-      "location": "Profile Trail",
-      "description": "Happy First Day Hikes! Come out to Profile Trailhead and grab a trail work scavenger hunt to complete while hiking 0.5 miles out onto Profile Trail. Can you spot all the trail work pictured on your sc",
+      "location": "Bobs Creek State Natural Area",
+      "description": "Join park staff to celebrate the first annual new year's day hike at Bobs Creek State Natural Area! This will be an easy 2.0-mile hike where we will check out the natural beauty and cultural history o",
       "source": "NC State Parks",
-      "url": "https://events.dncr.nc.gov/event/first-day-hike-5052",
-      "latitude": 36.119222,
-      "longitude": -81.832832
+      "url": "https://events.dncr.nc.gov/event/bobs-creek-first-day-hike",
+      "latitude": 35.552086,
+      "longitude": -81.953
     },
     {
       "id": "05599b2b02e4",
@@ -670,6 +956,39 @@
       "url": "https://events.dncr.nc.gov/event/1st-day-hike-2486",
       "latitude": 36.225483,
       "longitude": -81.293032
+    },
+    {
+      "id": "6a8027307676",
+      "title": "First Day Hike: Hike to Big Bear Trail",
+      "date": "2027-01-01T11:00:00",
+      "location": "South Mountains State Park - Jacob Fork Access and Visitor Center",
+      "description": "Join Ranger Ethan for a New Years hike to Big Bear Trail. This hike will be about 1.5 mile moderate difficulty round trip hike. Be prepared for cold weather with proper attire.",
+      "source": "NC State Parks",
+      "url": "https://events.dncr.nc.gov/event/first-day-hike-hike-to-big-bear-trail",
+      "latitude": 35.60291,
+      "longitude": -81.628874
+    },
+    {
+      "id": "46989fa9cd2b",
+      "title": "First Day Hike",
+      "date": "2027-01-01T13:00:00",
+      "location": "Mount Mitchell State Park",
+      "description": "Start the New Year on the Highest Point in the Eastern United States! Join Ranger Taylor for Mount Mitchell State Park\u2019s First Day Hike! Enjoy a moderate, one-mile hike along the Balsam Nature Trail a",
+      "source": "NC State Parks",
+      "url": "https://events.dncr.nc.gov/event/first-day-hike-6665",
+      "latitude": 35.759713,
+      "longitude": -82.271439
+    },
+    {
+      "id": "8b9620e834bb",
+      "title": "John Feazell",
+      "date": "2027-01-01T14:00:00",
+      "location": "Old Barn Winery, 2152 Beaver Creek School Rd, West Jefferson, NC",
+      "description": "John Feazell is at Old Barn Winery in West Jefferson on Friday, Jan 1, 2\u20135 PM.",
+      "source": "High Country Events NC",
+      "url": "https://highcountryeventsnc.com/events/john-feazell-2027-01-01",
+      "latitude": 36.4204,
+      "longitude": -81.4734
     },
     {
       "id": "267973a89bdf",
@@ -705,6 +1024,17 @@
       "longitude": -81.6045213
     },
     {
+      "id": "9ab882106aed",
+      "title": "Glen Sullivan",
+      "date": "2027-01-02T14:00:00",
+      "location": "Old Barn Winery, 2152 Beaver Creek School Rd, West Jefferson, NC",
+      "description": "Glen Sullivan is at Old Barn Winery in West Jefferson on Saturday, Jan 2, 2\u20135 PM.",
+      "source": "High Country Events NC",
+      "url": "https://highcountryeventsnc.com/events/glen-sullivan-2027-01-02",
+      "latitude": 36.4204,
+      "longitude": -81.4734
+    },
+    {
       "id": "0fad08a2427e",
       "title": "Alleghany Jubilee",
       "date": "2027-01-02T19:00:00",
@@ -714,6 +1044,28 @@
       "url": "https://www.blueridgemusicnc.com/event/alleghany-jubilee/2027-01-02/",
       "latitude": 36.5057655,
       "longitude": -81.1211449
+    },
+    {
+      "id": "10b86d2d1126",
+      "title": "Sunday Song Sessions - Robin Cater",
+      "date": "2027-01-03T13:00:00",
+      "location": "Muddy Creek Cafe and Music Hall Sparta, 60 S Main St, Sparta, NC 28675-9643, United States, Sparta, NC",
+      "description": "Sunday - January 3rd - 1pm to 3pm Free Admission! Table seating! Tips Encouraged! All Ages! Music Hall Bar Open! Lunch Service Available!",
+      "source": "HappeningNext",
+      "url": "https://happeningnext.com/event/sunday-song-sessions-robin-cater-eid3a0efh0x9x",
+      "latitude": 36.50465,
+      "longitude": -81.12036
+    },
+    {
+      "id": "fcc306b512a9",
+      "title": "Steve Lewis & Josh Scott",
+      "date": "2027-01-03T14:00:00",
+      "location": "Old Barn Winery, 2152 Beaver Creek School Rd, West Jefferson, NC",
+      "description": "Steve Lewis & Josh Scott is at Old Barn Winery in West Jefferson on Sunday, Jan 3, 2\u20135 PM.",
+      "source": "High Country Events NC",
+      "url": "https://highcountryeventsnc.com/events/steve-lewis-josh-scott-2027-01-03",
+      "latitude": 36.4204,
+      "longitude": -81.4734
     },
     {
       "id": "e244579b4717",
@@ -749,17 +1101,6 @@
       "longitude": -81.6830501
     },
     {
-      "id": "665219326c16",
-      "title": "Old-Time Jam at the Jones House",
-      "date": "2027-01-07T19:00:00",
-      "location": "NC",
-      "description": "Every Thursday evening from 7-10 PM, join local and visiting musicians at the Jones House for an old-time jam session. Bring your banjo, fiddle, guitar, mandolin \u2013 or whatever old-time acoustic instru",
-      "source": "Downtown Boone",
-      "url": "https://downtownboonenc.com/eventinfo/old-time-jam-at-the-jones-house/2027-01-07/",
-      "latitude": 36.2168,
-      "longitude": -81.6746
-    },
-    {
       "id": "d6739f9c8e8a",
       "title": "Second Friday CommUnity Square Dance",
       "date": "2027-01-08T18:00:00",
@@ -793,6 +1134,17 @@
       "longitude": -81.6045213
     },
     {
+      "id": "2f0c5db5c8cc",
+      "title": "Bluegrass Jam Sessions Series",
+      "date": "2027-01-09T16:00:00",
+      "location": "Watson General Store, 1907 Park Vista Rd, West Jefferson, NC",
+      "description": "Ongoing - Thu Nov 19, 2026 04:00 pm - 06:00 pm Watson General Store 1907 Park Vista Rd, West Jeffer...",
+      "source": "High Country Events NC",
+      "url": "https://highcountryeventsnc.com/events/bluegrass-jam-sessions-series-2027-01-09",
+      "latitude": 36.4204,
+      "longitude": -81.4734
+    },
+    {
       "id": "7a38b0aaee87",
       "title": "Alleghany Jubilee",
       "date": "2027-01-09T19:00:00",
@@ -815,6 +1167,17 @@
       "longitude": -81.1211449
     },
     {
+      "id": "df5903f49ccd",
+      "title": "OBW Book Club Meeting",
+      "date": "2027-01-13T17:30:00",
+      "location": "Old Barn Winery, 2152 Beaver Creek School Rd, West Jefferson, NC",
+      "description": "Meet us at the winery to discuss the book, The Frozen River by Ariel Lawhon. If you want, you can bring a snack to share with the group. We meet monthly and would love for you to join us!",
+      "source": "High Country Events NC",
+      "url": "https://highcountryeventsnc.com/events/obw-book-club-meeting-2027-01-13",
+      "latitude": 36.4204,
+      "longitude": -81.4734
+    },
+    {
       "id": "4553ce5d0be0",
       "title": "Weekly Jam Sessions at the Jones House",
       "date": "2027-01-14T19:00:00",
@@ -824,17 +1187,6 @@
       "url": "https://www.blueridgemusicnc.com/event/weekly-jam-sessions-at-the-jones-house/2027-01-14/",
       "latitude": 36.2186447,
       "longitude": -81.6830501
-    },
-    {
-      "id": "2304b5f1437d",
-      "title": "Old-Time Jam at the Jones House",
-      "date": "2027-01-14T19:00:00",
-      "location": "NC",
-      "description": "Every Thursday evening from 7-10 PM, join local and visiting musicians at the Jones House for an old-time jam session. Bring your banjo, fiddle, guitar, mandolin \u2013 or whatever old-time acoustic instru",
-      "source": "Downtown Boone",
-      "url": "https://downtownboonenc.com/eventinfo/old-time-jam-at-the-jones-house/2027-01-14/",
-      "latitude": 36.2168,
-      "longitude": -81.6746
     },
     {
       "id": "7ecf20629e2d",
@@ -914,15 +1266,15 @@
       "longitude": -81.6830501
     },
     {
-      "id": "857ec34a1a34",
-      "title": "Old-Time Jam at the Jones House",
-      "date": "2027-01-21T19:00:00",
-      "location": "NC",
-      "description": "Every Thursday evening from 7-10 PM, join local and visiting musicians at the Jones House for an old-time jam session. Bring your banjo, fiddle, guitar, mandolin \u2013 or whatever old-time acoustic instru",
-      "source": "Downtown Boone",
-      "url": "https://downtownboonenc.com/eventinfo/old-time-jam-at-the-jones-house/2027-01-21/",
-      "latitude": 36.2168,
-      "longitude": -81.6746
+      "id": "983376b0ed9f",
+      "title": "The NonProphets",
+      "date": "2027-01-22T19:00:00",
+      "location": "60 South Main, Sparta, NC, United States, North Carolina 28675, 60 S Main St, Sparta, NC 28675-9643, United States, Sparta, NC",
+      "description": "The NonProphets! Don Story, Billy Gee, Mel Jones & Randy Gambill are based in the foothills of the Blue Ridge Mountains in North Carolina. Their repertoire is an Americana mix of covers and their own original material. Individually throughout their careers, they have shared the stage or studio with",
+      "source": "HappeningNext",
+      "url": "https://happeningnext.com/event/the-nonprophets-eid3a0ecpq5g8",
+      "latitude": 36.50465,
+      "longitude": -81.12036
     },
     {
       "id": "fbeebbafd559",
@@ -958,8 +1310,19 @@
       "longitude": -81.1211449
     },
     {
-      "id": "0ba2d01450ab",
-      "title": "The Met LIVE in HD: La Fanciulla Del West",
+      "id": "03137b6e22ef",
+      "title": "Django Reinhardt Birthday Celebration with The Page Brothers.",
+      "date": "2027-01-23T19:30:00.562000",
+      "location": "Appalachian Theatre, 559 W King St, Boone, NC",
+      "description": "The Page Brothers\u2019 annual tribute to the \u201cGypsy Jazz\u201d Icon, Django Reinhardt.",
+      "source": "Appalachian Theatre",
+      "url": "https://www.apptheatre.org/events-and-tickets/page-brothers-dr",
+      "latitude": 36.2157,
+      "longitude": -81.6752
+    },
+    {
+      "id": "056cf08ed2d3",
+      "title": "The Met Live in HD: La Fanciulla Del West",
       "date": "2027-01-24T13:00:00.283000",
       "location": "Appalachian Theatre, 559 W King St, Boone, NC",
       "description": "Music by Giacomo Puccini | Libretto by Guelfo Civinini and Carlo ZangariniA Met Opera Live in HD Presentation",
@@ -973,11 +1336,22 @@
       "title": "Ed Perzel Chamber Music Series: Appalachian State Faculty Ensemble",
       "date": "2027-01-24T14:30:00",
       "location": "Ashe Arts Center, 303 School Ave, West Jefferson, NC, 28694, United States",
-      "description": "The Ed Perzel Chamber Music Series Presents: Appalachian State Faculty EnsembleSunday, January 24th2:30 PMAshe Arts Center Tickets: $18.50 Adult, $7.50 StudentSeating is General Admission Get Tickets ",
+      "description": "The Ed Perzel Chamber Music Series Presents: Appalachian State Faculty EnsembleSunday, January 24th2:30 PMAshe Arts Center Tickets: $18.50 Adult, $7.50 StudentSeating is General Admission Get Tickets The Appalachian State University Hayes School of Music Faculty Ensemble returns to the Ashe Arts Center for a delightful winter afternoon of chamber music. This group, a favorite of the series, brings together talented faculty members for a cozy performance in an intimate setting. Expect an afternoo",
       "source": "Ashe County Arts",
       "url": "https://ashecountyarts.org/event/ed-perzel-chamber-music-series-appalachian-state-faculty-ensemble/",
       "latitude": 36.4013,
       "longitude": -81.4874
+    },
+    {
+      "id": "2395aca31e9e",
+      "title": "Alleghany Jubilee",
+      "date": "2027-01-25T18:00:00",
+      "location": "Alleghany Jubilee, Sparta, NC",
+      "description": "If you love to flatfoot, clog, square dance, or just tap your foot to old-time mountain music, the Alleghany Jubilee is where you want to be! December 12/1 \u2013 Tuesday Potluck Supper (6 pm) 12/5 \u2013 Yates",
+      "source": "Blue Ridge Music NC",
+      "url": "https://www.blueridgemusicnc.com/event/alleghany-jubilee/2027-01-25/",
+      "latitude": 36.5057655,
+      "longitude": -81.1211449
     },
     {
       "id": "0ad0b7cc1e24",
@@ -1000,6 +1374,17 @@
       "url": "https://www.apptheatre.org/events-and-tickets/trey-hensley",
       "latitude": 36.2157,
       "longitude": -81.6752
+    },
+    {
+      "id": "e55336475561",
+      "title": "A Different Thread / Crowes Pasture",
+      "date": "2027-01-30T20:00:00",
+      "location": "Muddy Creek Cafe and Music Hall Sparta, 60 S Main St, Sparta, NC 28675-9643, United States, Sparta, NC",
+      "description": "A DIFFERENT THREAD \u201cSoaring harmonies that fall like loose feathers over dusty, infectious twang\u201d - Glide Magazine Some things are just meant to be. Alicia Best from the US and Robert Jackson from the UK First met busking on the streets of Ireland, discovering a musical and personal harmony that w",
+      "source": "HappeningNext",
+      "url": "https://happeningnext.com/event/a-different-thread-crowes-pasture-eid3a0efptkgn",
+      "latitude": 36.50465,
+      "longitude": -81.12036
     },
     {
       "id": "cbe86c849f85",
@@ -1088,6 +1473,17 @@
       "url": "https://www.apptheatre.org/events-and-tickets/barter-players-peter-pan",
       "latitude": 36.2157,
       "longitude": -81.6752
+    },
+    {
+      "id": "fd3280e6274d",
+      "title": "Appalachian Road Show",
+      "date": "2027-02-12T20:00:00",
+      "location": "Muddy Creek Cafe and Music Hall Sparta, 60 South Main,Sparta, North Carolina, Sparta, NC",
+      "description": "\u201cAuthenticity Never Goes Out of Style.\u201d For Appalachian Road Show, it\u2019s more than a motto \u2014 it\u2019s a mission. Formed in 2018, Appalachian Road Show has emerged as one of modern bluegrass and Americana music\u2019s most compelling and authentic voices. Built around a shared commitment to preserving and cel",
+      "source": "HappeningNext",
+      "url": "https://happeningnext.com/event/appalachian-road-show-eid3a0eb6km8i",
+      "latitude": 36.50465,
+      "longitude": -81.12036
     },
     {
       "id": "814a4ece2121",
@@ -1266,6 +1662,28 @@
       "longitude": -81.8462718
     },
     {
+      "id": "69c340d2eaa7",
+      "title": "Old Gods of Appalachia",
+      "date": "2027-03-23T19:00:00.562000",
+      "location": "Appalachian Theatre, 559 W King St, Boone, NC",
+      "description": "The hit eldritch horror fiction podcast is back!",
+      "source": "Appalachian Theatre",
+      "url": "https://www.apptheatre.org/events-and-tickets/ogoa27",
+      "latitude": 36.2157,
+      "longitude": -81.6752
+    },
+    {
+      "id": "3172063f234a",
+      "title": "The Met Live in HD: Silent Night",
+      "date": "2027-03-24T13:00:00.283000",
+      "location": "Appalachian Theatre, 559 W King St, Boone, NC",
+      "description": "Music by Kevin Puts | Libretto by Mark CampbellA Met Opera Live in HD Presentation",
+      "source": "Appalachian Theatre",
+      "url": "https://www.apptheatre.org/events-and-tickets/met-live-silentnight",
+      "latitude": 36.2157,
+      "longitude": -81.6752
+    },
+    {
       "id": "f5ffe89f013b",
       "title": "Old-Time Jam at the Jones House",
       "date": "2027-03-25T19:00:00",
@@ -1365,6 +1783,17 @@
       "longitude": -81.6746
     },
     {
+      "id": "7d4a721f2cea",
+      "title": "Old-Time Jam at the Jones House",
+      "date": "2027-04-29T19:00:00",
+      "location": "NC",
+      "description": "Every Thursday evening from 7-10 PM, join local and visiting musicians at the Jones House for an old-time jam session. Bring your banjo, fiddle, guitar, mandolin \u2013 or whatever old-time acoustic instru",
+      "source": "Downtown Boone",
+      "url": "https://downtownboonenc.com/eventinfo/old-time-jam-at-the-jones-house/2027-04-29/",
+      "latitude": 36.2168,
+      "longitude": -81.6746
+    },
+    {
       "id": "8de6ad5ea9a3",
       "title": "Early-Bird Tickets on Sale, Initial Lineup Announced for FloydFest 27~Echoes, Set for July 22-25, 2027 \u2013 Visit Redesigned FloydFest.com",
       "date": "2027-07-22T10:00:00",
@@ -1372,28 +1801,6 @@
       "description": "",
       "source": "High Country Press",
       "url": "https://www.hcpress.com/entertainment/early-bird-tickets-on-sale-initial-lineup-announced-for-floydfest-27echoes-set-for-july-22-25-2027.html",
-      "latitude": 36.2168,
-      "longitude": -81.6746
-    },
-    {
-      "id": "2e8141ccff35",
-      "title": "\u2018Local Love\u2019 Lineup Revealed for FloydFest 26~Daydream (July 22-26, 2026)",
-      "date": "2027-07-22T10:00:00",
-      "location": "Boone, NC",
-      "description": "",
-      "source": "High Country Press",
-      "url": "https://www.hcpress.com/events/local-love-lineup-revealed-for-floydfest-26daydream-july-22-26-2026.html",
-      "latitude": 36.2168,
-      "longitude": -81.6746
-    },
-    {
-      "id": "dbfb3340021f",
-      "title": "Announcing FloydFest 26~Daydream, July 22-26, 2026; Tedeschi Trucks Band, My Morning Jacket, Stephen Wilson Jr., Lukas Nelson to Headline \u2013 Tickets on Sale Now with \u2018Early-Bird\u2019 Pricing",
-      "date": "2027-07-22T10:00:00",
-      "location": "Boone, NC",
-      "description": "",
-      "source": "High Country Press",
-      "url": "https://www.hcpress.com/entertainment/announcing-floydfest-26daydream-july-22-26-2026-tedeschi-trucks-band-my-morning-jacket-stephen-wilson-jr-lukas-nelson-to-headline-tickets-on-sale-now.html",
       "latitude": 36.2168,
       "longitude": -81.6746
     },
@@ -1409,13 +1816,13 @@
       "longitude": -81.8462718
     },
     {
-      "id": "b0a7543244c6",
-      "title": "St. Mary of the Hills welcomes SoLa Bazaar on Sunday, September 14",
-      "date": "2027-09-14T10:00:00",
+      "id": "edb8882acf69",
+      "title": "Tomato Trail Connects High Country Shoppers with Local Food",
+      "date": "2027-09-05T10:00:00",
       "location": "Boone, NC",
       "description": "",
       "source": "High Country Press",
-      "url": "https://www.hcpress.com/announcements/st-mary-of-the-hills-welcomes-sola-bazaar-on-sunday-september-14.html",
+      "url": "https://www.hcpress.com/front-page/tomato-trail-connects-high-country-shoppers-with-local-food.html",
       "latitude": 36.2168,
       "longitude": -81.6746
     },
@@ -1431,13 +1838,79 @@
       "longitude": -81.8462718
     },
     {
-      "id": "b6251ba5855b",
-      "title": "AppleFEST at the Watauga County Farmers\u2019 Market \u2013 Saturday, October 4th",
-      "date": "2027-10-04T10:00:00",
+      "id": "81a246521987",
+      "title": "Watauga, Avery Obituaries \u2013 October 6th, 2026",
+      "date": "2027-10-06T10:00:00",
       "location": "Boone, NC",
       "description": "",
       "source": "High Country Press",
-      "url": "https://www.hcpress.com/announcements/applefest-at-the-watauga-county-farmers-market-saturday-october-4th.html",
+      "url": "https://www.hcpress.com/front-page/watauga-avery-obituaries-october-6th-2026.html",
+      "latitude": 36.2168,
+      "longitude": -81.6746
+    },
+    {
+      "id": "6bd73d8435b0",
+      "title": "WATA 1450 & 96.5 Named NCAB\u2019s 2026 Non-Metro Station of the Year",
+      "date": "2027-10-08T10:00:00",
+      "location": "Boone, NC",
+      "description": "",
+      "source": "High Country Press",
+      "url": "https://www.hcpress.com/front-page/wata-1450-96-5-named-ncabs-2026-non-metro-station-of-the-year.html",
+      "latitude": 36.2168,
+      "longitude": -81.6746
+    },
+    {
+      "id": "e76093af89a9",
+      "title": "Downtown Boone Development Association Receives $25,000 from Appalachian Regional Commission",
+      "date": "2027-10-08T10:00:00",
+      "location": "Boone, NC",
+      "description": "",
+      "source": "High Country Press",
+      "url": "https://www.hcpress.com/boone/downtown-boone-development-association-receives-25000-from-appalachian-regional-commission.html",
+      "latitude": 36.2168,
+      "longitude": -81.6746
+    },
+    {
+      "id": "ac06fea53f85",
+      "title": "Watauga, Avery Obituaries \u2013 October 13th, 2026",
+      "date": "2027-10-13T10:00:00",
+      "location": "Boone, NC",
+      "description": "",
+      "source": "High Country Press",
+      "url": "https://www.hcpress.com/front-page/watauga-avery-obituaries-october-13th-2026.html",
+      "latitude": 36.2168,
+      "longitude": -81.6746
+    },
+    {
+      "id": "f87d415126a7",
+      "title": "Watauga, Avery Obituaries \u2013 October 20th, 2026",
+      "date": "2027-10-20T10:00:00",
+      "location": "Boone, NC",
+      "description": "",
+      "source": "High Country Press",
+      "url": "https://www.hcpress.com/front-page/watauga-avery-obituaries-october-20th-2026.html",
+      "latitude": 36.2168,
+      "longitude": -81.6746
+    },
+    {
+      "id": "7b25ef0b935f",
+      "title": "Watauga, Avery Obituaries \u2013 October 27th, 2026",
+      "date": "2027-10-27T10:00:00",
+      "location": "Boone, NC",
+      "description": "",
+      "source": "High Country Press",
+      "url": "https://www.hcpress.com/obits/watauga-avery-obituaries-october-27th-2026.html",
+      "latitude": 36.2168,
+      "longitude": -81.6746
+    },
+    {
+      "id": "db74129ce742",
+      "title": "Watauga, Avery Obituaries \u2013 November 3, 2026",
+      "date": "2027-11-03T10:00:00",
+      "location": "Boone, NC",
+      "description": "",
+      "source": "High Country Press",
+      "url": "https://www.hcpress.com/front-page/watauga-avery-obituaries-november-3-2026.html",
       "latitude": 36.2168,
       "longitude": -81.6746
     },
@@ -1451,10 +1924,32 @@
       "url": "https://www.hcpress.com/front-page/boone-united-methodist-hosts-69th-annual-farm-city-banquet-on-nov-5.html",
       "latitude": 36.2168,
       "longitude": -81.6746
+    },
+    {
+      "id": "9e9739e15546",
+      "title": "Thanksgiving Community Meal Boxes",
+      "date": "2027-11-06T10:00:00",
+      "location": "Boone, NC",
+      "description": "",
+      "source": "High Country Press",
+      "url": "https://www.hcpress.com/front-page/thanksgiving-community-meal-boxes.html",
+      "latitude": 36.2168,
+      "longitude": -81.6746
+    },
+    {
+      "id": "f4cd0fd94665",
+      "title": "Watauga, Avery Obituaries \u2013 November 10, 2026",
+      "date": "2027-11-10T10:00:00",
+      "location": "Boone, NC",
+      "description": "",
+      "source": "High Country Press",
+      "url": "https://www.hcpress.com/obits/watauga-avery-obituaries-november-10-2026.html",
+      "latitude": 36.2168,
+      "longitude": -81.6746
     }
   ],
-  "last_updated": "2026-12-10T01:12:57.002868",
-  "total_events": 132,
+  "last_updated": "2026-12-12T03:55:09.205205",
+  "total_events": 177,
   "sources": [
     "Manual Events",
     "High Country Host",
@@ -1462,6 +1957,8 @@
     "Alleghany Arts Council",
     "AmericanTowns Alleghany",
     "AmericanTowns Ashe",
+    "High Country Events NC",
+    "HappeningNext",
     "Blue Ridge Music NC",
     "Beech Mountain",
     "High Country Press",
@@ -1471,7 +1968,6 @@
     "Grandfather Mountain",
     "Boonerang Festival",
     "NPS Blue Ridge Pkwy",
-    "Rex Theater",
     "NC State Parks",
     "Eventbrite"
   ]
