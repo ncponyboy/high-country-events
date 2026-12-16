@@ -1,50 +1,6 @@
 {
   "events": [
     {
-      "id": "192353857771",
-      "title": "Make Your Own Sugar Pine Swag with Denise",
-      "date": "2026-12-14T10:00:00",
-      "location": "Florence Thomas Art School, 10 S Jefferson Ave, West Jefferson, NC",
-      "description": "Make Your Own Sugar Pine Swag with Denise is at Florence Thomas Art School in West Jefferson on Monday, Dec 14, 10 AM\u201312 PM.",
-      "source": "High Country Events NC",
-      "url": "https://highcountryeventsnc.com/events/make-your-own-sugar-pine-swag-with-denise-2026-12-14",
-      "latitude": 36.4204,
-      "longitude": -81.4734
-    },
-    {
-      "id": "edf67cb6f2cf",
-      "title": "Felted Flowers with Jane Campbell",
-      "date": "2026-12-14T13:00:00",
-      "location": "Florence Thomas Art School, 10 S Jefferson Ave, West Jefferson, NC",
-      "description": "Felted Flowers with Jane Campbell is at Florence Thomas Art School in West Jefferson on Monday, Dec 14, 1\u20133 PM.",
-      "source": "High Country Events NC",
-      "url": "https://highcountryeventsnc.com/events/felted-flowers-with-jane-campbell-2026-12-14",
-      "latitude": 36.4204,
-      "longitude": -81.4734
-    },
-    {
-      "id": "b4f22c854182",
-      "title": "Alleghany Jubilee",
-      "date": "2026-12-14T18:00:00",
-      "location": "Alleghany Jubilee, Sparta, NC",
-      "description": "If you love to flatfoot, clog, square dance, or just tap your foot to old-time mountain music, the Alleghany Jubilee is where you want to be! December 12/1 \u2013 Tuesday Potluck Supper (6 pm) 12/5 \u2013 Yates",
-      "source": "Blue Ridge Music NC",
-      "url": "https://www.blueridgemusicnc.com/event/alleghany-jubilee/2026-12-14/",
-      "latitude": 36.5057655,
-      "longitude": -81.1211449
-    },
-    {
-      "id": "d288e7fc8346",
-      "title": "DIY Christmas Ornaments",
-      "date": "2026-12-15T15:30:00",
-      "location": "Elk Knob State Park",
-      "description": "Get crafty this holiday season by making ornaments to hang on your Christmas tree! All materials will be provided. This program is open to all ages and will be held in the Park Office. Space and materials are limited, so registration is required! Register for this program by emailing marissa.cavanaugh@ncparks.gov.",
-      "source": "NC State Parks",
-      "url": "https://events.dncr.nc.gov/event/diy-christmas-ornaments",
-      "latitude": 36.333462,
-      "longitude": -81.696432
-    },
-    {
       "id": "d43cd00a88a9",
       "title": "Ranger Workshop - Black Bears",
       "date": "2026-12-16T14:00:00",
@@ -63,6 +19,17 @@
       "description": "Oh no! The Grinch is up to his old tricks, and we need little Whos to help bring back the Christmas cheer! Join us for Grinch-themed games and playful activities full of silly fun, holiday magic, and plenty of Who-ville merriment! Early Childhood Program: Birth to 5",
       "source": "High Country Events NC",
       "url": "https://highcountryeventsnc.com/events/super-tots-grinchmas-games-2026-12-17",
+      "latitude": 36.4204,
+      "longitude": -81.4734
+    },
+    {
+      "id": "8eca9e8f3105",
+      "title": "Your Move: Chess Hangout",
+      "date": "2026-12-17T17:00:00",
+      "location": "Ashe County Public Library, 148 Library Rd, West Jefferson, NC",
+      "description": "For adults and teens: Whether you're a seasoned player or just learning the game, come join us for a relaxed afternoon of chess at the library. Challenge a friend, meet new opponents, and sharpen your skills in a welcoming environment. Boards, pieces, and snacks provided\u2014 you just bring your love for the game!",
+      "source": "High Country Events NC",
+      "url": "https://highcountryeventsnc.com/events/your-move-chess-hangout-2026-12-17",
       "latitude": 36.4204,
       "longitude": -81.4734
     },
@@ -100,6 +67,17 @@
       "longitude": -81.6752
     },
     {
+      "id": "41409f06c9cb",
+      "title": "Felted Flowers with Jane Campbell",
+      "date": "2026-12-18T10:00:00",
+      "location": "Florence Thomas Art School, Jefferson, NC",
+      "description": "Felted Flowers with Jane Campbell is at Florence Thomas Art School in Jefferson on Friday, Dec 18, 10 AM\u20131 PM.",
+      "source": "High Country Events NC",
+      "url": "https://highcountryeventsnc.com/events/felted-flowers-with-jane-campbell-2026-12-18",
+      "latitude": 36.4204,
+      "longitude": -81.4734
+    },
+    {
       "id": "f33a1fb18fe3",
       "title": "Paint Like Bob Ross: Winter Landscape",
       "date": "2026-12-18T10:00:00",
@@ -109,17 +87,6 @@
       "url": "https://highcountryeventsnc.com/events/paint-like-bob-ross-winter-landscape-2026-12-18",
       "latitude": 36.4204,
       "longitude": -81.4734
-    },
-    {
-      "id": "09320d87a6f3",
-      "title": "Cookies with Santa | Mountain City",
-      "date": "2026-12-18T11:00:00",
-      "location": "Skyline National Bank, 98 S Grayson St, Sparta, NC 28675-9427, United States, Sparta, NC",
-      "description": "Santa is making a special stop at our Mountain City branch! Bring the kids and join us on Friday, December 18, from 11:00 AM to 2:00 PM for cookies, a visit with Santa, and a little holiday cheer. We look forward to celebrating the season with you!",
-      "source": "HappeningNext",
-      "url": "https://happeningnext.com/event/cookies-with-santa-mountain-city-eid3a0efiem9p",
-      "latitude": 36.50529,
-      "longitude": -81.11848
     },
     {
       "id": "462a03be74f7",
@@ -210,6 +177,17 @@
       "longitude": -81.6752
     },
     {
+      "id": "df54a49fafa8",
+      "title": "Friends of the Library Blood Drive",
+      "date": "2026-12-19T10:00:00",
+      "location": "Ashe County Public Library, 148 Library Rd, West Jefferson, NC",
+      "description": "To schedule an appointment to donate blood, please visit: https://www.redcrossblood.org/give.html/find-drive",
+      "source": "High Country Events NC",
+      "url": "https://highcountryeventsnc.com/events/friends-of-the-library-blood-drive-2026-12-19",
+      "latitude": 36.4204,
+      "longitude": -81.4734
+    },
+    {
       "id": "f9c511b29d25",
       "title": "Jam Sessions at the Barber Shop",
       "date": "2026-12-19T11:00:00",
@@ -230,6 +208,28 @@
       "url": "https://events.dncr.nc.gov/event/national-wreaths-across-america-day",
       "latitude": 35.919768,
       "longitude": -81.167624
+    },
+    {
+      "id": "852eb1b52d6d",
+      "title": "King Street Indoor Farmers Market",
+      "date": "2026-12-19T13:00:00",
+      "location": "\u200bWatauga County Agricultural Conference Center, NC",
+      "description": "",
+      "source": "High Country Host",
+      "url": "https://highcountryhost.com/High-Country-Events-Calendar",
+      "latitude": 36.2168,
+      "longitude": -81.6746
+    },
+    {
+      "id": "728acfea19a7",
+      "title": "Appstate Womens Basketball",
+      "date": "2026-12-19T14:00:00",
+      "location": "Holmes Convocation Center, NC",
+      "description": "",
+      "source": "High Country Host",
+      "url": "https://highcountryhost.com/High-Country-Events-Calendar",
+      "latitude": 36.2168,
+      "longitude": -81.6746
     },
     {
       "id": "b775bf129a7a",
@@ -287,6 +287,17 @@
       "longitude": -81.4734
     },
     {
+      "id": "bc8b7eef207a",
+      "title": "The Carolina Comedy Magic Parlor",
+      "date": "2026-12-19T19:00:00",
+      "location": "Mysterium Escape Adventure, 737 W. King Street, Boone, NC, 28607, United States",
+      "description": "Looking for something unforgettable to do in Boone? Experience an intimate 20-seat comedy magic show filled with laughter, masterful sleight of hand, audience interaction and astonishing moments\u2014all j",
+      "source": "Downtown Boone",
+      "url": "https://downtownboonenc.com/eventinfo/the-carolina-comedy-magic-parlor/2026-12-19/",
+      "latitude": 36.2168,
+      "longitude": -81.6746
+    },
+    {
       "id": "c28a84bbdaac",
       "title": "Alleghany Jubilee",
       "date": "2026-12-19T19:00:00",
@@ -298,13 +309,13 @@
       "longitude": -81.1211449
     },
     {
-      "id": "bc8b7eef207a",
-      "title": "The Carolina Comedy Magic Parlor",
-      "date": "2026-12-19T19:00:00",
-      "location": "Mysterium Escape Adventure, 737 W. King Street, Boone, NC, 28607, United States",
-      "description": "Looking for something unforgettable to do in Boone? Experience an intimate 20-seat comedy magic show filled with laughter, masterful sleight of hand, audience interaction and astonishing moments\u2014all j",
-      "source": "Downtown Boone",
-      "url": "https://downtownboonenc.com/eventinfo/the-carolina-comedy-magic-parlor/2026-12-19/",
+      "id": "3d6de24cbd90",
+      "title": "Christmas In The Courthouse",
+      "date": "2026-12-19T20:00:00",
+      "location": "Museum of Ashe County History, NC",
+      "description": "",
+      "source": "High Country Host",
+      "url": "https://highcountryhost.com/High-Country-Events-Calendar",
       "latitude": 36.2168,
       "longitude": -81.6746
     },
@@ -353,6 +364,17 @@
       "longitude": -81.293032
     },
     {
+      "id": "09450d85f062",
+      "title": "Santa At Mast General Store",
+      "date": "2026-12-20T15:00:00",
+      "location": "Mast General Store, NC",
+      "description": "",
+      "source": "High Country Host",
+      "url": "https://highcountryhost.com/High-Country-Events-Calendar",
+      "latitude": 36.2168,
+      "longitude": -81.6746
+    },
+    {
       "id": "1f1375cab677",
       "title": "Wayne Henderson & Presley Barker",
       "date": "2026-12-20T15:00:00",
@@ -397,6 +419,17 @@
       "longitude": -81.4734
     },
     {
+      "id": "86dad98ff781",
+      "title": "A Christmas Carol by Candlelight",
+      "date": "2026-12-20T19:00:00.871000",
+      "location": "Appalachian Theatre, 559 W King St, Boone, NC",
+      "description": "ADDITIONAL PERFORMANCE ADDED!Mast Store Community Room performance",
+      "source": "Appalachian Theatre",
+      "url": "https://www.apptheatre.org/events-and-tickets/candlelight-christmas-carol-m5r7a-dh83c",
+      "latitude": 36.2157,
+      "longitude": -81.6752
+    },
+    {
       "id": "1be42e74c3ab",
       "title": "Bird BINGO!",
       "date": "2026-12-21T10:00:00",
@@ -428,6 +461,28 @@
       "url": "https://www.blueridgemusicnc.com/event/alleghany-jubilee/2026-12-21/",
       "latitude": 36.5057655,
       "longitude": -81.1211449
+    },
+    {
+      "id": "8cb51899b40f",
+      "title": "Boba on Us ~ Alleghany Teen Connect event",
+      "date": "2026-12-22T12:00:00",
+      "location": "That\u2019s My Boba, 18B S Main St, Lower Level, Sparta, NC, US 28675, Sparta, NC",
+      "description": "\ud83c\udf89 YOU MADE IT THROUGH THE SEMESTER! NOW LET'S CELEBRATE! \ud83e\uddcb Need a place to unwind, hang out, and have some fun? Come join Alleghany Teen Connect for an afternoon of Boba, pizza, games, and holiday crafts! \ud83c\udf84 Here's the deal: \ud83e\uddcb Your FIRST boba drink is ON US! \ud83c\udf55 Pizza is on the menu! \ud83c\udfae Games, holiday",
+      "source": "HappeningNext",
+      "url": "https://happeningnext.com/event/boba-on-us-~-alleghany-teen-connect-event-eid3a0egggj4f",
+      "latitude": 36.50513,
+      "longitude": -81.12072
+    },
+    {
+      "id": "b7cb2cbfe60a",
+      "title": "High Country Food Hub @ Ashe County Library",
+      "date": "2026-12-22T16:00:00",
+      "location": "Ashe County Library, 148 Library Road, West Jefferson, NC",
+      "description": "We are excited to partner with High Country Food Hub and Blue Ridge Women in Agriculture to serve as a satellite location for the Food Hub. For more information and to place orders, visit linktr.ee/highcountryfoodhub. The market is open each week from Thursday noon through Monday 11:59pm.",
+      "source": "High Country Events NC",
+      "url": "https://highcountryeventsnc.com/events/high-country-food-hub-ashe-county-library-2026-12-22",
+      "latitude": 36.4204,
+      "longitude": -81.4734
     },
     {
       "id": "d4aebd6f3abb",
@@ -489,11 +544,22 @@
       "title": "A Christmas Carol by Candlelight",
       "date": "2026-12-23T19:00:00.871000",
       "location": "Appalachian Theatre, 559 W King St, Boone, NC",
-      "description": "A High Country Holiday TraditionMast Store Community Room performance",
+      "description": "Performance Sold Out!Mast Store Community Room performance",
       "source": "Appalachian Theatre",
       "url": "https://www.apptheatre.org/events-and-tickets/candlelight-christmas-carol-m5r7a-z3c7a-l3nh5",
       "latitude": 36.2157,
       "longitude": -81.6752
+    },
+    {
+      "id": "0631d5ba9f69",
+      "title": "Christmas Eve at Orion Chapel",
+      "date": "2026-12-24T16:00:00",
+      "location": "Orion School House & Chapel, 350 Orion Lane, Jefferson, NC",
+      "description": "Christmas Eve at Orion Chapel is at Orion School House & Chapel in Jefferson on Thursday, Dec 24, 4\u20136 PM.",
+      "source": "High Country Events NC",
+      "url": "https://highcountryeventsnc.com/events/christmas-eve-at-orion-chapel-2026-12-24",
+      "latitude": 36.4204,
+      "longitude": -81.4734
     },
     {
       "id": "70f00c71d294",
@@ -525,8 +591,8 @@
       "description": "Step away from the busyness of the Christmas season and join us at Midway Baptist Church for a beautiful Christmas Eve Candlelight Service. Experience a peaceful evening of worship, Scripture, Christmas carols and the warmth of candlelight as we celebrate the birth of Jesus Christ, the Light of the World. Make this meaningful evening part of your family's Christmas tradition. Everyone is welcome! There is a place for you here.",
       "source": "High Country Events NC",
       "url": "https://highcountryeventsnc.com/events/christmas-eve-candlelight-service-2026-12-24",
-      "latitude": 36.4034,
-      "longitude": -81.4929
+      "latitude": 36.4204,
+      "longitude": -81.4734
     },
     {
       "id": "1da918f5e41a",
@@ -584,6 +650,17 @@
       "longitude": -81.4929
     },
     {
+      "id": "b2249a30f072",
+      "title": "Bluegrass Jam Sessions Series",
+      "date": "2026-12-26T16:00:00",
+      "location": "Watson General Store, 1907 Park Vista Rd, West Jefferson, NC",
+      "description": "Ongoing - Thu Nov 19, 2026 04:00 pm - 06:00 pm Watson General Store 1907 Park Vista Rd, West Jeffer...",
+      "source": "High Country Events NC",
+      "url": "https://highcountryeventsnc.com/events/bluegrass-jam-sessions-series-2026-12-26",
+      "latitude": 36.4034,
+      "longitude": -81.4929
+    },
+    {
       "id": "35c2ffb0bd26",
       "title": "Alleghany Jubilee",
       "date": "2026-12-26T19:00:00",
@@ -626,6 +703,28 @@
       "url": "https://www.apptheatre.org/events-and-tickets/met-live-samson-delila",
       "latitude": 36.2157,
       "longitude": -81.6752
+    },
+    {
+      "id": "97a232edceaf",
+      "title": "Edward Main",
+      "date": "2026-12-27T14:00:00",
+      "location": "Old Barn Winery, 2152 Beaver Creek School Rd, West Jefferson, NC",
+      "description": "Join us for live music presented by local musician, Edward Main. Based out in Tennessee, Main travels to local venues from all over the high country ranging from dive bars and restaurants to vineyards and wineries. Main is well known for reimagining classic hits from artists such as America and The",
+      "source": "High Country Events NC",
+      "url": "https://highcountryeventsnc.com/events/edward-main-2026-12-27",
+      "latitude": 36.4034,
+      "longitude": -81.4929
+    },
+    {
+      "id": "056f776c8aef",
+      "title": "Park Vista Bourbon Tastings",
+      "date": "2026-12-27T15:30:00",
+      "location": "Park Vista Motor Lodge & Diner, 1907 Park Vista Rd, West Jefferson, NC",
+      "description": "Monthly event! The last Sunday of the month. Every month, there will be a new theme of multiple pours (around $50/person), and the owner/ host will enjoy sharing good bourbon and education, announced each month on Facebook (https://www.facebook.com/ParkVistaDiner) (and email list if added).",
+      "source": "High Country Events NC",
+      "url": "https://highcountryeventsnc.com/events/park-vista-bourbon-tastings-2026-12-28",
+      "latitude": 36.4034,
+      "longitude": -81.4929
     },
     {
       "id": "2b2a42f050db",
@@ -881,6 +980,17 @@
       "longitude": -81.799301
     },
     {
+      "id": "536ff372feae",
+      "title": "Super Tots: Messy Process Art - Ice, Ice, Art!",
+      "date": "2027-01-07T10:30:00",
+      "location": "Ashe County Public Library, 148 Library Dr, West Jefferson, NC 28694, USA",
+      "description": "Join us for an open-ended art activity that inspires curiosity and encourages sensory exploration by focusing on the process (not the finished product). Be sure to dress for mess! Early Childhood Program: Birth to 5",
+      "source": "High Country Events NC",
+      "url": "https://highcountryeventsnc.com/events/super-tots-messy-process-art-ice-ice-art-2027-01-07",
+      "latitude": 36.4204,
+      "longitude": -81.4734
+    },
+    {
       "id": "da60c5642141",
       "title": "Macroinvertebrates & Hurricane Helene",
       "date": "2027-01-07T18:00:00",
@@ -1002,6 +1112,17 @@
       "longitude": -81.4734
     },
     {
+      "id": "33d892b8798d",
+      "title": "Super Tots: Music & Movement",
+      "date": "2027-01-14T10:30:00",
+      "location": "Ashe County Public Library, 148 Library Dr, West Jefferson, NC 28694, USA",
+      "description": "Shake those wiggles out and have some fun! Dance, sing & play instruments with your friends at the library! Early Childhood Program: Birth to 5",
+      "source": "High Country Events NC",
+      "url": "https://highcountryeventsnc.com/events/super-tots-music-movement-2027-01-14",
+      "latitude": 36.4204,
+      "longitude": -81.4734
+    },
+    {
       "id": "4553ce5d0be0",
       "title": "Weekly Jam Sessions at the Jones House",
       "date": "2027-01-14T19:00:00",
@@ -1077,6 +1198,17 @@
       "url": "https://www.blueridgemusicnc.com/event/alleghany-jubilee/2027-01-18/",
       "latitude": 36.5057655,
       "longitude": -81.1211449
+    },
+    {
+      "id": "0f23b0d2ca3f",
+      "title": "Super Tots: Little Luau",
+      "date": "2027-01-21T10:30:00",
+      "location": "Ashe County Public Library, 148 Library Dr, West Jefferson, NC 28694, USA",
+      "description": "Escape the winter chill and join us for a tropical luau filled with island-inspired fun! Little ones can enjoy hands-on activities as we bring a little sunshine to the library. Children's Program: Birth to 5",
+      "source": "High Country Events NC",
+      "url": "https://highcountryeventsnc.com/events/super-tots-little-luau-2027-01-21",
+      "latitude": 36.4204,
+      "longitude": -81.4734
     },
     {
       "id": "398245e3d24c",
@@ -1189,15 +1321,70 @@
       "longitude": -81.1211449
     },
     {
-      "id": "0ad0b7cc1e24",
-      "title": "Old-Time Jam at the Jones House",
+      "id": "66517d064e30",
+      "title": "Super Tots: Sensory Explorers",
+      "date": "2027-01-28T10:30:00",
+      "location": "Ashe County Public Library, 148 Library Dr, West Jefferson, NC 28694, USA",
+      "description": "Get ready to explore, discover, and play! This program invites little ones to enjoy a variety of hands-on activities and interactive stations that encourage creativity, curiosity, and learning through play. Children of all abilities are welcome! Children's Program: Birth to 5",
+      "source": "High Country Events NC",
+      "url": "https://highcountryeventsnc.com/events/super-tots-sensory-explorers-2027-01-28",
+      "latitude": 36.4204,
+      "longitude": -81.4734
+    },
+    {
+      "id": "89af8d989329",
+      "title": "Grow in the Dark",
+      "date": "2027-01-28T14:30:00",
+      "location": "Elk Knob State Park",
+      "description": "Join Ranger Rachael at the Park Office as we learn the basics about what plants do during the dark winter months here at the park. Please bring your own glass jar with a lid or top as we explore how t",
+      "source": "NC State Parks",
+      "url": "https://events.dncr.nc.gov/event/grow-in-the-dark",
+      "latitude": 36.333462,
+      "longitude": -81.696432
+    },
+    {
+      "id": "3058fe0268c6",
+      "title": "Marshmallow Master Builders",
+      "date": "2027-01-28T16:00:00",
+      "location": "Ashe County Public Library, 148 Library Dr, West Jefferson, NC 28694, USA",
+      "description": "Put your creativity and engineering skills to the test at Marshmallow Master Builders! Use marshmallows, pretzels, and pasta to design, build, and experiment with fun STEM challenges. Will your creations stand tall? Come find out! Children's Program: 5-12",
+      "source": "High Country Events NC",
+      "url": "https://highcountryeventsnc.com/events/marshmallow-master-builders-2027-01-28",
+      "latitude": 36.4204,
+      "longitude": -81.4734
+    },
+    {
+      "id": "9347bfa29515",
+      "title": "Old-Time Jam at the Reeves",
+      "date": "2027-01-28T17:30:00",
+      "location": "Reeves Theater, Elkin, NC",
+      "description": "Come watch or play in the Reeves FREE monthly Old-Time Jam hosted by local musician and luthier Joe Thrift. Help learn and preserve traditional music of the region. All ages welcome. This event is spo",
+      "source": "Blue Ridge Music NC",
+      "url": "https://www.blueridgemusicnc.com/event/old-time-jam-at-the-reeves-2/2027-01-28/",
+      "latitude": 36.2436176,
+      "longitude": -80.8520065
+    },
+    {
+      "id": "57678d84dd1d",
+      "title": "Weekly Jam Sessions at the Jones House",
       "date": "2027-01-28T19:00:00",
-      "location": "NC",
+      "location": "Jones House Cultural Center, Boone, NC",
       "description": "Every Thursday evening from 7-10 PM, join local and visiting musicians at the Jones House for an old-time jam session. Bring your banjo, fiddle, guitar, mandolin \u2013 or whatever old-time acoustic instru",
-      "source": "Downtown Boone",
-      "url": "https://downtownboonenc.com/eventinfo/old-time-jam-at-the-jones-house/2027-01-28/",
-      "latitude": 36.2168,
-      "longitude": -81.6746
+      "source": "Blue Ridge Music NC",
+      "url": "https://www.blueridgemusicnc.com/event/weekly-jam-sessions-at-the-jones-house/2027-01-28/",
+      "latitude": 36.2186447,
+      "longitude": -81.6830501
+    },
+    {
+      "id": "4b924b6f1a0b",
+      "title": "Phipps General Store Jam",
+      "date": "2027-01-29T19:00:00",
+      "location": "Phipps General Store, Lansing, NC",
+      "description": "On Fridays, the doors open to Phipps General Store for a jam session that can be one of the most lively in the region. Spectators sit and chat on benches by the old counter or in chairs surrounding th",
+      "source": "Blue Ridge Music NC",
+      "url": "https://www.blueridgemusicnc.com/event/phipps-general-store-jam/2027-01-29/",
+      "latitude": 36.504961,
+      "longitude": -81.448992
     },
     {
       "id": "509fa8d58f6c",
@@ -1523,7 +1710,7 @@
       "title": "Old Gods of Appalachia",
       "date": "2027-03-23T19:00:00.562000",
       "location": "Appalachian Theatre, 559 W King St, Boone, NC",
-      "description": "The hit eldritch horror fiction podcast is back!",
+      "description": "The hit eldritch horror fiction podcast is back with the Voices in the Dark Tour.",
       "source": "Appalachian Theatre",
       "url": "https://www.apptheatre.org/events-and-tickets/ogoa27",
       "latitude": 36.2157,
@@ -1761,8 +1948,8 @@
       "longitude": -81.6746
     }
   ],
-  "last_updated": "2026-12-14T02:20:06.790196",
-  "total_events": 160,
+  "last_updated": "2026-12-16T04:57:26.285660",
+  "total_events": 177,
   "sources": [
     "Manual Events",
     "High Country Host",
