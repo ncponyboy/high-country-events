@@ -38,7 +38,7 @@ PINEY_CREEK_RADIUS_MILES = 35
 PINEY_CREEK_DAYS = 60
 PINEY_CREEK_FILL_DAYS = 14          # top up quiet days with an "anytime" idea this far out
 PINEY_CREEK_MIN_EVENTS_PER_DAY = 2
-PINEY_CREEK_EXCLUDED_SOURCES = {"High Country Press"}   # news headlines, not events
+PINEY_CREEK_EXCLUDED_SOURCES = {"App State"}   # campus events: app only, not the Retreat tablets
 RECURRING_PROGRAM_SOURCES = {"NPS Blue Ridge Pkwy", "NC State Parks"}
 
 # Region the main feed covers (centered on Boone)
