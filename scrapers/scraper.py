@@ -4,7 +4,6 @@ Scrapes multiple local event sites and writes high_country_events.json
 to the repo root for GitHub Pages / mobile app consumption.
 
 Required environment variables (GitHub Secrets):
-  GEEKFLARE_API_KEY  — headless Chrome scraping API
   NPS_API_KEY        — NPS developer API key (free at nps.gov/subjects/developer)
 """
 
@@ -25,8 +24,6 @@ from bs4 import BeautifulSoup
 # ─────────────────────────────────────────────
 # Config
 # ─────────────────────────────────────────────
-GEEKFLARE_API_URL = "https://api.geekflare.com/webscraping"
-GEEKFLARE_API_KEY = os.environ.get("GEEKFLARE_API_KEY", "")
 NPS_API_KEY = os.environ.get("NPS_API_KEY", "")
 
 OUTPUT_FILE = os.path.join(os.path.dirname(__file__), "..", "high_country_events.json")
@@ -138,8 +135,7 @@ TITLE_STOPWORDS = {
 # or vague places. When two listings are the same event, the organizer's own
 # listing keeps the time, place and link; these lose the tie.
 AGGREGATOR_SOURCES = {
-    "High Country Host", "High Country Press", "AmericanTowns Alleghany",
-    "AmericanTowns Ashe", "Eventbrite", "High Country Events NC", "HappeningNext",
+    "High Country Host", "High Country Events NC", "HappeningNext",
 }
 
 DUPLICATE_MAX_MINUTES_APART = 60
@@ -250,62 +246,6 @@ def extract_title_from_html(html: str, match_pos: int, default_title: str) -> st
             if len(potential_title.split()) >= 2 and not potential_title.isdigit():
                 return potential_title.title()
     return default_title
-
-
-# ─────────────────────────────────────────────
-# Geekflare Web Scraping API helper
-# ─────────────────────────────────────────────
-async def fetch_with_geekflare(url: str, session: aiohttp.ClientSession) -> Optional[str]:
-    if not GEEKFLARE_API_KEY:
-        log_warn("GEEKFLARE_API_KEY not set — skipping JS-rendered scrape")
-        return None
-    payload = {"url": url, "format": "html"}
-    headers = {"x-api-key": GEEKFLARE_API_KEY, "Content-Type": "application/json"}
-    try:
-        async with session.post(
-            GEEKFLARE_API_URL, json=payload, headers=headers,
-            timeout=aiohttp.ClientTimeout(total=45)
-        ) as response:
-            if response.status == 401:
-                log_error("Geekflare: invalid API key (401)")
-                return None
-            if response.status == 402:
-                log_error("Geekflare: out of credits (402)")
-                return None
-            if response.status not in (200, 201):
-                log_error(f"Geekflare returned {response.status} for {url}")
-                return None
-            raw = await response.text()
-            html = ""
-            try:
-                data = json.loads(raw)
-                if isinstance(data, dict):
-                    html = (
-                        data.get("data", {}).get("content", "")
-                        or data.get("data", {}).get("html", "")
-                        or data.get("result", {}).get("content", "")
-                        or data.get("result", {}).get("html", "")
-                        or data.get("content", "")
-                        or data.get("html", "")
-                        or ""
-                    )
-                    if not html:
-                        log_error(f"Geekflare JSON but no html field. Keys: {list(data.keys())}")
-                        return None
-                else:
-                    log_error(f"Geekflare JSON but not a dict: {raw[:200]}")
-                    return None
-            except Exception:
-                if raw.strip().startswith("<") or "<html" in raw.lower():
-                    html = raw
-                else:
-                    log_error(f"Geekflare response not JSON or HTML: {raw[:300]}")
-                    return None
-            log_info(f"Geekflare fetched {len(html)} chars from {url}")
-            return html
-    except Exception as e:
-        log_error(f"Geekflare fetch error for {url}: {e}")
-        return None
 
 
 # ─────────────────────────────────────────────
@@ -464,104 +404,6 @@ async def scrape_high_country_host(session: aiohttp.ClientSession) -> List[Dict]
         log_info(f"  ✓ Found {len(events)} events")
     except Exception as e:
         log_error(f"  ✗ High Country Host error: {e}")
-    return events
-
-
-async def scrape_alleghany_chamber(session: aiohttp.ClientSession) -> List[Dict]:
-    log_info("Scraping Alleghany Chamber (via Geekflare)...")
-    events = []
-    url = "https://www.alleghanycountychamber.com/events/communityeventscalendar"
-    html = await fetch_with_geekflare(url, session)
-    if not html:
-        return events
-    try:
-        soup = BeautifulSoup(html, "html.parser")
-        event_items = (
-            soup.find_all("div", class_=lambda c: c and "event" in c.lower())
-            or soup.find_all("li", class_=lambda c: c and "event" in c.lower())
-            or soup.find_all("article", class_=lambda c: c and "event" in c.lower())
-        )
-        if event_items:
-            for item in event_items:
-                try:
-                    title_el = (
-                        item.find("h2") or item.find("h3") or item.find("h4")
-                        or item.find(class_=lambda c: c and "title" in c.lower())
-                    )
-                    if not title_el:
-                        continue
-                    title = title_el.get_text(strip=True)
-                    if not title:
-                        continue
-                    date_el = item.find("time") or item.find(class_=lambda c: c and "date" in c.lower())
-                    date_str = ""
-                    if date_el:
-                        date_str = date_el.get("datetime", "") or date_el.get_text(strip=True)
-                    event_date = None
-                    for fmt in ["%Y-%m-%dT%H:%M:%S", "%Y-%m-%d", "%B %d, %Y", "%b %d, %Y"]:
-                        try:
-                            event_date = datetime.strptime(date_str.strip(), fmt)
-                            break
-                        except ValueError:
-                            continue
-                    if not event_date:
-                        dm = re.search(
-                            r'(January|February|March|April|May|June|July|August|September|October|November|December)\s+(\d{1,2})',
-                            item.get_text(), re.IGNORECASE
-                        )
-                        if dm:
-                            event_date = parse_date_time(dm.group(1), dm.group(2))
-                    if not event_date or event_date < datetime.now() - timedelta(hours=2):
-                        continue
-                    link_el = item.find("a", href=True)
-                    link = link_el["href"] if link_el else url
-                    if link and not link.startswith("http"):
-                        link = f"https://www.alleghanycountychamber.com{link}"
-                    loc_el = item.find(class_=lambda c: c and "location" in c.lower())
-                    location = loc_el.get_text(strip=True) if loc_el else "Sparta, NC"
-                    desc_el = item.find("p")
-                    description = desc_el.get_text(strip=True) if desc_el else ""
-                    events.append({
-                        "id": create_event_id(title, event_date.isoformat(), "Alleghany Chamber"),
-                        "title": title,
-                        "date": event_date.isoformat(),
-                        "location": location or "Sparta, NC",
-                        "description": description,
-                        "source": "Alleghany Chamber",
-                        "url": link,
-                        "latitude": 36.4905,
-                        "longitude": -81.1701
-                    })
-                except Exception as e:
-                    log_error(f"  ✗ Alleghany Chamber item parse error: {e}")
-                    continue
-        else:
-            seen = set()
-            for month, day in re.findall(
-                r'(January|February|March|April|May|June|July|August|September|October|November|December)\s+(\d{1,2})',
-                html, re.IGNORECASE
-            )[:15]:
-                key = f"{month}{day}"
-                if key in seen:
-                    continue
-                seen.add(key)
-                event_date = parse_date_time(month, day)
-                if event_date and event_date >= datetime.now() - timedelta(hours=2):
-                    title = extract_title_from_html(html, html.find(f"{month} {day}"), "Community Event")
-                    events.append({
-                        "id": create_event_id(title, event_date.isoformat(), "Alleghany Chamber"),
-                        "title": title,
-                        "date": event_date.isoformat(),
-                        "location": "Sparta, NC",
-                        "description": "",
-                        "source": "Alleghany Chamber",
-                        "url": url,
-                        "latitude": 36.4905,
-                        "longitude": -81.1701
-                    })
-        log_info(f"  ✓ Found {len(events)} events")
-    except Exception as e:
-        log_error(f"  ✗ Alleghany Chamber parse error: {e}")
     return events
 
 
@@ -792,156 +634,6 @@ async def scrape_happeningnext(session: aiohttp.ClientSession) -> List[Dict]:
                 events.append(ev)
         await asyncio.sleep(1)
     log_info(f"  ✓ Found {len(events)} events")
-    return events
-
-
-def _parse_americantowns_html(soup, source_url, source_name, lat, lon, default_location) -> List[Dict]:
-    events = []
-    event_items = (
-        soup.find_all("div", class_=lambda c: c and "event-item" in c.lower())
-        or soup.find_all("div", class_=lambda c: c and "event-card" in c.lower())
-        or soup.find_all("article", class_=lambda c: c and "event" in c.lower())
-        or soup.find_all("li", class_=lambda c: c and "event" in c.lower())
-        or soup.find_all("div", class_=lambda c: c and "event" in c.lower())
-    )
-    for item in event_items:
-        try:
-            title_el = (
-                item.find("h2") or item.find("h3") or item.find("h4")
-                or item.find(class_=lambda c: c and "title" in c.lower())
-                or item.find(class_=lambda c: c and "name" in c.lower())
-            )
-            if not title_el:
-                continue
-            title = title_el.get_text(strip=True)
-            if not title:
-                continue
-            date_el = (
-                item.find("time")
-                or item.find(class_=lambda c: c and "date" in c.lower())
-                or item.find(class_=lambda c: c and "when" in c.lower())
-            )
-            date_str = ""
-            if date_el:
-                date_str = date_el.get("datetime", "") or date_el.get_text(strip=True)
-            event_date = None
-            for fmt in ["%Y-%m-%dT%H:%M:%S", "%Y-%m-%d", "%B %d, %Y", "%b %d, %Y"]:
-                try:
-                    event_date = datetime.strptime(date_str.strip(), fmt)
-                    break
-                except ValueError:
-                    continue
-            if not event_date:
-                dm = re.search(
-                    r'(January|February|March|April|May|June|July|August|September|October|November|December)\s+(\d{1,2})',
-                    item.get_text(), re.IGNORECASE
-                )
-                if dm:
-                    event_date = parse_date_time(dm.group(1), dm.group(2))
-            if not event_date or event_date < datetime.now() - timedelta(hours=2):
-                continue
-            link_el = item.find("a", href=True)
-            link = link_el["href"] if link_el else source_url
-            if link and link.startswith("/"):
-                link = f"https://www.americantowns.com{link}"
-            loc_el = item.find(class_=lambda c: c and ("location" in c.lower() or "venue" in c.lower()))
-            location = loc_el.get_text(strip=True) if loc_el else default_location
-            desc_el = item.find("p")
-            description = desc_el.get_text(strip=True) if desc_el else ""
-            events.append({
-                "id": create_event_id(title, event_date.isoformat(), source_name),
-                "title": title,
-                "date": event_date.isoformat(),
-                "location": location or default_location,
-                "description": description,
-                "source": source_name,
-                "url": link,
-                "latitude": lat,
-                "longitude": lon
-            })
-        except Exception as e:
-            log_error(f"  ✗ AmericanTowns item parse error: {e}")
-            continue
-    return events
-
-
-async def scrape_americantowns_alleghany(session: aiohttp.ClientSession) -> List[Dict]:
-    log_info("Scraping AmericanTowns Alleghany (via Geekflare)...")
-    events = []
-    url = "https://www.americantowns.com/alleghany-county-nc/events/"
-    html = await fetch_with_geekflare(url, session)
-    if not html:
-        return events
-    try:
-        soup = BeautifulSoup(html, "html.parser")
-        events = _parse_americantowns_html(soup, url, "AmericanTowns Alleghany", 36.4905, -81.1701, "Alleghany County, NC")
-        if not events:
-            seen = set()
-            for month, day in re.findall(
-                r'(January|February|March|April|May|June|July|August|September|October|November|December)\s+(\d{1,2})',
-                html, re.IGNORECASE
-            )[:15]:
-                key = f"{month}{day}"
-                if key in seen:
-                    continue
-                seen.add(key)
-                event_date = parse_date_time(month, day)
-                if event_date and event_date >= datetime.now() - timedelta(hours=2):
-                    title = extract_title_from_html(html, html.find(f"{month} {day}"), "Local Event")
-                    events.append({
-                        "id": create_event_id(title, event_date.isoformat(), "AmericanTowns Alleghany"),
-                        "title": title,
-                        "date": event_date.isoformat(),
-                        "location": "Alleghany County, NC",
-                        "description": "",
-                        "source": "AmericanTowns Alleghany",
-                        "url": url,
-                        "latitude": 36.4905,
-                        "longitude": -81.1701
-                    })
-        log_info(f"  ✓ Found {len(events)} events")
-    except Exception as e:
-        log_error(f"  ✗ AmericanTowns Alleghany parse error: {e}")
-    return events
-
-
-async def scrape_americantowns_ashe(session: aiohttp.ClientSession) -> List[Dict]:
-    log_info("Scraping AmericanTowns Ashe (via Geekflare)...")
-    events = []
-    url = "https://www.americantowns.com/ashe-county-nc/events/"
-    html = await fetch_with_geekflare(url, session)
-    if not html:
-        return events
-    try:
-        soup = BeautifulSoup(html, "html.parser")
-        events = _parse_americantowns_html(soup, url, "AmericanTowns Ashe", 36.4332, -81.4990, "Ashe County, NC")
-        if not events:
-            seen = set()
-            for month, day in re.findall(
-                r'(January|February|March|April|May|June|July|August|September|October|November|December)\s+(\d{1,2})',
-                html, re.IGNORECASE
-            )[:15]:
-                key = f"{month}{day}"
-                if key in seen:
-                    continue
-                seen.add(key)
-                event_date = parse_date_time(month, day)
-                if event_date and event_date >= datetime.now() - timedelta(hours=2):
-                    title = extract_title_from_html(html, html.find(f"{month} {day}"), "Local Event")
-                    events.append({
-                        "id": create_event_id(title, event_date.isoformat(), "AmericanTowns Ashe"),
-                        "title": title,
-                        "date": event_date.isoformat(),
-                        "location": "Ashe County, NC",
-                        "description": "",
-                        "source": "AmericanTowns Ashe",
-                        "url": url,
-                        "latitude": 36.4332,
-                        "longitude": -81.4990
-                    })
-        log_info(f"  ✓ Found {len(events)} events")
-    except Exception as e:
-        log_error(f"  ✗ AmericanTowns Ashe parse error: {e}")
     return events
 
 
@@ -1206,68 +898,6 @@ async def scrape_blue_ridge_music(session: aiohttp.ClientSession) -> List[Dict]:
     return await _scrape_blue_ridge_music_html(session)
 
 
-async def scrape_beech_mountain(session: aiohttp.ClientSession) -> List[Dict]:
-    """Beech Mountain via The Events Calendar REST API. Its venues carry no geo
-    coordinates, so every event gets Beech Mountain's own coordinates (~14 mi from
-    REGION_CENTER, well inside the radius). Can't use fetch_tribe_events, which drops
-    any event lacking venue geo."""
-    log_info("Scraping Beech Mountain...")
-    events = []
-    source_name = "Beech Mountain"
-    BEECH_LAT, BEECH_LON = 36.2520, -81.9185
-    base_url = "https://www.beechmtn.com"
-    start = datetime.now(EASTERN).strftime('%Y-%m-%d')
-    end = (datetime.now(EASTERN) + timedelta(days=180)).strftime('%Y-%m-%d')
-    page = 1
-    seen = set()
-    try:
-        while page <= 20:
-            api_url = (f"{base_url}/wp-json/tribe/events/v1/events"
-                       f"?per_page=50&page={page}&start_date={start}&end_date={end}")
-            async with session.get(api_url, headers={"User-Agent": "Mozilla/5.0"},
-                                   timeout=aiohttp.ClientTimeout(total=30)) as resp:
-                if resp.status != 200:
-                    log_warn(f"  ⚠ Beech Mountain events API returned HTTP {resp.status}")
-                    break
-                data = await resp.json(content_type=None)
-            for item in data.get("events", []):
-                title = clean_text(html_lib.unescape(item.get("title", "")))
-                if not title or is_junk_title(title):
-                    continue
-                try:
-                    event_date = datetime.strptime(item["start_date"], '%Y-%m-%d %H:%M:%S')
-                except (KeyError, ValueError):
-                    continue
-                if event_date < datetime.now() - timedelta(hours=2):
-                    continue
-                key = f"{title.lower()}_{event_date.date()}"
-                if key in seen:
-                    continue
-                seen.add(key)
-                venue = item.get("venue") or {}
-                venue_name = clean_text(html_lib.unescape(venue.get("venue", "")))
-                location = ", ".join(x for x in (venue_name, "Beech Mountain", "NC") if x)
-                description = clean_text(html_lib.unescape(item.get("excerpt") or item.get("description") or ""))
-                events.append({
-                    "id": create_event_id(title, event_date.isoformat(), source_name),
-                    "title": title,
-                    "date": event_date.isoformat(),
-                    "location": location[:100],
-                    "description": description[:200],
-                    "source": source_name,
-                    "url": item.get("url") or base_url,
-                    "latitude": BEECH_LAT,
-                    "longitude": BEECH_LON
-                })
-            if page >= data.get("total_pages", 1):
-                break
-            page += 1
-        log_info(f"  ✓ Found {len(events)} events via events API")
-    except Exception as e:
-        log_error(f"  ✗ Beech Mountain error: {e}")
-    return events
-
-
 async def _scrape_blue_ridge_music_html(session: aiohttp.ClientSession) -> List[Dict]:
     log_info("  Falling back to Blue Ridge Music NC web pages...")
     events = []
@@ -1335,76 +965,6 @@ async def _scrape_blue_ridge_music_html(session: aiohttp.ClientSession) -> List[
         log_info(f"  ✓ Found {len(events)} events")
     except Exception as e:
         log_error(f"  ✗ Blue Ridge Music error: {e}")
-    return events
-
-
-async def scrape_explore_boone(session: aiohttp.ClientSession) -> List[Dict]:
-    log_info("Scraping High Country Press...")
-    events = []
-    try:
-        seen = set()
-        sources = ["https://www.hcpress.com/events", "https://www.hcpress.com/"]
-        date_re = re.compile(
-            r'(January|February|March|April|May|June|July|August|September|October|November|December)\s+'
-            r'(\d{1,2}),?\s*(\d{4})?', re.IGNORECASE
-        )
-        when_re = re.compile(
-            r'When:\s*(January|February|March|April|May|June|July|August|September|October|November|December)\s+'
-            r'(\d{1,2}),?\s*(\d{4})?', re.IGNORECASE
-        )
-        skip_titles = {
-            'events', 'front page', 'sports', 'crime', 'letters', 'business',
-            'obits', 'weather', 'politics', 'app state', 'about', 'read more',
-            'obituaries', 'skip to content', 'high country press'
-        }
-        for url in sources:
-            html = await fetch_url(url, session)
-            if not html or len(html) < 1000:
-                continue
-            soup = BeautifulSoup(html, 'html.parser')
-            for article in soup.find_all(['article', 'div'], class_=lambda c: c and ('post' in c or 'entry' in c or 'article' in c)):
-                heading = article.find(['h2', 'h3', 'h4'])
-                if not heading:
-                    continue
-                link = heading.find('a')
-                if not link:
-                    continue
-                title_text = clean_text(link.get_text())
-                if not title_text or len(title_text) < 5 or title_text.lower() in skip_titles:
-                    continue
-                event_url = link.get('href', url)
-                article_text = article.get_text()
-                dm = when_re.search(article_text) or date_re.search(article_text)
-                if not dm:
-                    continue
-                month = dm.group(1).title()
-                day = dm.group(2)
-                year = int(dm.group(3)) if dm.group(3) else datetime.now().year
-                event_date = parse_date_time(month, day, year=year, time_str="10am")
-                if not event_date or event_date < datetime.now() - timedelta(hours=2):
-                    continue
-                key = f"{title_text.lower()}_{event_date.date()}"
-                if key in seen:
-                    continue
-                seen.add(key)
-                events.append({
-                    "id": create_event_id(title_text, event_date.isoformat(), "High Country Press"),
-                    "title": title_text,
-                    "date": event_date.isoformat(),
-                    "location": "Boone, NC",
-                    "description": "",
-                    "source": "High Country Press",
-                    "url": event_url,
-                    "latitude": 36.2168,
-                    "longitude": -81.6746
-                })
-            if events:
-                log_info(f"  ✓ Found {len(events)} events from {url}")
-                break
-        if not events:
-            log_warn("  ⚠ High Country Press: no events found")
-    except Exception as e:
-        log_error(f"  ✗ High Country Press error: {e}")
     return events
 
 
@@ -1859,85 +1419,6 @@ async def scrape_nps_blueridge(session: aiohttp.ClientSession) -> List[Dict]:
     return events
 
 
-async def scrape_eventbrite(session: aiohttp.ClientSession) -> List[Dict]:
-    log_info("Scraping Eventbrite events near Boone, NC...")
-    events = []
-    source_name = "Eventbrite"
-    urls = [
-        "https://www.eventbrite.com/d/nc--boone/events/",
-        "https://www.eventbrite.com/d/nc--west-jefferson/events/",
-    ]
-    try:
-        cutoff = datetime.now() - timedelta(hours=2)
-        seen = set()
-        for url in urls:
-            html = await fetch_url(url, session)
-            if not html or len(html) < 1000 or any(x in html for x in ['Verify you are a human', 'cf-challenge', 'Just a moment']):
-                html = await fetch_with_geekflare(url, session)
-            if not html or len(html) < 1000:
-                continue
-            jsonld_matches = re.findall(
-                r'<script[^>]+type=["\']application/ld\+json["\'][^>]*>(.*?)</script>',
-                html, re.DOTALL | re.IGNORECASE
-            )
-            for jsonld_str in jsonld_matches:
-                try:
-                    data = json.loads(jsonld_str.strip())
-                    items = data if isinstance(data, list) else [data]
-                    for item in items:
-                        if not isinstance(item, dict) or 'Event' not in item.get('@type', ''):
-                            continue
-                        title_text = clean_text(item.get('name', ''))
-                        if not title_text or len(title_text) < 4:
-                            continue
-                        start_date = item.get('startDate', '')
-                        if not start_date:
-                            continue
-                        try:
-                            dt_clean = re.sub(r'[+-]\d{2}:\d{2}$', '', start_date)
-                            event_date = datetime.strptime(dt_clean[:16], '%Y-%m-%dT%H:%M')
-                        except Exception:
-                            continue
-                        if event_date < cutoff:
-                            continue
-                        location = "Boone, NC area"
-                        loc_obj = item.get('location', {})
-                        if isinstance(loc_obj, dict):
-                            venue_name = clean_text(loc_obj.get('name', ''))
-                            addr_obj = loc_obj.get('address', {})
-                            if isinstance(addr_obj, dict):
-                                parts = [p for p in [venue_name, addr_obj.get('streetAddress', ''), addr_obj.get('addressLocality', ''), addr_obj.get('addressRegion', '')] if p]
-                                if parts:
-                                    location = ', '.join(parts)[:100]
-                            elif venue_name:
-                                location = venue_name
-                        key = f"{title_text.lower()}_{event_date.date()}"
-                        if key in seen:
-                            continue
-                        seen.add(key)
-                        events.append({
-                            "id": create_event_id(title_text, event_date.isoformat(), source_name),
-                            "title": title_text,
-                            "date": event_date.isoformat(),
-                            "location": location,
-                            "description": clean_text(item.get('description', ''))[:200],
-                            "source": source_name,
-                            "url": item.get('url', url),
-                            "latitude": 36.2168,
-                            "longitude": -81.6746
-                        })
-                except Exception:
-                    continue
-            if events:
-                log_info(f"  ✓ Found {len(events)} Eventbrite events")
-                break
-        if not events:
-            log_warn("  ⚠ Eventbrite: no events found")
-    except Exception as e:
-        log_error(f"  ✗ Eventbrite error: {e}")
-    return events
-
-
 # ─────────────────────────────────────────────
 # Manual Events — reads manual_events.json from repo root
 # ─────────────────────────────────────────────
@@ -2094,6 +1575,83 @@ async def scrape_nc_state_parks(session: aiohttp.ClientSession) -> List[Dict]:
     return events
 
 
+# App State's Localist calendar: only kinds of events a visitor would go to.
+APP_STATE_EVENT_TYPES = {"Arts and Culture", "Athletics", "Lectures and Talks", "Conferences"}
+APP_STATE_MAX_REPEATS = 3    # an exhibit listed daily shows once, not every day
+
+
+async def scrape_app_state(session: aiohttp.ClientSession) -> List[Dict]:
+    """Appalachian State University calendar (calendar.appstate.edu, Localist
+    API, no key): Schaefer Center and music-school concerts, Turchin Center
+    exhibits, home games, public lectures. Keeps in-person events with a map
+    point near Boone, which drops away games, online sessions and the academic
+    calendar. Added 2026-12-18."""
+    log_info("Scraping App State calendar...")
+    source = "App State"
+    events: List[Dict] = []
+    per_event: Dict[int, int] = {}
+    try:
+        for page in range(1, 6):
+            api_url = f"https://calendar.appstate.edu/api/2/events?days=60&pp=100&page={page}"
+            async with session.get(api_url, headers={"Accept": "application/json"},
+                                   timeout=aiohttp.ClientTimeout(total=30)) as resp:
+                if resp.status != 200:
+                    log_warn(f"  ⚠ App State API returned HTTP {resp.status}")
+                    break
+                data = await resp.json(content_type=None)
+            for wrapper in data.get("events", []):
+                item = wrapper.get("event", {})
+                if item.get("experience") == "virtual" or item.get("private"):
+                    continue
+                types = {t.get("name") for t in (item.get("filters") or {}).get("event_types", [])}
+                if not types & APP_STATE_EVENT_TYPES:
+                    continue
+                geo = item.get("geo") or {}
+                try:
+                    lat, lon = float(geo["latitude"]), float(geo["longitude"])
+                except (KeyError, TypeError, ValueError):
+                    continue
+                if miles_between(REGION_CENTER, (lat, lon)) > REGION_RADIUS_MILES:
+                    continue
+                title_text = clean_text(item.get("title", ""))
+                if not title_text or "cancel" in title_text.lower():
+                    continue
+                per_event[item["id"]] = per_event.get(item["id"], 0) + 1
+                if per_event[item["id"]] > APP_STATE_MAX_REPEATS:
+                    continue
+                description = clean_text(item.get("description_text", ""))[:300]
+                last = str(item.get("last_date") or "")
+                if per_event[item["id"]] == 1 and last and last > str(item.get("first_date") or ""):
+                    try:
+                        description = f"On through {datetime.fromisoformat(last).strftime('%b %-d')}. {description}"
+                    except ValueError:
+                        pass
+                for inst in item.get("event_instances", []):
+                    start = (inst.get("event_instance") or {}).get("start", "")
+                    try:
+                        event_date = to_eastern_naive(datetime.fromisoformat(start))
+                    except ValueError:
+                        continue
+                    place = clean_text(item.get("location_name", ""))[:100] or "Appalachian State University"
+                    events.append({
+                        "id": create_event_id(title_text, event_date.isoformat(), source),
+                        "title": title_text,
+                        "date": event_date.isoformat(),
+                        "location": f"{place}, App State, Boone, NC",
+                        "description": description,
+                        "source": source,
+                        "url": item.get("localist_url") or "https://calendar.appstate.edu",
+                        "latitude": lat,
+                        "longitude": lon,
+                    })
+            if page >= (data.get("page") or {}).get("total", 1):
+                break
+        log_info(f"  ✓ Found {len(events)} events")
+    except Exception as e:
+        log_error(f"  ✗ App State error: {e}")
+    return events
+
+
 # ─────────────────────────────────────────────
 # iCalendar (.ics) export
 # ─────────────────────────────────────────────
@@ -2240,17 +1798,12 @@ async def main():
     scrapers = [
         ("Manual Events",           scrape_manual_events),
         ("High Country Host",       scrape_high_country_host),
-        ("Alleghany Chamber",       scrape_alleghany_chamber),
         ("Alleghany Arts Council",  scrape_alleghany_arts),
-        ("AmericanTowns Alleghany", scrape_americantowns_alleghany),
-        ("AmericanTowns Ashe",      scrape_americantowns_ashe),
         # Dropped 2026-11-07 (broken): Ashe Chamber (parser fails, redundant with Ashe
         # County Arts), Stay Blue Ridge (?ical=1 now returns HTML), Old Barn Winery (404).
         ("High Country Events NC",  scrape_high_country_events_nc),
         ("HappeningNext",           scrape_happeningnext),
         ("Blue Ridge Music NC",     scrape_blue_ridge_music),
-        ("Beech Mountain",          scrape_beech_mountain),
-        ("High Country Press",      scrape_explore_boone),
         ("Appalachian Theatre",     scrape_appalachian_theatre),
         ("Ashe County Arts",        scrape_ashe_county_arts),
         ("Downtown Boone",          scrape_downtown_boone),
@@ -2259,7 +1812,11 @@ async def main():
         ("NPS Blue Ridge Pkwy",     scrape_nps_blueridge),
         # Dropped 2026-12-10: Rex Theater (Galax, VA) - too far from Piney Creek.
         ("NC State Parks",          scrape_nc_state_parks),
-        ("Eventbrite",              scrape_eventbrite),
+        ("App State",               scrape_app_state),
+        # Dropped 2026-12-18: every Geekflare source (Alleghany Chamber, AmericanTowns
+        # Alleghany/Ashe, Eventbrite) had returned 0 events for weeks while using up
+        # credits; Beech Mountain and High Country Press refuse automated requests
+        # (HTTP 403). Their events now come in through High Country Events NC.
     ]
 
     async with aiohttp.ClientSession() as session:

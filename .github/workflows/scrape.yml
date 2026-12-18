@@ -2,7 +2,7 @@ name: Scrape High Country Events
 
 on:
   schedule:
-    - cron: '0 11 */2 * *'  # Every 2 days at 7am EDT (reduces Geekflare credit usage)
+    - cron: '0 11 */2 * *'  # Every 2 days at 7am EDT
   workflow_dispatch:        # Allow manual trigger from GitHub Actions tab
 
 jobs:
@@ -23,7 +23,6 @@ jobs:
 
       - name: Run scraper
         env:
-          GEEKFLARE_API_KEY: ${{ secrets.GEEKFLARE_API_KEY }}
           NPS_API_KEY: ${{ secrets.NPS_API_KEY }}
         run: python scrapers/scraper.py
 
