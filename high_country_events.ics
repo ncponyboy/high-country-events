@@ -5,110 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:High Country Events
 BEGIN:VEVENT
-UID:55791a047851@highcountryevents
-DTSTAMP:20261229T182605Z
-DTSTART:20261230T160000
-DTEND:20261230T180000
-SUMMARY:Falling Needles Family Fun Fest
-LOCATION:Lake James State Park - Paddy's Creek Access
-DESCRIPTION:Each year December 30 marks Falling Needles Family Fun Fest Day
- \, a date to recycle live Christmas trees and celebrate the many uses of f
- irs\, pines\, and spruces. Join Lake James State Park staff to try\nSource
- : NC State Parks\nhttps://events.dncr.nc.gov/event/falling-needles-family-
- fun-fest
-URL:https://events.dncr.nc.gov/event/falling-needles-family-fun-fest
-END:VEVENT
-BEGIN:VEVENT
-UID:cb49cd584426@highcountryevents
-DTSTAMP:20261229T182605Z
-DTSTART:20261231T110000
-DTEND:20261231T130000
-SUMMARY:Winter Break: Noon Year's Eve Celebration
-LOCATION:Ashe County Public Library\, 148 Library Dr\, West Jefferson\, NC
-DESCRIPTION:Don'tmiss our special Noon Year's Eve Celebration as we ring in
-  the New Year earlywith festive fun! Children's Program: Birth to 12\nSour
- ce: High Country Events NC\nhttps://highcountryeventsnc.com/events/winter-
- break-noon-year-s-eve-celebration-2026-12-31
-URL:https://highcountryeventsnc.com/events/winter-break-noon-year-s-eve-cel
- ebration-2026-12-31
-END:VEVENT
-BEGIN:VEVENT
-UID:d6bc77cee98b@highcountryevents
-DTSTAMP:20261229T182605Z
-DTSTART:20261231T120000
-DTEND:20261231T140000
-SUMMARY:Nearly New Year Puzzle-Palooza: Sip\, Solve\, & Socialize
-LOCATION:Ashe County Public Library\, 148 Library Rd\, West Jefferson\, NC
-DESCRIPTION:Head upstairs anytime today to enjoy some hot tea\, contribute 
- to our all-day jigsaw puzzle event\, and see our new Puzzle Nook. Whether 
- it's for a few minutes or a few hours\, we hope you'll join us. We've got 
- lots of puzzles to piece together\, folks! All ages are welcome.\nSource: 
- High Country Events NC\nhttps://highcountryeventsnc.com/events/nearly-new-
- year-puzzle-palooza-sip-solve-socialize-2026-12-31
-URL:https://highcountryeventsnc.com/events/nearly-new-year-puzzle-palooza-s
- ip-solve-socialize-2026-12-31
-END:VEVENT
-BEGIN:VEVENT
-UID:39397105c15d@highcountryevents
-DTSTAMP:20261229T182605Z
-DTSTART:20261231T120000
-DTEND:20261231T140000
-SUMMARY:Noon Year’s Eve @ AppTheatre: 101 Dalmatians
-LOCATION:Appalachian Theatre\, 559 W King St\, Boone\, NC
-DESCRIPTION:AppTheatre’s Family-Friendly New Year’s Tradition.Sponsored by 
- Allen Wealth Management\nSource: Appalachian Theatre\nhttps://www.apptheat
- re.org/events-and-tickets/noon-years-eve-cinderella-7e8wb
-URL:https://www.apptheatre.org/events-and-tickets/noon-years-eve-cinderella
- -7e8wb
-END:VEVENT
-BEGIN:VEVENT
-UID:a75b39796c23@highcountryevents
-DTSTAMP:20261229T182605Z
-DTSTART:20261231T130000
-DTEND:20261231T150000
-SUMMARY:Men's Basketball vs Troy
-LOCATION:Holmes Convocation Center\, App State\, Boone\, NC
-DESCRIPTION:Appalachian State University Men's Basketball vs Troy With more
-  than 400 student-athletes competing across 17 varsity sports\, App State 
- Athletics is at the heart of the university. We are committed to fostering
-  both athletic and academic excellence while promoting community engagemen
- t to encourage l\nSource: App State\nhttps://calendar.appstate.edu/event/a
- ppalachian-state-university-mens-basketball-vs-troy
-URL:https://calendar.appstate.edu/event/appalachian-state-university-mens-b
- asketball-vs-troy
-END:VEVENT
-BEGIN:VEVENT
-UID:9ed3f71a1d45@highcountryevents
-DTSTAMP:20261229T182605Z
-DTSTART:20261231T140000
-DTEND:20261231T160000
-SUMMARY:Those 3 Guys
-LOCATION:Old Barn Winery\, 2152 Beaver Creek School Rd\, West Jefferson\, N
- C
-DESCRIPTION:Those 3 Guys bring an unpredictable\, high-energy mix of music 
- shaped by different tastes and shared roots. Growing up together\, their j
- am sessions can jump from Eddie Money to bluegrass to grunge in a single n
- ight. With a setlist that’s always evolving\, their shows are fun\, dynami
- c\, and never boring\nSource: High Country Events NC\nhttps://highcountrye
- ventsnc.com/events/those-3-guys-2026-12-31
-URL:https://highcountryeventsnc.com/events/those-3-guys-2026-12-31
-END:VEVENT
-BEGIN:VEVENT
-UID:27120994bebd@highcountryevents
-DTSTAMP:20261229T182605Z
-DTSTART:20261231T140000
-DTEND:20261231T160000
-SUMMARY:Skins and Skulls
-LOCATION:Stone Mountain State Park
-DESCRIPTION:Join a Ranger at the Visitor Center to learn about the variety 
- of animals that call Stone Mountain State Park their home. You will be abl
- e to see a few animals’ pelts and skulls.\nSource: NC State Parks\nhttps:/
- /events.dncr.nc.gov/event/skins-and-skulls-1931
-URL:https://events.dncr.nc.gov/event/skins-and-skulls-1931
-END:VEVENT
-BEGIN:VEVENT
 UID:8f92c178b5fe@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20261231T190000
 DTEND:20261231T210000
 SUMMARY:Weekly Jam Sessions at the Jones House
@@ -123,7 +21,7 @@ URL:https://www.blueridgemusicnc.com/event/weekly-jam-sessions-at-the-jones
 END:VEVENT
 BEGIN:VEVENT
 UID:abc202956aa3@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20261231T193000
 DTEND:20261231T213000
 SUMMARY:New Year’s Eve @ The AppTheatre: When Harry Met Sally (1989)
@@ -136,7 +34,7 @@ URL:https://www.apptheatre.org/events-and-tickets/nye-27-whms
 END:VEVENT
 BEGIN:VEVENT
 UID:e3a595557f07@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270101T090000
 DTEND:20270101T110000
 SUMMARY:Bobs Creek First Day Hike
@@ -152,7 +50,7 @@ URL:https://events.dncr.nc.gov/event/bobs-creek-first-day-hike
 END:VEVENT
 BEGIN:VEVENT
 UID:05599b2b02e4@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270101T100000
 DTEND:20270101T120000
 SUMMARY:1st Day Hike
@@ -165,7 +63,7 @@ URL:https://events.dncr.nc.gov/event/1st-day-hike-2486
 END:VEVENT
 BEGIN:VEVENT
 UID:6a8027307676@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270101T110000
 DTEND:20270101T130000
 SUMMARY:First Day Hike: Hike to Big Bear Trail
@@ -178,20 +76,19 @@ URL:https://events.dncr.nc.gov/event/first-day-hike-hike-to-big-bear-trail
 END:VEVENT
 BEGIN:VEVENT
 UID:46989fa9cd2b@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270101T130000
 DTEND:20270101T150000
 SUMMARY:First Day Hike
-LOCATION:Mount Mitchell State Park
-DESCRIPTION:Start the New Year on the Highest Point in the Eastern United S
- tates! Join Ranger Taylor for Mount Mitchell State Park’s First Day Hike! 
- Enjoy a moderate\, one-mile hike along the Balsam Nature Trail a\nSource: 
- NC State Parks\nhttps://events.dncr.nc.gov/event/first-day-hike-6665
-URL:https://events.dncr.nc.gov/event/first-day-hike-6665
+LOCATION:New River State Park - Wagoner Access
+DESCRIPTION:Join a Park Ranger on January 1st\, 2027 to kick off the New Ye
+ ar outdoors with a hike!\nSource: NC State Parks\nhttps://events.dncr.nc.g
+ ov/event/frist-day-hike
+URL:https://events.dncr.nc.gov/event/frist-day-hike
 END:VEVENT
 BEGIN:VEVENT
 UID:8b9620e834bb@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270101T140000
 DTEND:20270101T160000
 SUMMARY:John Feazell
@@ -204,7 +101,7 @@ URL:https://highcountryeventsnc.com/events/john-feazell-2027-01-01
 END:VEVENT
 BEGIN:VEVENT
 UID:267973a89bdf@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270101T170000
 DTEND:20270101T190000
 SUMMARY:First Friday Art Crawl
@@ -217,7 +114,7 @@ URL:https://downtownboonenc.com/eventinfo/first-friday-art-crawl-2/2027-01-
 END:VEVENT
 BEGIN:VEVENT
 UID:47ede38345e8@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270101T173000
 DTEND:20270101T193000
 SUMMARY:New Year’s Paint & Sip
@@ -234,7 +131,7 @@ URL:https://happeningnext.com/event/new-year’s-paint-andamp-sip-eid3a0eh2ov
 END:VEVENT
 BEGIN:VEVENT
 UID:c195b87781ee@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270101T190000
 DTEND:20270101T210000
 SUMMARY:Phipps General Store Jam
@@ -249,7 +146,7 @@ URL:https://www.blueridgemusicnc.com/event/phipps-general-store-jam/2027-01
 END:VEVENT
 BEGIN:VEVENT
 UID:bc0025bedb06@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270102T110000
 DTEND:20270102T130000
 SUMMARY:Jam Sessions at the Barber Shop
@@ -263,8 +160,19 @@ URL:https://www.blueridgemusicnc.com/event/jam-sessions-at-the-barber-shop/
  2027-01-02/
 END:VEVENT
 BEGIN:VEVENT
+UID:df265c8c911e@highcountryevents
+DTSTAMP:20261231T182005Z
+DTSTART:20270102T130000
+DTEND:20270102T150000
+SUMMARY:King Street Indoor Farmers Market
+LOCATION:​Watauga County Agricultural Conference Center\, NC
+DESCRIPTION:Source: High Country Host\nhttps://highcountryhost.com/High-Cou
+ ntry-Events-Calendar
+URL:https://highcountryhost.com/High-Country-Events-Calendar
+END:VEVENT
+BEGIN:VEVENT
 UID:0e85cb369a9a@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270102T130000
 DTEND:20270102T150000
 SUMMARY:Men's Basketball vs South Alabama
@@ -280,7 +188,7 @@ URL:https://calendar.appstate.edu/event/appalachian-state-university-mens-b
 END:VEVENT
 BEGIN:VEVENT
 UID:9ab882106aed@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270102T140000
 DTEND:20270102T160000
 SUMMARY:Glen Sullivan
@@ -293,7 +201,7 @@ URL:https://highcountryeventsnc.com/events/glen-sullivan-2027-01-02
 END:VEVENT
 BEGIN:VEVENT
 UID:7336b0e29491@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270102T180000
 DTEND:20270102T200000
 SUMMARY:Terry & Brandy
@@ -304,8 +212,19 @@ DESCRIPTION:cafe stage - tips encouraged\nSource: HappeningNext\nhttps://ha
 URL:https://happeningnext.com/event/terry-andamp-brandy-eid3a0ehu0gh4
 END:VEVENT
 BEGIN:VEVENT
+UID:d9f5d90048a8@highcountryevents
+DTSTAMP:20261231T182005Z
+DTSTART:20270102T190000
+DTEND:20270102T210000
+SUMMARY:Carolina Comedy Parlor
+LOCATION:Mysterium\, NC
+DESCRIPTION:Source: High Country Host\nhttps://highcountryhost.com/High-Cou
+ ntry-Events-Calendar
+URL:https://highcountryhost.com/High-Country-Events-Calendar
+END:VEVENT
+BEGIN:VEVENT
 UID:f6e99caf5a87@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270102T190000
 DTEND:20270102T210000
 SUMMARY:Gap Civil @ The Jubilee
@@ -317,7 +236,7 @@ URL:https://happeningnext.com/event/gap-civil-the-jubilee-eid3a0ehqa5i2
 END:VEVENT
 BEGIN:VEVENT
 UID:0fad08a2427e@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270102T190000
 DTEND:20270102T210000
 SUMMARY:Alleghany Jubilee
@@ -331,7 +250,7 @@ URL:https://www.blueridgemusicnc.com/event/alleghany-jubilee/2027-01-02/
 END:VEVENT
 BEGIN:VEVENT
 UID:0bd66683a1e2@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270103T103000
 DTEND:20270103T123000
 SUMMARY:Welcome Home Baptist Church
@@ -344,7 +263,7 @@ URL:https://happeningnext.com/event/welcome-home-baptist-church-eid3a0eg500
 END:VEVENT
 BEGIN:VEVENT
 UID:10b86d2d1126@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270103T130000
 DTEND:20270103T150000
 SUMMARY:Sunday Song Sessions - Robin Cater
@@ -359,7 +278,7 @@ URL:https://happeningnext.com/event/sunday-song-sessions-robin-cater-eid3a0
 END:VEVENT
 BEGIN:VEVENT
 UID:fcc306b512a9@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270103T140000
 DTEND:20270103T160000
 SUMMARY:Steve Lewis & Josh Scott
@@ -373,7 +292,7 @@ URL:https://highcountryeventsnc.com/events/steve-lewis-josh-scott-2027-01-0
 END:VEVENT
 BEGIN:VEVENT
 UID:e244579b4717@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270104T180000
 DTEND:20270104T200000
 SUMMARY:Alleghany Jubilee
@@ -387,7 +306,7 @@ URL:https://www.blueridgemusicnc.com/event/alleghany-jubilee/2027-01-04/
 END:VEVENT
 BEGIN:VEVENT
 UID:4a3a05b91a77@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270105T100000
 DTEND:20270105T120000
 SUMMARY:Asymmetrical: Karen Emenhiser Harris & Al Harris-Fernandez
@@ -403,7 +322,7 @@ URL:https://calendar.appstate.edu/event/asymmetrical-karen-emenhiser-harris
 END:VEVENT
 BEGIN:VEVENT
 UID:2c72787476fd@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270105T100000
 DTEND:20270105T120000
 SUMMARY:Cut Food: Beth Galton
@@ -418,7 +337,7 @@ URL:https://calendar.appstate.edu/event/cut-food-beth-galton
 END:VEVENT
 BEGIN:VEVENT
 UID:c796956bd4bd@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270106T100000
 DTEND:20270106T120000
 SUMMARY:Asymmetrical: Karen Emenhiser Harris & Al Harris-Fernandez
@@ -434,7 +353,7 @@ URL:https://calendar.appstate.edu/event/asymmetrical-karen-emenhiser-harris
 END:VEVENT
 BEGIN:VEVENT
 UID:45cc814eac37@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270106T100000
 DTEND:20270106T120000
 SUMMARY:Cut Food: Beth Galton
@@ -449,7 +368,7 @@ URL:https://calendar.appstate.edu/event/cut-food-beth-galton
 END:VEVENT
 BEGIN:VEVENT
 UID:fcd73fb141ba@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270106T140000
 DTEND:20270106T160000
 SUMMARY:Ranger Workshop - Grandfather Mountain History and Ecology
@@ -464,7 +383,7 @@ URL:https://events.dncr.nc.gov/event/ranger-workshop-grandfather-mountain-h
 END:VEVENT
 BEGIN:VEVENT
 UID:04049b7b8a36@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270107T100000
 DTEND:20270107T120000
 SUMMARY:Asymmetrical: Karen Emenhiser Harris & Al Harris-Fernandez
@@ -480,7 +399,7 @@ URL:https://calendar.appstate.edu/event/asymmetrical-karen-emenhiser-harris
 END:VEVENT
 BEGIN:VEVENT
 UID:522b845fe1ca@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270107T100000
 DTEND:20270107T120000
 SUMMARY:Cut Food: Beth Galton
@@ -495,7 +414,7 @@ URL:https://calendar.appstate.edu/event/cut-food-beth-galton
 END:VEVENT
 BEGIN:VEVENT
 UID:536ff372feae@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270107T103000
 DTEND:20270107T123000
 SUMMARY:Super Tots: Messy Process Art - Ice\, Ice\, Art!
@@ -510,7 +429,7 @@ URL:https://highcountryeventsnc.com/events/super-tots-messy-process-art-ice
 END:VEVENT
 BEGIN:VEVENT
 UID:13b801c84b9c@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270107T103000
 DTEND:20270107T123000
 SUMMARY:Vaya Health Training @ Ashe County Public Library
@@ -530,7 +449,7 @@ URL:https://highcountryeventsnc.com/events/vaya-health-training-ashe-county
 END:VEVENT
 BEGIN:VEVENT
 UID:da60c5642141@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270107T180000
 DTEND:20270107T200000
 SUMMARY:Macroinvertebrates & Hurricane Helene
@@ -544,7 +463,7 @@ URL:https://events.dncr.nc.gov/event/macroinvertebrates-hurricane-helene
 END:VEVENT
 BEGIN:VEVENT
 UID:607cf26e0a33@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270107T183000
 DTEND:20270107T203000
 SUMMARY:Women's Basketball vs ULM - Education Day
@@ -560,7 +479,7 @@ URL:https://calendar.appstate.edu/event/appalachian-state-university-womens
 END:VEVENT
 BEGIN:VEVENT
 UID:bdc19c78b4ba@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270107T190000
 DTEND:20270107T210000
 SUMMARY:Weekly Jam Sessions at the Jones House
@@ -575,7 +494,7 @@ URL:https://www.blueridgemusicnc.com/event/weekly-jam-sessions-at-the-jones
 END:VEVENT
 BEGIN:VEVENT
 UID:99ac10d1fd85@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270108T120000
 DTEND:20270108T140000
 SUMMARY:Reading Challenge Celebration
@@ -592,7 +511,7 @@ URL:https://highcountryeventsnc.com/events/reading-challenge-celebration-20
 END:VEVENT
 BEGIN:VEVENT
 UID:7eaa370a0f17@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270108T180000
 DTEND:20270108T200000
 SUMMARY:Russell Lapinski
@@ -604,7 +523,7 @@ URL:https://happeningnext.com/event/russell-lapinski-eid3a0ehd1cl5
 END:VEVENT
 BEGIN:VEVENT
 UID:d6739f9c8e8a@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270108T180000
 DTEND:20270108T200000
 SUMMARY:Second Friday CommUnity Square Dance
@@ -619,7 +538,7 @@ URL:https://www.blueridgemusicnc.com/event/second-friday-community-square-d
 END:VEVENT
 BEGIN:VEVENT
 UID:650372d2978e@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270108T190000
 DTEND:20270108T210000
 SUMMARY:Phipps General Store Jam
@@ -634,7 +553,7 @@ URL:https://www.blueridgemusicnc.com/event/phipps-general-store-jam/2027-01
 END:VEVENT
 BEGIN:VEVENT
 UID:d8d7dc137761@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270109T050000
 DTEND:20270109T070000
 SUMMARY:Whitetop Mountain Band @ The Jubilee
@@ -647,7 +566,7 @@ URL:https://happeningnext.com/event/whitetop-mountain-band-the-jubilee-eid3
 END:VEVENT
 BEGIN:VEVENT
 UID:b7594d4fae7f@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270109T110000
 DTEND:20270109T130000
 SUMMARY:Jam Sessions at the Barber Shop
@@ -662,7 +581,7 @@ URL:https://www.blueridgemusicnc.com/event/jam-sessions-at-the-barber-shop/
 END:VEVENT
 BEGIN:VEVENT
 UID:5ea1b21325af@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270109T140000
 DTEND:20270109T160000
 SUMMARY:Opening Reception for "Winter Wanderland" Exhibit
@@ -681,7 +600,7 @@ URL:https://highcountryeventsnc.com/events/opening-reception-for-winter-wan
 END:VEVENT
 BEGIN:VEVENT
 UID:b742996278f9@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270109T140000
 DTEND:20270109T160000
 SUMMARY:Women's Basketball vs Arkansas State - Heroes Day
@@ -697,7 +616,7 @@ URL:https://calendar.appstate.edu/event/appalachian-state-university-womens
 END:VEVENT
 BEGIN:VEVENT
 UID:2f0c5db5c8cc@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270109T160000
 DTEND:20270109T180000
 SUMMARY:Bluegrass Jam Sessions Series
@@ -711,7 +630,7 @@ URL:https://highcountryeventsnc.com/events/bluegrass-jam-sessions-series-20
 END:VEVENT
 BEGIN:VEVENT
 UID:0d68a98b2fff@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270109T180000
 DTEND:20270109T200000
 SUMMARY:Ice Fest 2027: Starlight and Ice!
@@ -725,7 +644,7 @@ URL:https://events.dncr.nc.gov/event/ice-fest-2027-starlight-and-ice
 END:VEVENT
 BEGIN:VEVENT
 UID:7a38b0aaee87@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270109T190000
 DTEND:20270109T210000
 SUMMARY:Alleghany Jubilee
@@ -739,7 +658,7 @@ URL:https://www.blueridgemusicnc.com/event/alleghany-jubilee/2027-01-09/
 END:VEVENT
 BEGIN:VEVENT
 UID:4c75db243679@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270110T130000
 DTEND:20270110T150000
 SUMMARY:John Hughey
@@ -750,8 +669,21 @@ DESCRIPTION:Free Admission! - Tips Encouraged! All Ages!\nSource: Happening
 URL:https://happeningnext.com/event/john-hughey-eid3a0ei8ok6j
 END:VEVENT
 BEGIN:VEVENT
+UID:14b592452010@highcountryevents
+DTSTAMP:20261231T182005Z
+DTSTART:20270111T110000
+DTEND:20270111T130000
+SUMMARY:Mindful Monday Hike
+LOCATION:Stone Mountain State Park Lower Trailhead
+DESCRIPTION:Join a ranger at the lower trailhead for a short hike to the Hu
+ tchinson Homestead where there will be a small art activity. Bring whateve
+ r you need for approximately 1.5 miles roundtrip along with you\nSource: N
+ C State Parks\nhttps://events.dncr.nc.gov/event/mindful-monday-hike-8308
+URL:https://events.dncr.nc.gov/event/mindful-monday-hike-8308
+END:VEVENT
+BEGIN:VEVENT
 UID:6a586f0d7ec7@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270111T180000
 DTEND:20270111T200000
 SUMMARY:Alleghany Jubilee
@@ -765,7 +697,7 @@ URL:https://www.blueridgemusicnc.com/event/alleghany-jubilee/2027-01-11/
 END:VEVENT
 BEGIN:VEVENT
 UID:df5903f49ccd@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270113T173000
 DTEND:20270113T193000
 SUMMARY:OBW Book Club Meeting
@@ -780,7 +712,7 @@ URL:https://highcountryeventsnc.com/events/obw-book-club-meeting-2027-01-13
 END:VEVENT
 BEGIN:VEVENT
 UID:33d892b8798d@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270114T103000
 DTEND:20270114T123000
 SUMMARY:Super Tots: Music & Movement
@@ -794,7 +726,7 @@ URL:https://highcountryeventsnc.com/events/super-tots-music-movement-2027-0
 END:VEVENT
 BEGIN:VEVENT
 UID:4317ba0d479b@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270114T110000
 DTEND:20270114T130000
 SUMMARY:Women's Basketball vs Old Dominion - Y2K Night
@@ -810,7 +742,7 @@ URL:https://calendar.appstate.edu/event/appalachian-state-university-womens
 END:VEVENT
 BEGIN:VEVENT
 UID:f19c432c8c65@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270114T170000
 DTEND:20270114T190000
 SUMMARY:Short Story Club
@@ -826,7 +758,7 @@ URL:https://highcountryeventsnc.com/events/short-story-club-2027-01-14
 END:VEVENT
 BEGIN:VEVENT
 UID:4553ce5d0be0@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270114T190000
 DTEND:20270114T210000
 SUMMARY:Weekly Jam Sessions at the Jones House
@@ -841,7 +773,7 @@ URL:https://www.blueridgemusicnc.com/event/weekly-jam-sessions-at-the-jones
 END:VEVENT
 BEGIN:VEVENT
 UID:7ecf20629e2d@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270114T190000
 DTEND:20270114T210000
 SUMMARY:The Brit Pack - British Invasion and More
@@ -853,7 +785,7 @@ URL:https://www.apptheatre.org/events-and-tickets/brit-pack
 END:VEVENT
 BEGIN:VEVENT
 UID:cdec5e12c562@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270115T190000
 DTEND:20270115T210000
 SUMMARY:Phipps General Store Jam
@@ -868,7 +800,7 @@ URL:https://www.blueridgemusicnc.com/event/phipps-general-store-jam/2027-01
 END:VEVENT
 BEGIN:VEVENT
 UID:3025eb47a54a@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270116T110000
 DTEND:20270116T130000
 SUMMARY:580 WKSK LIVE Old Time and Bluegrass Show Radio Show: Surefire Blue
@@ -887,8 +819,22 @@ URL:https://highcountryeventsnc.com/events/580-wksk-live-old-time-and-blueg
  rass-show-radio-show-surefire-bluegrass-band-202
 END:VEVENT
 BEGIN:VEVENT
+UID:0d5eedac7b54@highcountryevents
+DTSTAMP:20261231T182005Z
+DTSTART:20270116T110000
+DTEND:20270116T130000
+SUMMARY:DIY Suncatchers
+LOCATION:Elk Knob State Park
+DESCRIPTION:Visit the Park Office to learn how to make suncatchers out of r
+ ecycled plastic materials! Every participant will get to go home with thei
+ r very own\, hand-made suncatcher. This program is open to ages 6 and up. 
+ All materials will be provided.\nSource: NC State Parks\nhttps://events.dn
+ cr.nc.gov/event/diy-suncatchers-9872
+URL:https://events.dncr.nc.gov/event/diy-suncatchers-9872
+END:VEVENT
+BEGIN:VEVENT
 UID:fff72e93f720@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270116T110000
 DTEND:20270116T130000
 SUMMARY:Jam Sessions at the Barber Shop
@@ -903,7 +849,7 @@ URL:https://www.blueridgemusicnc.com/event/jam-sessions-at-the-barber-shop/
 END:VEVENT
 BEGIN:VEVENT
 UID:36a2b0e43d23@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270116T130000
 DTEND:20270116T150000
 SUMMARY:Forever Evergreen
@@ -916,7 +862,7 @@ URL:https://events.dncr.nc.gov/event/forever-evergreen-3032
 END:VEVENT
 BEGIN:VEVENT
 UID:78a99382baf7@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270116T130000
 DTEND:20270116T150000
 SUMMARY:Men's Basketball vs Georgia State
@@ -932,7 +878,7 @@ URL:https://calendar.appstate.edu/event/appalachian-state-university-mens-b
 END:VEVENT
 BEGIN:VEVENT
 UID:d62d0203b069@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270116T140000
 DTEND:20270116T160000
 SUMMARY:Paws and Play with Abby the Therapy Dog
@@ -948,7 +894,7 @@ URL:https://highcountryeventsnc.com/events/paws-and-play-with-abby-the-ther
 END:VEVENT
 BEGIN:VEVENT
 UID:62183fc2ad6b@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270116T153000
 DTEND:20270116T173000
 SUMMARY:Women's Basketball vs Georgia State - Alumni Day
@@ -964,7 +910,7 @@ URL:https://calendar.appstate.edu/event/appalachian-state-university-womens
 END:VEVENT
 BEGIN:VEVENT
 UID:18ed55fed400@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270116T190000
 DTEND:20270116T210000
 SUMMARY:Alleghany Jubilee
@@ -978,7 +924,7 @@ URL:https://www.blueridgemusicnc.com/event/alleghany-jubilee/2027-01-16/
 END:VEVENT
 BEGIN:VEVENT
 UID:d33d1f70d851@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270118T180000
 DTEND:20270118T200000
 SUMMARY:Alleghany Jubilee
@@ -992,7 +938,7 @@ URL:https://www.blueridgemusicnc.com/event/alleghany-jubilee/2027-01-18/
 END:VEVENT
 BEGIN:VEVENT
 UID:d9d7e94280ee@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270118T190000
 DTEND:20270118T210000
 SUMMARY:Martin Luther King Day Celebration
@@ -1011,7 +957,7 @@ URL:https://highcountryeventsnc.com/events/martin-luther-king-day-celebrati
 END:VEVENT
 BEGIN:VEVENT
 UID:d9d71b5b0027@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270119T160000
 DTEND:20270119T180000
 SUMMARY:Guitar Area Lecture & Concert: H. Yao
@@ -1024,7 +970,7 @@ URL:https://calendar.appstate.edu/event/guitar-area-lecture-concert-h-yao
 END:VEVENT
 BEGIN:VEVENT
 UID:4521fabe2bcc@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270120T110000
 DTEND:20270120T130000
 SUMMARY:Tennis vs Oklahoma State
@@ -1040,7 +986,7 @@ URL:https://calendar.appstate.edu/event/appalachian-state-university-tennis
 END:VEVENT
 BEGIN:VEVENT
 UID:aa93242f0a00@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270120T143000
 DTEND:20270120T163000
 SUMMARY:Grow in the Dark
@@ -1057,7 +1003,7 @@ URL:https://events.dncr.nc.gov/event/grow-in-the-dark
 END:VEVENT
 BEGIN:VEVENT
 UID:eb6c1a557660@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270120T183000
 DTEND:20270120T203000
 SUMMARY:Men's Basketball vs Coastal Carolina
@@ -1073,7 +1019,7 @@ URL:https://calendar.appstate.edu/event/appalachian-state-university-mens-b
 END:VEVENT
 BEGIN:VEVENT
 UID:0f23b0d2ca3f@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270121T103000
 DTEND:20270121T123000
 SUMMARY:Super Tots: Little Luau
@@ -1088,7 +1034,7 @@ URL:https://highcountryeventsnc.com/events/super-tots-little-luau-2027-01-2
 END:VEVENT
 BEGIN:VEVENT
 UID:2be2054e623c@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270121T153000
 DTEND:20270121T173000
 SUMMARY:SCORE Info Session: Alliance for Research on Regional Colleges (ARR
@@ -1104,7 +1050,7 @@ URL:https://calendar.appstate.edu/event/oris-score-event-rural-talent-lab
 END:VEVENT
 BEGIN:VEVENT
 UID:df85c9148186@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270121T164500
 DTEND:20270121T184500
 SUMMARY:Research and Creative Activity Connections (ReCon) Reception
@@ -1120,7 +1066,7 @@ URL:https://calendar.appstate.edu/event/ori-recon-rural-talent-lab-receptio
 END:VEVENT
 BEGIN:VEVENT
 UID:29ad0fd81fa5@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270121T170000
 DTEND:20270121T190000
 SUMMARY:Your Move: Chess Hangout
@@ -1137,7 +1083,7 @@ URL:https://highcountryeventsnc.com/events/your-move-chess-hangout-2027-01-
 END:VEVENT
 BEGIN:VEVENT
 UID:62aec1240f3e@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270121T190000
 DTEND:20270121T210000
 SUMMARY:Weekly Jam Sessions at the Jones House
@@ -1151,8 +1097,21 @@ URL:https://www.blueridgemusicnc.com/event/weekly-jam-sessions-at-the-jones
  -house/2027-01-21/
 END:VEVENT
 BEGIN:VEVENT
+UID:64d12d4cfab1@highcountryevents
+DTSTAMP:20261231T182005Z
+DTSTART:20270122T140000
+DTEND:20270122T160000
+SUMMARY:Kids Scavenger Hunt
+LOCATION:Stone Mountain State Park Visitor Center
+DESCRIPTION:If you like seeking out items in nature\, this program is for y
+ ou! Use your detective skills and join a Ranger at the Visitor Center to g
+ o on a nature scavenger hunt. Weather Permitting.\nSource: NC State Parks\
+ nhttps://events.dncr.nc.gov/event/kids-scavenger-hunt-9851
+URL:https://events.dncr.nc.gov/event/kids-scavenger-hunt-9851
+END:VEVENT
+BEGIN:VEVENT
 UID:d542f3d65f86@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270122T160000
 DTEND:20270122T180000
 SUMMARY:The Non-Prophets at Muddy Creek Music Hall
@@ -1166,7 +1125,7 @@ URL:https://happeningnext.com/event/the-non-prophets-at-muddy-creek-music-h
 END:VEVENT
 BEGIN:VEVENT
 UID:983376b0ed9f@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270122T190000
 DTEND:20270122T210000
 SUMMARY:The NonProphets
@@ -1182,7 +1141,7 @@ URL:https://happeningnext.com/event/the-nonprophets-eid3a0ecpq5g8
 END:VEVENT
 BEGIN:VEVENT
 UID:fbeebbafd559@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270122T190000
 DTEND:20270122T210000
 SUMMARY:Phipps General Store Jam
@@ -1197,7 +1156,7 @@ URL:https://www.blueridgemusicnc.com/event/phipps-general-store-jam/2027-01
 END:VEVENT
 BEGIN:VEVENT
 UID:1b357231af75@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270122T200000
 DTEND:20270122T220000
 SUMMARY:Bar Chord Karaoke
@@ -1209,7 +1168,7 @@ URL:https://happeningnext.com/event/bar-chord-karaoke-eid3a0ei3l8gx
 END:VEVENT
 BEGIN:VEVENT
 UID:8221f2e926ef@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270123T110000
 DTEND:20270123T130000
 SUMMARY:Jam Sessions at the Barber Shop
@@ -1224,7 +1183,7 @@ URL:https://www.blueridgemusicnc.com/event/jam-sessions-at-the-barber-shop/
 END:VEVENT
 BEGIN:VEVENT
 UID:295edf9296f7@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270123T110000
 DTEND:20270123T130000
 SUMMARY:Tennis vs Mercer
@@ -1240,7 +1199,7 @@ URL:https://calendar.appstate.edu/event/appalachian-state-university-tennis
 END:VEVENT
 BEGIN:VEVENT
 UID:76b6e0294375@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270123T150000
 DTEND:20270123T170000
 SUMMARY:Tennis vs Lenoir-Rhyne
@@ -1256,7 +1215,7 @@ URL:https://calendar.appstate.edu/event/appalachian-state-university-tennis
 END:VEVENT
 BEGIN:VEVENT
 UID:14fa7c5decb4@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270123T190000
 DTEND:20270123T210000
 SUMMARY:Alleghany Jubilee
@@ -1270,7 +1229,7 @@ URL:https://www.blueridgemusicnc.com/event/alleghany-jubilee/2027-01-23/
 END:VEVENT
 BEGIN:VEVENT
 UID:03137b6e22ef@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270123T193000
 DTEND:20270123T213000
 SUMMARY:Django Reinhardt Birthday Celebration with The Page Brothers.
@@ -1282,19 +1241,20 @@ URL:https://www.apptheatre.org/events-and-tickets/page-brothers-dr
 END:VEVENT
 BEGIN:VEVENT
 UID:056cf08ed2d3@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270124T130000
 DTEND:20270124T150000
 SUMMARY:The Met Live in HD: La Fanciulla Del West
 LOCATION:Appalachian Theatre\, 559 W King St\, Boone\, NC
 DESCRIPTION:Music by Giacomo Puccini | Libretto by Guelfo Civinini and Carl
- o ZangariniA Met Opera Live in HD Presentation\nSource: Appalachian Theatr
- e\nhttps://www.apptheatre.org/events-and-tickets/met-live-lafanciulla
+ o ZangariniA Met Opera Live in HD Encore Presentation\nSource: Appalachian
+  Theatre\nhttps://www.apptheatre.org/events-and-tickets/met-live-lafanciul
+ la
 URL:https://www.apptheatre.org/events-and-tickets/met-live-lafanciulla
 END:VEVENT
 BEGIN:VEVENT
 UID:ec354ac9fcf0@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270124T143000
 DTEND:20270124T163000
 SUMMARY:Ed Perzel Chamber Music Series: Appalachian State Faculty Ensemble
@@ -1313,7 +1273,7 @@ URL:https://highcountryeventsnc.com/events/ed-perzel-chamber-music-series-a
 END:VEVENT
 BEGIN:VEVENT
 UID:8377a693c1e0@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270125T170000
 DTEND:20270125T190000
 SUMMARY:Romance Writing with Dr. Tonya Nagle
@@ -1331,7 +1291,7 @@ URL:https://highcountryeventsnc.com/events/romance-writing-with-dr-tonya-na
 END:VEVENT
 BEGIN:VEVENT
 UID:2395aca31e9e@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270125T180000
 DTEND:20270125T200000
 SUMMARY:Alleghany Jubilee
@@ -1345,7 +1305,7 @@ URL:https://www.blueridgemusicnc.com/event/alleghany-jubilee/2027-01-25/
 END:VEVENT
 BEGIN:VEVENT
 UID:1db103239ba9@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270127T090000
 DTEND:20270127T110000
 SUMMARY:International Holocaust Remembrance Day
@@ -1361,7 +1321,7 @@ URL:https://calendar.appstate.edu/event/international-holocaust-remembrance
 END:VEVENT
 BEGIN:VEVENT
 UID:25ee7b9ca90c@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270127T180000
 DTEND:20270127T200000
 SUMMARY:Music Humanities Lecture
@@ -1373,7 +1333,7 @@ URL:https://calendar.appstate.edu/event/music-humanities-lecture
 END:VEVENT
 BEGIN:VEVENT
 UID:aed02190e7fe@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270127T183000
 DTEND:20270127T203000
 SUMMARY:Men's Basketball vs Old Dominion
@@ -1389,7 +1349,7 @@ URL:https://calendar.appstate.edu/event/appalachian-state-university-mens-b
 END:VEVENT
 BEGIN:VEVENT
 UID:36a645affce2@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270127T200000
 DTEND:20270127T220000
 SUMMARY:Musical Birthday Celebration for W. A. Mozart
@@ -1404,7 +1364,7 @@ URL:https://calendar.appstate.edu/event/musical-birthday-celebration-for-w-
 END:VEVENT
 BEGIN:VEVENT
 UID:66517d064e30@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270128T103000
 DTEND:20270128T123000
 SUMMARY:Super Tots: Sensory Explorers
@@ -1420,7 +1380,7 @@ URL:https://highcountryeventsnc.com/events/super-tots-sensory-explorers-202
 END:VEVENT
 BEGIN:VEVENT
 UID:3058fe0268c6@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270128T160000
 DTEND:20270128T180000
 SUMMARY:Marshmallow Master Builders
@@ -1436,7 +1396,7 @@ URL:https://highcountryeventsnc.com/events/marshmallow-master-builders-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:9347bfa29515@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270128T173000
 DTEND:20270128T193000
 SUMMARY:Old-Time Jam at the Reeves
@@ -1451,7 +1411,7 @@ URL:https://www.blueridgemusicnc.com/event/old-time-jam-at-the-reeves-2/202
 END:VEVENT
 BEGIN:VEVENT
 UID:1cb8614bbcd7@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270128T183000
 DTEND:20270128T203000
 SUMMARY:Women's Basketball vs Georgia Southern - Student Org Night
@@ -1468,7 +1428,7 @@ URL:https://calendar.appstate.edu/event/appalachian-state-university-womens
 END:VEVENT
 BEGIN:VEVENT
 UID:57678d84dd1d@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270128T190000
 DTEND:20270128T210000
 SUMMARY:Weekly Jam Sessions at the Jones House
@@ -1483,7 +1443,7 @@ URL:https://www.blueridgemusicnc.com/event/weekly-jam-sessions-at-the-jones
 END:VEVENT
 BEGIN:VEVENT
 UID:4b924b6f1a0b@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270129T190000
 DTEND:20270129T210000
 SUMMARY:Phipps General Store Jam
@@ -1498,7 +1458,7 @@ URL:https://www.blueridgemusicnc.com/event/phipps-general-store-jam/2027-01
 END:VEVENT
 BEGIN:VEVENT
 UID:509fa8d58f6c@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270129T190000
 DTEND:20270129T210000
 SUMMARY:Trey Hensley
@@ -1509,8 +1469,24 @@ DESCRIPTION:GRAMMY® winner and reigning two-time IBMA Guitar Player of the
 URL:https://www.apptheatre.org/events-and-tickets/trey-hensley
 END:VEVENT
 BEGIN:VEVENT
+UID:42ae5e10b03f@highcountryevents
+DTSTAMP:20261231T182005Z
+DTSTART:20270130T103000
+DTEND:20270130T123000
+SUMMARY:Beech Tree Trail Hike
+LOCATION:Elk Knob State Park
+DESCRIPTION:Bring the family for a Ranger led\, easy\, 1-mile hike on the B
+ eech Tree Trail. During the hike\, we will be talking about the history an
+ d importance of Elk Knob State Park while the kids get to participate in t
+ he Junior Ranger program to earn a patch. The hike is open to all ages. Th
+ e Junior Ranger program is geared towards children 7 and up. Meet in the S
+ ummit Trail parking lot to begin.\nSource: NC State Parks\nhttps://events.
+ dncr.nc.gov/event/beech-tree-trail-hike-195
+URL:https://events.dncr.nc.gov/event/beech-tree-trail-hike-195
+END:VEVENT
+BEGIN:VEVENT
 UID:ce0620015a7f@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270130T110000
 DTEND:20270130T130000
 SUMMARY:Jam Sessions at the Barber Shop
@@ -1524,8 +1500,21 @@ URL:https://www.blueridgemusicnc.com/event/jam-sessions-at-the-barber-shop/
  2027-01-30/
 END:VEVENT
 BEGIN:VEVENT
+UID:c7244c8e4cba@highcountryevents
+DTSTAMP:20261231T182005Z
+DTSTART:20270130T140000
+DTEND:20270130T160000
+SUMMARY:Winter Tree ID
+LOCATION:Stone Mountain State Park Picnic Area
+DESCRIPTION:Join a Ranger in the Picnic Area to learn the tips and tricks o
+ f identifying trees without their signature leaves. The hike will be along
+  a paved path. Weather Permitting.\nSource: NC State Parks\nhttps://events
+ .dncr.nc.gov/event/winter-tree-id-5397
+URL:https://events.dncr.nc.gov/event/winter-tree-id-5397
+END:VEVENT
+BEGIN:VEVENT
 UID:7768c5b09199@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270130T140000
 DTEND:20270130T160000
 SUMMARY:Women's Basketball vs Marshall - Pink Day
@@ -1541,7 +1530,7 @@ URL:https://calendar.appstate.edu/event/appalachian-state-university-womens
 END:VEVENT
 BEGIN:VEVENT
 UID:ad89c74634bb@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270130T180000
 DTEND:20270130T200000
 SUMMARY:Graduate Recital - Rhys Korzelius\, collaborative piano
@@ -1556,8 +1545,23 @@ URL:https://calendar.appstate.edu/event/graduate-recital-jordan-korzelius-c
  ollaborative-piano-2780
 END:VEVENT
 BEGIN:VEVENT
+UID:9fed80b453ef@highcountryevents
+DTSTAMP:20261231T182005Z
+DTSTART:20270130T184500
+DTEND:20270130T204500
+SUMMARY:Astronomy Observation with Forsyth County Astronomical Society
+LOCATION:Stone Mountain State Park Campground A-Loop Field
+DESCRIPTION:Come view the night sky with the Forsyth County Astronomical So
+ ciety. Campers AND public are both welcome. Specific location will be in t
+ he A loop of the campground\, in the field behind campsites 33\, \nSource:
+  NC State Parks\nhttps://events.dncr.nc.gov/event/astronomy-observation-wi
+ th-forsyth-county-astronomical-society-1467
+URL:https://events.dncr.nc.gov/event/astronomy-observation-with-forsyth-cou
+ nty-astronomical-society-1467
+END:VEVENT
+BEGIN:VEVENT
 UID:d66974cce34a@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270130T190000
 DTEND:20270130T210000
 SUMMARY:Alleghany Jubilee
@@ -1571,7 +1575,7 @@ URL:https://www.blueridgemusicnc.com/event/alleghany-jubilee/2027-01-30/
 END:VEVENT
 BEGIN:VEVENT
 UID:e55336475561@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270130T200000
 DTEND:20270130T220000
 SUMMARY:A Different Thread / Crowes Pasture
@@ -1588,7 +1592,7 @@ URL:https://happeningnext.com/event/a-different-thread-crowes-pasture-eid3a
 END:VEVENT
 BEGIN:VEVENT
 UID:f54f6227b974@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270130T200000
 DTEND:20270130T220000
 SUMMARY:Evening at Dark Sky Observatory
@@ -1604,7 +1608,7 @@ URL:https://calendar.appstate.edu/event/evening-at-dark-sky-observatory-013
 END:VEVENT
 BEGIN:VEVENT
 UID:37f41ab153b0@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270131T130000
 DTEND:20270131T150000
 SUMMARY:University Tennis vs ETSU
@@ -1620,7 +1624,7 @@ URL:https://calendar.appstate.edu/event/appalachian-state-university-tennis
 END:VEVENT
 BEGIN:VEVENT
 UID:0d43b6761882@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270201T180000
 DTEND:20270201T200000
 SUMMARY:Alleghany Jubilee
@@ -1634,7 +1638,7 @@ URL:https://www.blueridgemusicnc.com/event/alleghany-jubilee/2027-02-01/
 END:VEVENT
 BEGIN:VEVENT
 UID:9ec00a6001a2@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270203T180000
 DTEND:20270203T200000
 SUMMARY:Guest Performance\, Ms. Jenny Gregoire\, Violin
@@ -1648,7 +1652,7 @@ URL:https://calendar.appstate.edu/event/guest-performance-ms-jenny-gregoire
 END:VEVENT
 BEGIN:VEVENT
 UID:6cb476f2cfb7@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270204T190000
 DTEND:20270204T210000
 SUMMARY:Weekly Jam Sessions at the Jones House
@@ -1663,7 +1667,7 @@ URL:https://www.blueridgemusicnc.com/event/weekly-jam-sessions-at-the-jones
 END:VEVENT
 BEGIN:VEVENT
 UID:c11b06307342@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270204T190000
 DTEND:20270204T210000
 SUMMARY:Smokey & Me: A Celebration of Smokey Robinson
@@ -1676,7 +1680,7 @@ URL:https://www.apptheatre.org/events-and-tickets/smokey-me
 END:VEVENT
 BEGIN:VEVENT
 UID:2f59d0f38f9d@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270205T000000
 DTEND:20270205T020000
 SUMMARY:Old Time Fiddler's Convention
@@ -1691,7 +1695,7 @@ URL:https://calendar.appstate.edu/event/old-time-fiddlers-convention-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:3249f146f866@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270205T120000
 DTEND:20270205T140000
 SUMMARY:Tennis vs UNC Asheville
@@ -1707,7 +1711,7 @@ URL:https://calendar.appstate.edu/event/appalachian-state-university-tennis
 END:VEVENT
 BEGIN:VEVENT
 UID:c43bde2b54cc@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270205T160000
 DTEND:20270205T180000
 SUMMARY:First Friday Art Crawl at the Turchin
@@ -1723,7 +1727,7 @@ URL:https://downtownboonenc.com/eventinfo/first-friday-art-crawl-at-the-tur
 END:VEVENT
 BEGIN:VEVENT
 UID:9d7165d684bb@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270205T160000
 DTEND:20270205T180000
 SUMMARY:Guided Gallery Tour
@@ -1737,7 +1741,7 @@ URL:https://calendar.appstate.edu/event/guided-gallery-tour-5020
 END:VEVENT
 BEGIN:VEVENT
 UID:f8853eb62adc@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270205T190000
 DTEND:20270205T210000
 SUMMARY:Phipps General Store Jam
@@ -1752,7 +1756,7 @@ URL:https://www.blueridgemusicnc.com/event/phipps-general-store-jam/2027-02
 END:VEVENT
 BEGIN:VEVENT
 UID:8728f5418e27@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270206T000000
 DTEND:20270206T020000
 SUMMARY:Old Time Fiddler's Convention
@@ -1767,7 +1771,7 @@ URL:https://calendar.appstate.edu/event/old-time-fiddlers-convention-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:4f99639339e5@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270206T110000
 DTEND:20270206T130000
 SUMMARY:Jam Sessions at the Barber Shop
@@ -1782,7 +1786,7 @@ URL:https://www.blueridgemusicnc.com/event/jam-sessions-at-the-barber-shop/
 END:VEVENT
 BEGIN:VEVENT
 UID:142161de935c@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270206T130000
 DTEND:20270206T150000
 SUMMARY:Men's Basketball vs Southern Miss
@@ -1798,7 +1802,7 @@ URL:https://calendar.appstate.edu/event/appalachian-state-university-mens-b
 END:VEVENT
 BEGIN:VEVENT
 UID:25e9acb1ea31@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270206T153000
 DTEND:20270206T173000
 SUMMARY:Women's Basketball vs MAC-SBC Challenge
@@ -1814,7 +1818,7 @@ URL:https://calendar.appstate.edu/event/appalachian-state-university-womens
 END:VEVENT
 BEGIN:VEVENT
 UID:891192c51104@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270206T190000
 DTEND:20270206T210000
 SUMMARY:Alleghany Jubilee
@@ -1828,7 +1832,7 @@ URL:https://www.blueridgemusicnc.com/event/alleghany-jubilee/2027-02-06/
 END:VEVENT
 BEGIN:VEVENT
 UID:12512c773d02@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270206T200000
 DTEND:20270206T220000
 SUMMARY:Presley Barker at Reeves Theater
@@ -1843,7 +1847,7 @@ URL:https://www.blueridgemusicnc.com/event/presley-barker-at-reeves-theater
 END:VEVENT
 BEGIN:VEVENT
 UID:1f0dbebb3e8a@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270207T100000
 DTEND:20270207T120000
 SUMMARY:Tennis vs Georgia State
@@ -1859,7 +1863,7 @@ URL:https://calendar.appstate.edu/event/appalachian-state-university-tennis
 END:VEVENT
 BEGIN:VEVENT
 UID:a5ec3ff06082@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270207T120000
 DTEND:20270207T140000
 SUMMARY:Graduate Recital - Molly Gibson
@@ -1871,7 +1875,7 @@ URL:https://calendar.appstate.edu/event/graduate-recital-molly-gibson
 END:VEVENT
 BEGIN:VEVENT
 UID:d5d32ac6c458@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270207T130000
 DTEND:20270207T150000
 SUMMARY:Sunday Song Sessions - The Wild Hares
@@ -1887,7 +1891,7 @@ URL:https://happeningnext.com/event/sunday-song-sessions-the-wild-hares-eid
 END:VEVENT
 BEGIN:VEVENT
 UID:618f3f59e9b6@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270207T140000
 DTEND:20270207T160000
 SUMMARY:Kruger Brothers Sunday Matinee
@@ -1901,7 +1905,7 @@ URL:https://www.blueridgemusicnc.com/event/kruger-brothers-sunday-matinee/
 END:VEVENT
 BEGIN:VEVENT
 UID:0d94345f1953@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270207T150000
 DTEND:20270207T170000
 SUMMARY:Wrestling vs Chattanooga
@@ -1917,7 +1921,7 @@ URL:https://calendar.appstate.edu/event/appalachian-state-university-wrestl
 END:VEVENT
 BEGIN:VEVENT
 UID:c372001f347e@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270207T160000
 DTEND:20270207T180000
 SUMMARY:Black History Month Concert
@@ -1930,7 +1934,7 @@ URL:https://calendar.appstate.edu/event/black-history-month-concert-958
 END:VEVENT
 BEGIN:VEVENT
 UID:0f7e2e2d1f05@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270208T180000
 DTEND:20270208T200000
 SUMMARY:Alleghany Jubilee
@@ -1944,7 +1948,7 @@ URL:https://www.blueridgemusicnc.com/event/alleghany-jubilee/2027-02-08/
 END:VEVENT
 BEGIN:VEVENT
 UID:32d624aaf07b@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270210T180000
 DTEND:20270210T200000
 SUMMARY:Jazz Combo Concert
@@ -1957,7 +1961,7 @@ URL:https://calendar.appstate.edu/event/jazz-combo-concert-7282
 END:VEVENT
 BEGIN:VEVENT
 UID:69476d9debee@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270210T183000
 DTEND:20270210T203000
 SUMMARY:Women's Basketball vs James Madison - Black Out | Stroll Night
@@ -1974,7 +1978,7 @@ URL:https://calendar.appstate.edu/event/appalachian-state-university-womens
 END:VEVENT
 BEGIN:VEVENT
 UID:5d7b457fd02f@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270210T190000
 DTEND:20270210T210000
 SUMMARY:International Fashion Show
@@ -1987,7 +1991,7 @@ URL:https://calendar.appstate.edu/event/international-fashion-show
 END:VEVENT
 BEGIN:VEVENT
 UID:a73b65044a96@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270211T180000
 DTEND:20270211T200000
 SUMMARY:Guest Lecture\; Innocents Project
@@ -1999,7 +2003,7 @@ URL:https://calendar.appstate.edu/event/guest-lecture-innocents-project
 END:VEVENT
 BEGIN:VEVENT
 UID:d814896651a5@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270211T190000
 DTEND:20270211T210000
 SUMMARY:Weekly Jam Sessions at the Jones House
@@ -2014,7 +2018,7 @@ URL:https://www.blueridgemusicnc.com/event/weekly-jam-sessions-at-the-jones
 END:VEVENT
 BEGIN:VEVENT
 UID:4e8be413e46c@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270211T200000
 DTEND:20270211T220000
 SUMMARY:Valentine's Concert with Todd Wright and Friends
@@ -2028,7 +2032,7 @@ URL:https://calendar.appstate.edu/event/valentines-concert-with-todd-wright
 END:VEVENT
 BEGIN:VEVENT
 UID:6a5afb9dfd3a@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270211T200000
 DTEND:20270211T220000
 SUMMARY:Zoso - The Ultimate Led Zeppelin Experience
@@ -2041,7 +2045,7 @@ URL:https://www.apptheatre.org/events-and-tickets/zoso-the-ultimate-led-zep
 END:VEVENT
 BEGIN:VEVENT
 UID:bd9bb01dfdce@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270212T110000
 DTEND:20270212T130000
 SUMMARY:Annual Sparta NC Chocolate Crawl
@@ -2058,7 +2062,7 @@ URL:https://happeningnext.com/event/annual-sparta-nc-chocolate-crawl-eid3a0
 END:VEVENT
 BEGIN:VEVENT
 UID:2060f8c60cb3@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270212T180000
 DTEND:20270212T200000
 SUMMARY:Second Friday CommUnity Square Dance
@@ -2073,7 +2077,7 @@ URL:https://www.blueridgemusicnc.com/event/second-friday-community-square-d
 END:VEVENT
 BEGIN:VEVENT
 UID:653530068c76@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270212T180000
 DTEND:20270212T200000
 SUMMARY:The Barter Players: Peter Pan
@@ -2086,7 +2090,7 @@ URL:https://www.apptheatre.org/events-and-tickets/barter-players-peter-pan
 END:VEVENT
 BEGIN:VEVENT
 UID:030928aa8f11@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270212T190000
 DTEND:20270212T210000
 SUMMARY:Phipps General Store Jam
@@ -2101,7 +2105,7 @@ URL:https://www.blueridgemusicnc.com/event/phipps-general-store-jam/2027-02
 END:VEVENT
 BEGIN:VEVENT
 UID:fd3280e6274d@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270212T200000
 DTEND:20270212T220000
 SUMMARY:Appalachian Road Show
@@ -2117,7 +2121,7 @@ URL:https://happeningnext.com/event/appalachian-road-show-eid3a0eb6km8i
 END:VEVENT
 BEGIN:VEVENT
 UID:d15cd650d1f4@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270212T200000
 DTEND:20270212T220000
 SUMMARY:Appalachian Roadshow
@@ -2131,7 +2135,7 @@ URL:https://www.blueridgemusicnc.com/event/appalachian-roadshow-2/
 END:VEVENT
 BEGIN:VEVENT
 UID:0bf8db3bfbd6@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270212T200000
 DTEND:20270212T220000
 SUMMARY:Guest Recital\, Innocents Project
@@ -2143,8 +2147,23 @@ DESCRIPTION:Music Humanities Recital Guest Recital\, Innocents Project The
 URL:https://calendar.appstate.edu/event/guest-recital-innocents-project
 END:VEVENT
 BEGIN:VEVENT
+UID:ee970d8dd72a@highcountryevents
+DTSTAMP:20261231T182005Z
+DTSTART:20270213T110000
+DTEND:20270213T130000
+SUMMARY:Jam Sessions at the Barber Shop
+LOCATION:The Drexel Barber Shop\, Drexel\, NC
+DESCRIPTION:One of the more quaint musical venues in the Blue Ridge region 
+ is the tiny Drexel Barber Shop in the little town of Drexel. The shop feat
+ ures a very informal jam session. Thursday\, Friday\, and Saturda\nSource:
+  Blue Ridge Music NC\nhttps://www.blueridgemusicnc.com/event/jam-sessions-
+ at-the-barber-shop/2027-02-13/
+URL:https://www.blueridgemusicnc.com/event/jam-sessions-at-the-barber-shop/
+ 2027-02-13/
+END:VEVENT
+BEGIN:VEVENT
 UID:4199a6a4c7cc@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270213T130000
 DTEND:20270213T150000
 SUMMARY:Men's Basketball vs Georgia Southern
@@ -2160,7 +2179,7 @@ URL:https://calendar.appstate.edu/event/appalachian-state-university-mens-b
 END:VEVENT
 BEGIN:VEVENT
 UID:2cd27ca818fa@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270213T153000
 DTEND:20270213T173000
 SUMMARY:Women's Basketball vs Coastal Carolina - Senior Day
@@ -2177,7 +2196,7 @@ URL:https://calendar.appstate.edu/event/appalachian-state-university-womens
 END:VEVENT
 BEGIN:VEVENT
 UID:814a4ece2121@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270213T170000
 DTEND:20270213T190000
 SUMMARY:Sunset at the Swinging Bridge
@@ -2192,7 +2211,7 @@ URL:https://grandfather.com/event/sunset-at-the-swinging-bridge/
 END:VEVENT
 BEGIN:VEVENT
 UID:7ace128be92e@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270213T190000
 DTEND:20270213T210000
 SUMMARY:The 1st Annual Chocolate Ball
@@ -2208,8 +2227,22 @@ URL:https://happeningnext.com/event/the-1st-annual-chocolate-ball-eid3a0egx
  ngq7
 END:VEVENT
 BEGIN:VEVENT
+UID:123106ea9987@highcountryevents
+DTSTAMP:20261231T182005Z
+DTSTART:20270213T190000
+DTEND:20270213T210000
+SUMMARY:Alleghany Jubilee
+LOCATION:Alleghany Jubilee\, Sparta\, NC
+DESCRIPTION:If you love to flatfoot\, clog\, square dance\, or just tap you
+ r foot to old-time mountain music\, the Alleghany Jubilee is where you wan
+ t to be! December 12/1 – Tuesday Potluck Supper (6 pm) 12/5 – Yates\nSourc
+ e: Blue Ridge Music NC\nhttps://www.blueridgemusicnc.com/event/alleghany-j
+ ubilee/2027-02-13/
+URL:https://www.blueridgemusicnc.com/event/alleghany-jubilee/2027-02-13/
+END:VEVENT
+BEGIN:VEVENT
 UID:79f40f2f629f@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270214T143000
 DTEND:20270214T163000
 SUMMARY:Wrestling vs Davidson
@@ -2225,7 +2258,7 @@ URL:https://calendar.appstate.edu/event/appalachian-state-university-wrestl
 END:VEVENT
 BEGIN:VEVENT
 UID:b6af1790f07c@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270215T090000
 DTEND:20270215T110000
 SUMMARY:Art & Design Expo- Juried Student Art Exhibition
@@ -2241,7 +2274,7 @@ URL:https://calendar.appstate.edu/event/art-design-expo-juried-student-art-
 END:VEVENT
 BEGIN:VEVENT
 UID:5ae1a50a1b03@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270216T090000
 DTEND:20270216T110000
 SUMMARY:Art & Design Expo- Juried Student Art Exhibition
@@ -2257,7 +2290,7 @@ URL:https://calendar.appstate.edu/event/art-design-expo-juried-student-art-
 END:VEVENT
 BEGIN:VEVENT
 UID:ca60d26a29e6@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270216T180000
 DTEND:20270216T200000
 SUMMARY:Brass Ensembles Concert
@@ -2270,7 +2303,7 @@ URL:https://calendar.appstate.edu/event/brass-ensembles-concert-6614
 END:VEVENT
 BEGIN:VEVENT
 UID:6301c2b3500c@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270217T090000
 DTEND:20270217T110000
 SUMMARY:Art & Design Expo- Juried Student Art Exhibition
@@ -2286,7 +2319,7 @@ URL:https://calendar.appstate.edu/event/art-design-expo-juried-student-art-
 END:VEVENT
 BEGIN:VEVENT
 UID:882da8416ae1@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270217T200000
 DTEND:20270217T220000
 SUMMARY:Jazz Ensemble I Concert
@@ -2298,7 +2331,7 @@ URL:https://calendar.appstate.edu/event/jazz-ensemble-i-concert
 END:VEVENT
 BEGIN:VEVENT
 UID:26b024d62503@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270218T183000
 DTEND:20270218T203000
 SUMMARY:Men's Basketball vs Marshall
@@ -2314,7 +2347,7 @@ URL:https://calendar.appstate.edu/event/appalachian-state-university-mens-b
 END:VEVENT
 BEGIN:VEVENT
 UID:26a668a7128e@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270218T190000
 DTEND:20270218T210000
 SUMMARY:Old-Time Jam at the Jones House
@@ -2329,7 +2362,7 @@ URL:https://downtownboonenc.com/eventinfo/old-time-jam-at-the-jones-house/2
 END:VEVENT
 BEGIN:VEVENT
 UID:e4371d63f06b@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270218T200000
 DTEND:20270218T220000
 SUMMARY:Appalachian Wind Ensemble and Appalachian Symphony Band Concert
@@ -2343,7 +2376,7 @@ URL:https://calendar.appstate.edu/event/appalachian-wind-ensemble-and-appal
 END:VEVENT
 BEGIN:VEVENT
 UID:45ac71059d74@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270219T103000
 DTEND:20270219T123000
 SUMMARY:R2@App Town Hall
@@ -2354,7 +2387,7 @@ URL:https://calendar.appstate.edu/event/r2app-town-hall-4347
 END:VEVENT
 BEGIN:VEVENT
 UID:604b635bfb29@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270219T190000
 DTEND:20270219T210000
 SUMMARY:The String Queens
@@ -2367,7 +2400,7 @@ URL:https://www.apptheatre.org/events-and-tickets/the-string-queens
 END:VEVENT
 BEGIN:VEVENT
 UID:957ca304c17f@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270219T200000
 DTEND:20270219T220000
 SUMMARY:Appalachian Symphony Orchestra
@@ -2382,7 +2415,7 @@ URL:https://calendar.appstate.edu/event/appalachian-symphony-orchestra-2418
 END:VEVENT
 BEGIN:VEVENT
 UID:2f4a9a49295c@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270220T190000
 DTEND:20270220T210000
 SUMMARY:Harlem Quartet
@@ -2395,7 +2428,7 @@ URL:https://www.apptheatre.org/events-and-tickets/harlem-quartet
 END:VEVENT
 BEGIN:VEVENT
 UID:bcab164745d4@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270221T110000
 DTEND:20270221T130000
 SUMMARY:Tennis vs Kennesaw State
@@ -2411,7 +2444,7 @@ URL:https://calendar.appstate.edu/event/appalachian-state-university-tennis
 END:VEVENT
 BEGIN:VEVENT
 UID:1b3f7ff5647d@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270221T180000
 DTEND:20270221T200000
 SUMMARY:Flute Studio Guest - Dr. Shanna Pranaitis
@@ -2424,7 +2457,7 @@ URL:https://calendar.appstate.edu/event/flute-studio-guest-dr-shanna-pranai
 END:VEVENT
 BEGIN:VEVENT
 UID:117ddab0a3d1@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270224T140000
 DTEND:20270224T160000
 SUMMARY:Ranger Workshop - Winter Tracks\, Trails\, and Scat
@@ -2439,7 +2472,7 @@ URL:https://events.dncr.nc.gov/event/ranger-workshop-winter-tracks-trails-a
 END:VEVENT
 BEGIN:VEVENT
 UID:429ed9443e42@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270224T190000
 DTEND:20270224T210000
 SUMMARY:The White Snake
@@ -2454,7 +2487,7 @@ URL:https://calendar.appstate.edu/event/the-white-snake
 END:VEVENT
 BEGIN:VEVENT
 UID:6fcfc7f39a09@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270224T200000
 DTEND:20270224T220000
 SUMMARY:Room Full of Teeth\, Barbara and Lawrence Freiman Guest Artist Resi
@@ -2471,7 +2504,7 @@ URL:https://calendar.appstate.edu/event/room-full-of-teeth-barbara-and-lawr
 END:VEVENT
 BEGIN:VEVENT
 UID:821220b2ad5f@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270225T170000
 DTEND:20270225T190000
 SUMMARY:Art & Design Expo- Juried Student Art Exhibition Reception
@@ -2487,7 +2520,7 @@ URL:https://calendar.appstate.edu/event/art-design-expo-juried-student-art-
 END:VEVENT
 BEGIN:VEVENT
 UID:edeac892d226@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270225T190000
 DTEND:20270225T210000
 SUMMARY:Old-Time Jam at the Jones House
@@ -2502,7 +2535,7 @@ URL:https://downtownboonenc.com/eventinfo/old-time-jam-at-the-jones-house/2
 END:VEVENT
 BEGIN:VEVENT
 UID:ee61be65b329@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270225T190000
 DTEND:20270225T210000
 SUMMARY:The White Snake
@@ -2517,7 +2550,7 @@ URL:https://calendar.appstate.edu/event/the-white-snake
 END:VEVENT
 BEGIN:VEVENT
 UID:706a62675175@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270225T190000
 DTEND:20270225T210000
 SUMMARY:Solas
@@ -2530,7 +2563,7 @@ URL:https://www.apptheatre.org/events-and-tickets/solas
 END:VEVENT
 BEGIN:VEVENT
 UID:281abf6b9671@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270225T200000
 DTEND:20270225T220000
 SUMMARY:Voice Area Student Recital\, French Chanson
@@ -2544,7 +2577,7 @@ URL:https://calendar.appstate.edu/event/voice-area-student-recital-french-c
 END:VEVENT
 BEGIN:VEVENT
 UID:8c33400a3253@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270226T180000
 DTEND:20270226T200000
 SUMMARY:Student Recital - Ellie Kontogiorgos\, voice
@@ -2557,7 +2590,7 @@ URL:https://calendar.appstate.edu/event/student-recital-ellie-kontogiorgos-
 END:VEVENT
 BEGIN:VEVENT
 UID:a219e3ed676a@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270226T183000
 DTEND:20270226T203000
 SUMMARY:Men's Basketball vs James Madison
@@ -2573,7 +2606,7 @@ URL:https://calendar.appstate.edu/event/appalachian-state-university-mens-b
 END:VEVENT
 BEGIN:VEVENT
 UID:4c073ff61637@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270226T190000
 DTEND:20270226T210000
 SUMMARY:The White Snake
@@ -2588,7 +2621,7 @@ URL:https://calendar.appstate.edu/event/the-white-snake
 END:VEVENT
 BEGIN:VEVENT
 UID:4f40a924f515@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270226T200000
 DTEND:20270226T220000
 SUMMARY:Student Recital - Quinn Keller and Kai Crowe\, voice
@@ -2601,8 +2634,23 @@ URL:https://calendar.appstate.edu/event/student-recital-quinn-keller-and-ka
  i-crowe-voice
 END:VEVENT
 BEGIN:VEVENT
+UID:264936212d1c@highcountryevents
+DTSTAMP:20261231T182005Z
+DTSTART:20270227T193000
+DTEND:20270227T213000
+SUMMARY:Chris Botti
+LOCATION:Schaefer Center for the Performing Arts\, App State\, Boone\, NC
+DESCRIPTION:Grammy-winning trumpeter Chris Botti has been one of the most p
+ opular instrumentalists in the world for nearly three decades\; he’s colla
+ borated with some of the biggest superstars on the planet\, including Stin
+ g\, Paul Simon\, Barbra Streisand\, Lady Gaga\, Tony Bennett\, Frank Sinat
+ ra\, Aretha Franklin\, B\nSource: App State\nhttps://calendar.appstate.edu
+ /event/chris-botti
+URL:https://calendar.appstate.edu/event/chris-botti
+END:VEVENT
+BEGIN:VEVENT
 UID:bf864fd5ee40@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270304T190000
 DTEND:20270304T210000
 SUMMARY:Old-Time Jam at the Jones House
@@ -2617,7 +2665,7 @@ URL:https://downtownboonenc.com/eventinfo/old-time-jam-at-the-jones-house/2
 END:VEVENT
 BEGIN:VEVENT
 UID:cf42e55cf8c6@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270305T160000
 DTEND:20270305T180000
 SUMMARY:First Friday Art Crawl at the Turchin
@@ -2633,7 +2681,7 @@ URL:https://downtownboonenc.com/eventinfo/first-friday-art-crawl-at-the-tur
 END:VEVENT
 BEGIN:VEVENT
 UID:2c55c25c0126@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270305T180000
 DTEND:20270305T200000
 SUMMARY:The Man from Snowy River
@@ -2645,7 +2693,7 @@ URL:https://www.apptheatre.org/events-and-tickets/man-from-snowy-river
 END:VEVENT
 BEGIN:VEVENT
 UID:2485ceadead5@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270311T190000
 DTEND:20270311T210000
 SUMMARY:Old-Time Jam at the Jones House
@@ -2660,7 +2708,7 @@ URL:https://downtownboonenc.com/eventinfo/old-time-jam-at-the-jones-house/2
 END:VEVENT
 BEGIN:VEVENT
 UID:1200062e1fad@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270311T190000
 DTEND:20270311T210000
 SUMMARY:Jeff Little Trio
@@ -2673,7 +2721,7 @@ URL:https://www.apptheatre.org/events-and-tickets/jeff-littletrio
 END:VEVENT
 BEGIN:VEVENT
 UID:ce03356f9d7f@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270313T090000
 DTEND:20270313T110000
 SUMMARY:Youth Climate Summit 2027
@@ -2687,7 +2735,7 @@ URL:https://grandfather.com/event/youth-climate-summit-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:dd41e7bf7657@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270318T190000
 DTEND:20270318T210000
 SUMMARY:Old-Time Jam at the Jones House
@@ -2702,7 +2750,7 @@ URL:https://downtownboonenc.com/eventinfo/old-time-jam-at-the-jones-house/2
 END:VEVENT
 BEGIN:VEVENT
 UID:403b6c6ccc4b@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270320T064000
 DTEND:20270320T084000
 SUMMARY:Sunrise at the Swinging Bridge
@@ -2717,7 +2765,7 @@ URL:https://grandfather.com/event/sunrise-at-the-swinging-bridge-3/
 END:VEVENT
 BEGIN:VEVENT
 UID:651cdbd23353@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270320T200000
 DTEND:20270320T220000
 SUMMARY:Chris Jones & the Night Drivers
@@ -2734,7 +2782,7 @@ URL:https://happeningnext.com/event/chris-jones-andamp-the-night-drivers-ei
 END:VEVENT
 BEGIN:VEVENT
 UID:69c340d2eaa7@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270323T190000
 DTEND:20270323T210000
 SUMMARY:Old Gods of Appalachia
@@ -2746,19 +2794,19 @@ URL:https://www.apptheatre.org/events-and-tickets/ogoa27
 END:VEVENT
 BEGIN:VEVENT
 UID:3172063f234a@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270324T130000
 DTEND:20270324T150000
 SUMMARY:The Met Live in HD: Silent Night
 LOCATION:Appalachian Theatre\, 559 W King St\, Boone\, NC
 DESCRIPTION:Music by Kevin Puts | Libretto by Mark CampbellA Met Opera Live
-  in HD Presentation\nSource: Appalachian Theatre\nhttps://www.apptheatre.o
- rg/events-and-tickets/met-live-silentnight
+  in HD Encore Presentation\nSource: Appalachian Theatre\nhttps://www.appth
+ eatre.org/events-and-tickets/met-live-silentnight
 URL:https://www.apptheatre.org/events-and-tickets/met-live-silentnight
 END:VEVENT
 BEGIN:VEVENT
 UID:f5ffe89f013b@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270325T190000
 DTEND:20270325T210000
 SUMMARY:Old-Time Jam at the Jones House
@@ -2773,12 +2821,12 @@ URL:https://downtownboonenc.com/eventinfo/old-time-jam-at-the-jones-house/2
 END:VEVENT
 BEGIN:VEVENT
 UID:8e7e5e3354d1@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270327T200000
 DTEND:20270327T220000
 SUMMARY:Feng E - Teen Uke Sensation from Taiwan
-LOCATION:Muddy Creek Cafe and Music Hall Sparta\, 60 South Main\,Sparta\, N
- orth Carolina\, Sparta\, NC
+LOCATION:Muddy Creek Cafe and Music Hall Sparta\, 60 South Main\,Sparta\,NC
+ \,United States\, Sparta\, NC
 DESCRIPTION:Feng E’s performances are dazzling\, energetic\, and unforgetta
  ble. Earlier this year\, he was a sensation at the International Ukulele F
  estival in Denver\, and last year he wowed audiences up and down the West 
@@ -2790,7 +2838,7 @@ URL:https://happeningnext.com/event/feng-e-teen-uke-sensation-from-taiwan-e
 END:VEVENT
 BEGIN:VEVENT
 UID:b7797edab7fb@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270401T190000
 DTEND:20270401T210000
 SUMMARY:Old-Time Jam at the Jones House
@@ -2805,7 +2853,7 @@ URL:https://downtownboonenc.com/eventinfo/old-time-jam-at-the-jones-house/2
 END:VEVENT
 BEGIN:VEVENT
 UID:aa9a9cb50c2f@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270402T160000
 DTEND:20270402T180000
 SUMMARY:First Friday Art Crawl at the Turchin
@@ -2821,7 +2869,7 @@ URL:https://downtownboonenc.com/eventinfo/first-friday-art-crawl-at-the-tur
 END:VEVENT
 BEGIN:VEVENT
 UID:39536a4611e7@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270408T190000
 DTEND:20270408T210000
 SUMMARY:Old-Time Jam at the Jones House
@@ -2836,7 +2884,7 @@ URL:https://downtownboonenc.com/eventinfo/old-time-jam-at-the-jones-house/2
 END:VEVENT
 BEGIN:VEVENT
 UID:795216ec5a9e@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270415T190000
 DTEND:20270415T210000
 SUMMARY:Old-Time Jam at the Jones House
@@ -2851,7 +2899,7 @@ URL:https://downtownboonenc.com/eventinfo/old-time-jam-at-the-jones-house/2
 END:VEVENT
 BEGIN:VEVENT
 UID:2d378235528b@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270417T190000
 DTEND:20270417T210000
 SUMMARY:Turtle Island Quartet
@@ -2863,7 +2911,7 @@ URL:https://www.apptheatre.org/events-and-tickets/turtle-island-quartet
 END:VEVENT
 BEGIN:VEVENT
 UID:ded48eae5d4f@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270422T190000
 DTEND:20270422T210000
 SUMMARY:Old-Time Jam at the Jones House
@@ -2878,7 +2926,7 @@ URL:https://downtownboonenc.com/eventinfo/old-time-jam-at-the-jones-house/2
 END:VEVENT
 BEGIN:VEVENT
 UID:7d4a721f2cea@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270429T190000
 DTEND:20270429T210000
 SUMMARY:Old-Time Jam at the Jones House
@@ -2893,7 +2941,7 @@ URL:https://downtownboonenc.com/eventinfo/old-time-jam-at-the-jones-house/2
 END:VEVENT
 BEGIN:VEVENT
 UID:9061c2533ed7@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270506T190000
 DTEND:20270506T210000
 SUMMARY:Old-Time Jam at the Jones House
@@ -2908,7 +2956,7 @@ URL:https://downtownboonenc.com/eventinfo/old-time-jam-at-the-jones-house/2
 END:VEVENT
 BEGIN:VEVENT
 UID:a15e732c4798@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270507T160000
 DTEND:20270507T180000
 SUMMARY:First Friday Art Crawl at the Turchin
@@ -2923,8 +2971,24 @@ URL:https://downtownboonenc.com/eventinfo/first-friday-art-crawl-at-the-tur
  chin/2027-05-07/
 END:VEVENT
 BEGIN:VEVENT
+UID:c846d30e7e1d@highcountryevents
+DTSTAMP:20261231T182005Z
+DTSTART:20270508T100000
+DTEND:20270508T120000
+SUMMARY:Adult Field Course: Service-Learning Course: Managing Non-native Sp
+ ecies
+LOCATION:Grandfather Mountain\, 2050 Blowing Rock Highway\, Linville\, NC\,
+  28646\, United States
+DESCRIPTION:Join us to learn about non-native invasive species that can thr
+ eaten our native flora and fauna and see different management strategies i
+ n action. After exploring the techniques Grandfather Mountain N\nSource: G
+ randfather Mountain\nhttps://grandfather.com/event/service-learning-nonnat
+ ive-species/
+URL:https://grandfather.com/event/service-learning-nonnative-species/
+END:VEVENT
+BEGIN:VEVENT
 UID:bc5ebe4de2dc@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270513T190000
 DTEND:20270513T210000
 SUMMARY:Old-Time Jam at the Jones House
@@ -2939,7 +3003,7 @@ URL:https://downtownboonenc.com/eventinfo/old-time-jam-at-the-jones-house/2
 END:VEVENT
 BEGIN:VEVENT
 UID:ecdd776cf40a@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270520T190000
 DTEND:20270520T210000
 SUMMARY:Old-Time Jam at the Jones House
@@ -2954,7 +3018,7 @@ URL:https://downtownboonenc.com/eventinfo/old-time-jam-at-the-jones-house/2
 END:VEVENT
 BEGIN:VEVENT
 UID:800038c1f9f6@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270527T190000
 DTEND:20270527T210000
 SUMMARY:Old-Time Jam at the Jones House
@@ -2968,8 +3032,23 @@ URL:https://downtownboonenc.com/eventinfo/old-time-jam-at-the-jones-house/2
  027-05-27/
 END:VEVENT
 BEGIN:VEVENT
+UID:6afd8234a921@highcountryevents
+DTSTAMP:20261231T182005Z
+DTSTART:20270730T093000
+DTEND:20270730T113000
+SUMMARY:Educator Workshop: WILD About Bears
+LOCATION:Grandfather Mountain\, 2050 Blowing Rock Highway\, Linville\, NC\,
+  28646\, United States
+DESCRIPTION:This workshop is open to individuals studying for the NC Enviro
+ nmental Education Certification or those needing CE Credits to maintain th
+ eir certification and will focus on bears in North Carolina. Ho\nSource: G
+ randfather Mountain\nhttps://grandfather.com/event/educator-workshop-wild-
+ about-bear/
+URL:https://grandfather.com/event/educator-workshop-wild-about-bear/
+END:VEVENT
+BEGIN:VEVENT
 UID:bb02f100d892@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20270807T055000
 DTEND:20270807T075000
 SUMMARY:Sunrise at the Swinging Bridge
@@ -2983,8 +3062,55 @@ DESCRIPTION:To celebrate the 75th Anniversary of the Mile High Swinging Bri
 URL:https://grandfather.com/event/sunrise-at-the-swinging-bridge-4/
 END:VEVENT
 BEGIN:VEVENT
+UID:3b22c87ebdda@highcountryevents
+DTSTAMP:20261231T182005Z
+DTSTART:20270812T130000
+DTEND:20270812T150000
+SUMMARY:Adult Field Course: Botanical Paper — Heller's Blazing Star
+LOCATION:Grandfather Mountain\, 2050 Blowing Rock Highway\, Linville\, NC\,
+  28646\, United States
+DESCRIPTION:Home to one of the few remaining populations of Heller’s blazin
+ g star (Liatris helleri)\, you can still see this federally threatened pla
+ nt on Grandfather Mountain. Creating this plant in paper gives y\nSource: 
+ Grandfather Mountain\nhttps://grandfather.com/event/adult-field-course-bot
+ anical-paper-hellers-blazing-star/
+URL:https://grandfather.com/event/adult-field-course-botanical-paper-heller
+ s-blazing-star/
+END:VEVENT
+BEGIN:VEVENT
+UID:e882d344d9c3@highcountryevents
+DTSTAMP:20261231T182005Z
+DTSTART:20270821T100000
+DTEND:20270821T120000
+SUMMARY:Adult Field Course: Exploring Natural Communities of Grandfather Mo
+ untain
+LOCATION:Grandfather Mountain\, 2050 Blowing Rock Highway\, Linville\, NC\,
+  28646\, United States
+DESCRIPTION:Join us for an in-depth exploration of the natural community ty
+ pes found on Grandfather Mountain. In this class\, you’ll learn to recogni
+ ze distinct habitats by studying their characteristic flora\, fau\nSource:
+  Grandfather Mountain\nhttps://grandfather.com/event/adult-field-course-na
+ tural-communities/
+URL:https://grandfather.com/event/adult-field-course-natural-communities/
+END:VEVENT
+BEGIN:VEVENT
+UID:3125306ea247@highcountryevents
+DTSTAMP:20261231T182005Z
+DTSTART:20270918T093000
+DTEND:20270918T113000
+SUMMARY:Educator Workshop: WILD About Elk
+LOCATION:Grandfather Mountain\, 2050 Blowing Rock Highway\, Linville\, NC\,
+  28646\, United States
+DESCRIPTION:This workshop is open to individuals studying for the NC Enviro
+ nmental Education Certification or those needing CE Credits to maintain th
+ eir certification and will focus on elk in North Carolina. Host\nSource: G
+ randfather Mountain\nhttps://grandfather.com/event/educator-workshop-wild-
+ about-elk/
+URL:https://grandfather.com/event/educator-workshop-wild-about-elk/
+END:VEVENT
+BEGIN:VEVENT
 UID:c5ce2f8bf3f4@highcountryevents
-DTSTAMP:20261229T182605Z
+DTSTAMP:20261231T182005Z
 DTSTART:20271001T180000
 DTEND:20271001T200000
 SUMMARY:Sunset at the Swinging Bridge
