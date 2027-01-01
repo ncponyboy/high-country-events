@@ -1,83 +1,6 @@
 {
   "events": [
     {
-      "id": "8f92c178b5fe",
-      "title": "Weekly Jam Sessions at the Jones House",
-      "date": "2026-12-31T19:00:00",
-      "location": "Jones House Cultural Center, Boone, NC",
-      "description": "Every Thursday evening from 7-10 PM, join local and visiting musicians at the Jones House for an old-time jam session. Bring your banjo, fiddle, guitar, mandolin \u2013 or whatever old-time acoustic instru",
-      "source": "Blue Ridge Music NC",
-      "url": "https://www.blueridgemusicnc.com/event/weekly-jam-sessions-at-the-jones-house/2026-12-31/",
-      "latitude": 36.2186447,
-      "longitude": -81.6830501
-    },
-    {
-      "id": "abc202956aa3",
-      "title": "New Year\u2019s Eve @ The AppTheatre: When Harry Met Sally (1989)",
-      "date": "2026-12-31T19:30:00.626000",
-      "location": "Appalachian Theatre, 559 W King St, Boone, NC",
-      "description": "Dress to impress-Old Hollywood Style! Think glamorous dresses, sharp suits & red carpet flair. Dressing up is encouraged but not required, we just want you to come celebrate with us!!",
-      "source": "Appalachian Theatre",
-      "url": "https://www.apptheatre.org/events-and-tickets/nye-27-whms",
-      "latitude": 36.2157,
-      "longitude": -81.6752
-    },
-    {
-      "id": "e3a595557f07",
-      "title": "Bobs Creek First Day Hike",
-      "date": "2027-01-01T09:00:00",
-      "location": "Bobs Creek State Natural Area",
-      "description": "Happy First Day Hikes! Come out to Profile Trailhead and grab a trail work scavenger hunt to complete while hiking 0.5 miles out onto Profile Trail. Can you spot all the trail work pictured on your scavenger hunt? Check off all the boxes and get a First Day Hike sticker! This self-guided hike will be 1 mile total, please dress appropriately for the weather. 4198 N.C. 105 N. Banner Elk, NC 28604",
-      "source": "NC State Parks",
-      "url": "https://events.dncr.nc.gov/event/bobs-creek-first-day-hike",
-      "latitude": 35.552086,
-      "longitude": -81.953
-    },
-    {
-      "id": "05599b2b02e4",
-      "title": "1st Day Hike",
-      "date": "2027-01-01T10:00:00",
-      "location": "Rendezvous Mountain",
-      "description": "Forest Ridge Trail Hike Get outdoors on the first day of the year and enjoy a short hike on the Forest Ridge Trail. After this nature hike you can enjoy the view from the parking area or take another ",
-      "source": "NC State Parks",
-      "url": "https://events.dncr.nc.gov/event/1st-day-hike-2486",
-      "latitude": 36.225483,
-      "longitude": -81.293032
-    },
-    {
-      "id": "6a8027307676",
-      "title": "First Day Hike: Hike to Big Bear Trail",
-      "date": "2027-01-01T11:00:00",
-      "location": "South Mountains State Park - Jacob Fork Access and Visitor Center",
-      "description": "Join Ranger Ethan for a New Years hike to Big Bear Trail. This hike will be about 1.5 mile moderate difficulty round trip hike. Be prepared for cold weather with proper attire.",
-      "source": "NC State Parks",
-      "url": "https://events.dncr.nc.gov/event/first-day-hike-hike-to-big-bear-trail",
-      "latitude": 35.60291,
-      "longitude": -81.628874
-    },
-    {
-      "id": "46989fa9cd2b",
-      "title": "First Day Hike",
-      "date": "2027-01-01T13:00:00",
-      "location": "New River State Park - Wagoner Access",
-      "description": "Join a Park Ranger on January 1st, 2027 to kick off the New Year outdoors with a hike!",
-      "source": "NC State Parks",
-      "url": "https://events.dncr.nc.gov/event/frist-day-hike",
-      "latitude": 36.415811,
-      "longitude": -81.387178
-    },
-    {
-      "id": "8b9620e834bb",
-      "title": "John Feazell",
-      "date": "2027-01-01T14:00:00",
-      "location": "Old Barn Winery, 2152 Beaver Creek School Rd, West Jefferson, NC",
-      "description": "John Feazell is at Old Barn Winery in West Jefferson on Friday, Jan 1, 2\u20135 PM.",
-      "source": "High Country Events NC",
-      "url": "https://highcountryeventsnc.com/events/john-feazell-2027-01-01",
-      "latitude": 36.4034,
-      "longitude": -81.4929
-    },
-    {
       "id": "267973a89bdf",
       "title": "First Friday Art Crawl",
       "date": "2027-01-01T17:00:00",
@@ -408,6 +331,17 @@
       "longitude": -81.5956692
     },
     {
+      "id": "93584d7c3367",
+      "title": "Breaking Up Christmas",
+      "date": "2027-01-08T18:00:00",
+      "location": "Phipps General Store, Lansing, NC",
+      "description": "Phipps General Store in Lansing, NC (Ashe County) is hosting Breaking Up Christmas, an annual tradition held shortly after the holidays. Bring a snack or dish to share. Bring your instrument to jam. A",
+      "source": "Blue Ridge Music NC",
+      "url": "https://www.blueridgemusicnc.com/event/breaking-up-christmas/",
+      "latitude": 36.504961,
+      "longitude": -81.448992
+    },
+    {
       "id": "650372d2978e",
       "title": "Phipps General Store Jam",
       "date": "2027-01-08T19:00:00",
@@ -441,15 +375,15 @@
       "longitude": -81.6045213
     },
     {
-      "id": "5ea1b21325af",
+      "id": "f6fff4e34c50",
       "title": "Opening Reception for \"Winter Wanderland\" Exhibit",
       "date": "2027-01-09T14:00:00",
-      "location": "Ashe Arts Center, West Jefferson, NC",
+      "location": "Ashe Arts Center, 303 School Ave, West Jefferson, NC, 28694, United States",
       "description": "Join us for the Opening Reception for Winter Wanderland, our new exhibition in the gallery at the Ashe Arts Center. Saturday, January 9th, 2 pm \u2013 4 pm This exhibit showcases local and regional artist\u2019s depictions and interpretations of the natural world. You are invited to join us for the Opening Reception at the gallery in downtown West Jefferson for a first look at the artwork, good company, and refreshments. Exhibit Dates: January 7 \u2013 February 6",
-      "source": "High Country Events NC",
-      "url": "https://highcountryeventsnc.com/events/opening-reception-for-winter-wanderland-exhibit-2027-01-09",
-      "latitude": 36.4034,
-      "longitude": -81.4929
+      "source": "Ashe County Arts",
+      "url": "https://ashecountyarts.org/event/wander/",
+      "latitude": 36.4013,
+      "longitude": -81.4874
     },
     {
       "id": "b742996278f9",
@@ -606,15 +540,15 @@
       "longitude": -81.448992
     },
     {
-      "id": "3025eb47a54a",
+      "id": "95c771c274b5",
       "title": "580 WKSK LIVE Old Time and Bluegrass Show Radio Show: Surefire Bluegrass Band",
       "date": "2027-01-16T11:00:00",
-      "location": "Ashe Civic Center, West Jefferson, NC",
+      "location": "Ashe Civic Center, 962 Mt Jefferson Rd, West Jefferson, NC, 28694, United States",
       "description": "Surefire Bluegrass Band WKSK\u2019S Old Time and Bluegrass Show Returns LIVE to the Ashe Civic Center! \u201cJust a little after eleven\u201d Featuring Surefire Bluegrass Band with Host Tom Hartman Free & Open to the Public, 11 AM Donations Appreciated We\u2019re excited to host the Old Time and Bluegrass Radio Show at the Ashe Civic Center once a month on Saturday morning at 11 AM. This event is free and open to the public, with donations gratefully accepted. The Ashe Civic Center has accessible parking and seatin",
-      "source": "High Country Events NC",
-      "url": "https://highcountryeventsnc.com/events/580-wksk-live-old-time-and-bluegrass-show-radio-show-surefire-bluegrass-band-202",
-      "latitude": 36.4034,
-      "longitude": -81.4929
+      "source": "Ashe County Arts",
+      "url": "https://ashecountyarts.org/event/580-wksk-live-old-time-and-bluegrass-show-radio-show-surefire-bluegrass-band/",
+      "latitude": 36.4013,
+      "longitude": -81.4874
     },
     {
       "id": "0d5eedac7b54",
@@ -705,15 +639,15 @@
       "longitude": -81.1211449
     },
     {
-      "id": "d9d7e94280ee",
+      "id": "23adce2dab7a",
       "title": "Martin Luther King Day Celebration",
       "date": "2027-01-18T19:00:00",
-      "location": "Ashe Arts Center, West Jefferson, NC",
+      "location": "Ashe Arts Center, 303 School Ave, West Jefferson, NC, 28694, United States",
       "description": "January 18, 7 PM, Ashe Arts Center The Ashe County Arts Council will sponsor a community celebration in honor of Dr. Martin Luther King at 7 PM on Monday, January 18th at the Ashe Arts Center in West Jefferson. The celebration will highlight the message of Dr. King and his teachings of peace, unity and equality in our society. The program will include excerpts from letters and writings of Dr. King as well as keynote speaker Donna Washington. This event is free and open to the public. Special tha",
-      "source": "High Country Events NC",
-      "url": "https://highcountryeventsnc.com/events/martin-luther-king-day-celebration-2027-01-18",
-      "latitude": 36.4034,
-      "longitude": -81.4929
+      "source": "Ashe County Arts",
+      "url": "https://ashecountyarts.org/event/mlk/",
+      "latitude": 36.4013,
+      "longitude": -81.4874
     },
     {
       "id": "d9d71b5b0027",
@@ -936,15 +870,15 @@
       "longitude": -81.6752
     },
     {
-      "id": "ec354ac9fcf0",
+      "id": "abd4df4e2e9a",
       "title": "Ed Perzel Chamber Music Series: Appalachian State Faculty Ensemble",
       "date": "2027-01-24T14:30:00",
-      "location": "Ashe Arts Center, West Jefferson, NC",
+      "location": "Ashe Arts Center, 303 School Ave, West Jefferson, NC, 28694, United States",
       "description": "The Ed Perzel Chamber Music Series Presents: Appalachian State Faculty EnsembleSunday, January 24th2:30 PMAshe Arts Center Tickets: $18.50 Adult, $7.50 StudentSeating is General Admission Get Tickets The Appalachian State University Hayes School of Music Faculty Ensemble returns to the Ashe Arts Center for a delightful winter afternoon of chamber music. This group, a favorite of the series, brings together talented faculty members for a cozy performance in an intimate setting. Expect an afternoo",
-      "source": "High Country Events NC",
-      "url": "https://highcountryeventsnc.com/events/ed-perzel-chamber-music-series-appalachian-state-faculty-ensemble-2027-01-24",
-      "latitude": 36.4034,
-      "longitude": -81.4929
+      "source": "Ashe County Arts",
+      "url": "https://ashecountyarts.org/event/ed-perzel-chamber-music-series-appalachian-state-faculty-ensemble/",
+      "latitude": 36.4013,
+      "longitude": -81.4874
     },
     {
       "id": "8377a693c1e0",
@@ -1222,6 +1156,17 @@
       "longitude": -81.684911
     },
     {
+      "id": "cf74ec29697e",
+      "title": "Vaya Health Training @ Ashe County Public Library",
+      "date": "2027-02-04T10:30:00",
+      "location": "Appalachian Regional Library, 148 Library Dr, West Jefferson, NC",
+      "description": "The topic for this month's training is \"Personality Disorders: Reaction to Interaction.\" Vaya\u2019s Geriatric and Adult Mental Health Specialty Team (GAMHST) offers education for professionals, family caregivers and the community. All Vaya Health trainings are free and accredited through the NC Division of Health Service Regulation which awards one contact hour for each hour of training. All sessions are co-sponsored by Ashe County Public Library and are open to the public.",
+      "source": "High Country Events NC",
+      "url": "https://highcountryeventsnc.com/events/vaya-health-training-ashe-county-public-library-2027-02-04",
+      "latitude": 36.4034,
+      "longitude": -81.4929
+    },
+    {
       "id": "6cb476f2cfb7",
       "title": "Weekly Jam Sessions at the Jones House",
       "date": "2027-02-04T19:00:00",
@@ -1244,15 +1189,15 @@
       "longitude": -81.6752
     },
     {
-      "id": "2f59d0f38f9d",
-      "title": "Old Time Fiddler's Convention",
+      "id": "8d8e9acf9bee",
+      "title": "Appalachian State Old-Time Fiddler\u2019s Convention",
       "date": "2027-02-05T00:00:00",
-      "location": "Plemmons Student Union, App State, Boone, NC",
+      "location": "Plemmons Student Union at Appalachian State University, Boone, NC",
       "description": "On through Feb 6. The Fiddler's Convention is an annual celebration of traditional music and craftsmanship that brings together musicians, instrument makers, and music enthusiasts. Each year, the event features a vibrant slate of competitions, a curated Handmade Market, engaging workshops and presentations from commu",
-      "source": "App State",
-      "url": "https://calendar.appstate.edu/event/old-time-fiddlers-convention-2027",
-      "latitude": 36.214516,
-      "longitude": -81.678183
+      "source": "Blue Ridge Music NC",
+      "url": "https://www.blueridgemusicnc.com/event/appalachian-state-old-time-fiddlers-convention/",
+      "latitude": 36.2145163,
+      "longitude": -81.6781828
     },
     {
       "id": "3249f146f866",
@@ -1343,6 +1288,17 @@
       "longitude": -81.67551
     },
     {
+      "id": "5a2069808b72",
+      "title": "Bluegrass Jam Sessions Series",
+      "date": "2027-02-06T16:00:00",
+      "location": "Watson General Store, 1907 Park Vista Rd, West Jefferson, NC",
+      "description": "Ongoing - Thu Nov 19, 2026 04:00 pm - 06:00 pm Watson General Store 1907 Park Vista Rd, West Jeffer...",
+      "source": "High Country Events NC",
+      "url": "https://highcountryeventsnc.com/events/bluegrass-jam-sessions-series-2027-02-06",
+      "latitude": 36.4034,
+      "longitude": -81.4929
+    },
+    {
       "id": "891192c51104",
       "title": "Alleghany Jubilee",
       "date": "2027-02-06T19:00:00",
@@ -1352,6 +1308,17 @@
       "url": "https://www.blueridgemusicnc.com/event/alleghany-jubilee/2027-02-06/",
       "latitude": 36.5057655,
       "longitude": -81.1211449
+    },
+    {
+      "id": "faf99e1df6fa",
+      "title": "Kruger Brothers",
+      "date": "2027-02-06T19:30:00",
+      "location": "Ashe Civic Center, 962 Mt Jefferson Rd, West Jefferson, NC, 28694, United States",
+      "description": "The Kruger Brothers Saturday, February 6, 7:30 PM Ashe Civic Center Tickets are $27.50 adults, $7.50 students (includes taxes and fees) Get Tickets The Kruger Brothers return to the stage of the Ashe Civic Center for two concerts! Reserved seating tickets are available in advance for both performances. Brothers Jens and Uwe Kruger and Joel Landsberg have delighted audiences everywhere with their unique sound that has made them a fixture in the world of acoustic music. The trio is unpretentious, ",
+      "source": "Ashe County Arts",
+      "url": "https://ashecountyarts.org/event/kruger-brothers-3/",
+      "latitude": 36.4013,
+      "longitude": -81.4874
     },
     {
       "id": "12512c773d02",
@@ -1402,7 +1369,7 @@
       "title": "Kruger Brothers Sunday Matinee",
       "date": "2027-02-07T14:00:00",
       "location": "Ashe Civic Center, West Jefferson, NC",
-      "description": "The Kruger Brothers return to the stage of the Ashe Civic Center for two concerts! Reserved seating tickets are available in advance for both performances. Brothers Jens and Uwe Kruger and Joel Landsb",
+      "description": "The Kruger Brothers Sunday, February 7, 2:00 PM Ashe Civic Center Tickets are $27.50 adults, $7.50 students (includes taxes and fees) Get Tickets The Kruger Brothers return to the stage of the Ashe Civic Center for two concerts! Reserved seating tickets are available in advance for both performances. Brothers Jens and Uwe Kruger and Joel Landsberg have delighted audiences everywhere with their unique sound that has made them a fixture in the world of acoustic music. The trio is unpretentious, cu",
       "source": "Blue Ridge Music NC",
       "url": "https://www.blueridgemusicnc.com/event/kruger-brothers-sunday-matinee/",
       "latitude": 36.398525,
@@ -1528,6 +1495,17 @@
       "url": "https://happeningnext.com/event/annual-sparta-nc-chocolate-crawl-eid3a0egshh7k",
       "latitude": 36.50477,
       "longitude": -81.1204
+    },
+    {
+      "id": "11ad2f5bc992",
+      "title": "Opening Reception for \"Pattern Recognition\" Exhibit",
+      "date": "2027-02-12T16:00:00",
+      "location": "Ashe Arts Center, 303 School Ave, West Jefferson, NC, 28694, United States",
+      "description": "Join us for the Opening Reception for Pattern Recognition, an exhibition in the gallery at the Ashe Arts Center. Friday, February 12, 4 pm \u2013 6 pm This exhibit showcases local and regional artist\u2019s work in the theme of \u201cPattern Recognition.\u201d You are invited to join us for the Opening Reception at the gallery in downtown West Jefferson for a first look at the artwork, good company, and refreshments! Exhibit Dates: February 11 \u2013 March 6, 2027",
+      "source": "Ashe County Arts",
+      "url": "https://ashecountyarts.org/event/pattern/",
+      "latitude": 36.4013,
+      "longitude": -81.4874
     },
     {
       "id": "2060f8c60cb3",
@@ -1684,6 +1662,17 @@
       "longitude": -81.68404
     },
     {
+      "id": "1ba66b720f84",
+      "title": "Alleghany Jubilee",
+      "date": "2027-02-15T18:00:00",
+      "location": "Alleghany Jubilee, Sparta, NC",
+      "description": "If you love to flatfoot, clog, square dance, or just tap your foot to old-time mountain music, the Alleghany Jubilee is where you want to be! December 12/1 \u2013 Tuesday Potluck Supper (6 pm) 12/5 \u2013 Yates",
+      "source": "Blue Ridge Music NC",
+      "url": "https://www.blueridgemusicnc.com/event/alleghany-jubilee/2027-02-15/",
+      "latitude": 36.5057655,
+      "longitude": -81.1211449
+    },
+    {
       "id": "5ae1a50a1b03",
       "title": "Art & Design Expo- Juried Student Art Exhibition",
       "date": "2027-02-16T09:00:00",
@@ -1726,6 +1715,17 @@
       "url": "https://calendar.appstate.edu/event/jazz-ensemble-i-concert",
       "latitude": 36.215722,
       "longitude": -81.684911
+    },
+    {
+      "id": "54a4f490d754",
+      "title": "Painting with Raney: Deconstructing the Ma",
+      "date": "2027-02-18T17:00:00",
+      "location": "Florence Thomas Art School, 10 S Jefferson Ave, West Jefferson, NC",
+      "description": "Painting with Raney: Deconstructing the Ma is at Florence Thomas Art School in West Jefferson on Thursday, Feb 18, 5\u20138 PM.",
+      "source": "High Country Events NC",
+      "url": "https://highcountryeventsnc.com/events/painting-with-raney-deconstructing-the-ma-2027-02-18",
+      "latitude": 36.4034,
+      "longitude": -81.4929
     },
     {
       "id": "26b024d62503",
@@ -1814,6 +1814,17 @@
       "url": "https://calendar.appstate.edu/event/appalachian-state-university-tennis-vs-kennesaw-state",
       "latitude": 36.199833,
       "longitude": -81.676194
+    },
+    {
+      "id": "56ebe9650476",
+      "title": "Ed Perzel Chamber Music Series: Callisto Quartet",
+      "date": "2027-02-21T14:30:00",
+      "location": "Ashe Arts Center, 303 School Ave, West Jefferson, NC, 28694, United States",
+      "description": "Callisto QuartetSunday, February 212:30 PMAshe Arts CenterTickets: $18.50 Adult, $7.50 Student Get Tickets About Callisto Quartet Praised for their \u201ctremendous variety of color\u201d (The Strad) and the \u201ccohesion and intonation one might expect from an ensemble twice their age\u201d (Third Coast Review), the American-Canadian-Taiwanese Callisto Quartet has quickly risen to international acclaim as one of the most accomplished quartets of their generation. Since their inception in 2016, the Callisto Quarte",
+      "source": "Ashe County Arts",
+      "url": "https://ashecountyarts.org/event/callisto/",
+      "latitude": 36.4013,
+      "longitude": -81.4874
     },
     {
       "id": "1b3f7ff5647d",
@@ -1959,6 +1970,17 @@
       "longitude": -81.684911
     },
     {
+      "id": "8dcb918d3608",
+      "title": "Wordkeepers",
+      "date": "2027-02-27T15:30:00",
+      "location": "Ashe Arts Center, 303 School Ave, West Jefferson, NC, 28694, United States",
+      "description": "Ashe Arts Invites Local Writers Wordkeepers Gathering The Ashe County Arts Council invites writers from across the High Country to join the next Wordkeepers event on Saturday, February 27, at 4 pm. Music by Scot Pope and Loftin Hargrave begins at 3:30 pm. Free & Open to the Public Wordkeepers is a volunteer-led community program that offers writers a welcoming space to share their original work. Each reader is given an five-minute time slot, reserved in advance with the program\u2019s contact person.",
+      "source": "Ashe County Arts",
+      "url": "https://ashecountyarts.org/event/wordkeeper3/",
+      "latitude": 36.4013,
+      "longitude": -81.4874
+    },
+    {
       "id": "264936212d1c",
       "title": "Chris Botti",
       "date": "2027-02-27T19:30:00",
@@ -2001,6 +2023,17 @@
       "url": "https://www.apptheatre.org/events-and-tickets/man-from-snowy-river",
       "latitude": 36.2157,
       "longitude": -81.6752
+    },
+    {
+      "id": "04cfe66b6553",
+      "title": "Ed Perzel Chamber Music Series: Dal\u00ed Quartet",
+      "date": "2027-03-07T14:30:00",
+      "location": "Ashe Arts Center, 303 School Ave, West Jefferson, NC, 28694, United States",
+      "description": "Ed Perzel Chamber Music Series Presents: Dal\u00ed QuartetSunday, March 72:30 PMAshe Arts Center Tickets: $18.50 Adult, $7.50 StudentSeating is General Admission \u201c\u2026 beautifully prepared program \u2026 the Latin",
+      "source": "Ashe County Arts",
+      "url": "https://ashecountyarts.org/event/terra/",
+      "latitude": 36.4013,
+      "longitude": -81.4874
     },
     {
       "id": "2485ceadead5",
@@ -2124,6 +2157,17 @@
       "longitude": -81.6746
     },
     {
+      "id": "8d93c7d52c51",
+      "title": "Ola Belle Reed Songwriters Retreat",
+      "date": "2027-04-02T10:00:00",
+      "location": "Ashe Civic Center, 962 Mt Jefferson Rd, West Jefferson, NC, 28694, United States",
+      "description": "",
+      "source": "Ashe County Arts",
+      "url": "https://ashecountyarts.org/event/ola-belle-reed-songwriters-retreat-2/",
+      "latitude": 36.4013,
+      "longitude": -81.4874
+    },
+    {
       "id": "aa9a9cb50c2f",
       "title": "First Friday Art Crawl at the Turchin",
       "date": "2027-04-02T16:00:00",
@@ -2135,6 +2179,17 @@
       "longitude": -81.6746
     },
     {
+      "id": "ee749ff5a043",
+      "title": "Carson Peters & Iron Mountain",
+      "date": "2027-04-03T20:00:00",
+      "location": "60 South Main, Sparta, NC, United States, North Carolina 28675, 60 S Main St, Sparta, NC 28675-9643, United States, Sparta, NC",
+      "description": "Carson Peters & Iron Mountain have quickly earned their reputation as one of the most energetic and hardest-working traditional bluegrass bands in the business, a status further cemented by their recent nomination for New Artist of the Year at the 2026 IBMA Awards. Led by former child prodigy Carson",
+      "source": "HappeningNext",
+      "url": "https://happeningnext.com/event/carson-peters-andamp-iron-mountain-eid3a0e90ch1e",
+      "latitude": 36.50465,
+      "longitude": -81.12036
+    },
+    {
       "id": "39536a4611e7",
       "title": "Old-Time Jam at the Jones House",
       "date": "2027-04-08T19:00:00",
@@ -2144,6 +2199,17 @@
       "url": "https://downtownboonenc.com/eventinfo/old-time-jam-at-the-jones-house/2027-04-08/",
       "latitude": 36.2168,
       "longitude": -81.6746
+    },
+    {
+      "id": "8953d791c353",
+      "title": "Ed Perzel Chamber Music Series: Trio Confero",
+      "date": "2027-04-11T14:30:00",
+      "location": "Ashe Arts Center, 303 School Ave, West Jefferson, NC, 28694, United States",
+      "description": "Ed Perzel Chamber Music Series Presents: Trio ConferoSunday, April 112:30 PMAshe Arts Center Get Tickets TRIO CONFERO Maksim Shtrykov, clarinet \u00b7 Emil Olejnik, cello \u00b7 Misuzu Tanaka, piano Trio Confer",
+      "source": "Ashe County Arts",
+      "url": "https://ashecountyarts.org/event/galvin/",
+      "latitude": 36.4013,
+      "longitude": -81.4874
     },
     {
       "id": "795216ec5a9e",
@@ -2256,6 +2322,17 @@
       "longitude": -81.6746
     },
     {
+      "id": "163f5107dce4",
+      "title": "Old-Time Jam at the Jones House",
+      "date": "2027-06-03T19:00:00",
+      "location": "NC",
+      "description": "Every Thursday evening from 7-10 PM, join local and visiting musicians at the Jones House for an old-time jam session. Bring your banjo, fiddle, guitar, mandolin \u2013 or whatever old-time acoustic instru",
+      "source": "Downtown Boone",
+      "url": "https://downtownboonenc.com/eventinfo/old-time-jam-at-the-jones-house/2027-06-03/",
+      "latitude": 36.2168,
+      "longitude": -81.6746
+    },
+    {
       "id": "6afd8234a921",
       "title": "Educator Workshop: WILD About Bears",
       "date": "2027-07-30T09:30:00",
@@ -2322,8 +2399,8 @@
       "longitude": -81.8462718
     }
   ],
-  "last_updated": "2026-12-31T18:20:05.159608",
-  "total_events": 211,
+  "last_updated": "2027-01-01T18:41:59.587419",
+  "total_events": 218,
   "sources": [
     "Manual Events",
     "High Country Host",
